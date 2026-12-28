@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T22:02:51.518Z",
+  "version": "2026-12-28T22:14:09.827Z",
   "players": [
     {
       "id": "arturo-erasmo-vidal-pardo-151",
@@ -2257,13 +2257,22 @@
           "goals": 0
         },
         {
-          "years": "2017–2018",
+          "years": "2017–2017",
           "club": "Dugopolje",
           "league": null,
           "leagueRaw": "First NL",
           "country": "Croatia",
           "apps": 13,
           "goals": 4
+        },
+        {
+          "years": "2017–2019",
+          "club": "HNK Hajduk Split II",
+          "league": null,
+          "leagueRaw": "First NL",
+          "country": "Croatia",
+          "apps": 25,
+          "goals": 8
         },
         {
           "years": "2019–2020",
@@ -2501,6 +2510,15 @@
           "country": null,
           "apps": 18,
           "goals": 5
+        },
+        {
+          "years": "2017",
+          "club": "Nice II",
+          "league": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
+          "apps": 3,
+          "goals": 0
         },
         {
           "years": "2017–2019",
@@ -3427,6 +3445,15 @@
           "goals": 0
         },
         {
+          "years": "2015",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 6,
+          "goals": 1
+        },
+        {
           "years": "2015–2016",
           "club": "Alcorcon",
           "league": null,
@@ -3832,6 +3859,96 @@
         "de": 309,
         "es": 145,
         "pt": 61
+      }
+    },
+    {
+      "id": "marvin-compper-90652",
+      "name": "Marvin Compper",
+      "displayName": "Marvin Compper",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2003–2005",
+          "club": "Borussia Mönchengladbach II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 50,
+          "goals": 5
+        },
+        {
+          "years": "2005–2008",
+          "club": "Borussia Mönchengladbach",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 31,
+          "goals": 0
+        },
+        {
+          "years": "2008–2012",
+          "club": "1899 Hoffenheim",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 140,
+          "goals": 6
+        },
+        {
+          "years": "2012–2014",
+          "club": "Fiorentina",
+          "league": "seriea",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 16,
+          "goals": 0
+        },
+        {
+          "years": "2014–2018",
+          "club": "RB Leipzig",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 77,
+          "goals": 5
+        },
+        {
+          "years": "2019–2020",
+          "club": "MSV Duisburg",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 23,
+          "goals": 1
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Premiership",
+          "country": "Scotland",
+          "count": 1,
+          "seasons": [
+            "2017/2018"
+          ]
+        },
+        {
+          "comp": "FA Cup",
+          "country": "Scotland",
+          "count": 1,
+          "seasons": [
+            "2017/2018"
+          ]
+        }
+      ],
+      "fame": 791,
+      "fameLang": {
+        "it": 121,
+        "fr": 133,
+        "de": 650,
+        "es": 29,
+        "pt": 8
       }
     },
     {
@@ -6800,6 +6917,15 @@
           "goals": 0
         },
         {
+          "years": "2015",
+          "club": "Jong Ajax",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": null,
+          "apps": 3,
+          "goals": 1
+        },
+        {
           "years": "2015–2016",
           "club": "FSV Frankfurt",
           "league": null,
@@ -6807,6 +6933,15 @@
           "country": "Germany",
           "apps": 3,
           "goals": 0
+        },
+        {
+          "years": "2016–2017",
+          "club": "FSV Mainz 05 II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 21,
+          "goals": 1
         },
         {
           "years": "2017–2019",
@@ -6949,6 +7084,15 @@
           "club": "Hannover 96",
           "league": "bundesliga",
           "leagueRaw": null,
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2015",
+          "club": "Hannover 96 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
           "country": null,
           "apps": 2,
           "goals": 0
@@ -10951,6 +11095,15 @@
           "goals": 2
         },
         {
+          "years": "2015",
+          "club": "Borussia Dortmund II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 8,
+          "goals": 3
+        },
+        {
           "years": "2016",
           "club": "Borussia Dortmund",
           "league": "bundesliga",
@@ -12708,6 +12861,15 @@
           "goals": 0
         },
         {
+          "years": "2023–2024",
+          "club": "Legia Warsaw II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 1
+        },
+        {
           "years": "2024–2026",
           "club": "Famalicao",
           "league": "liga_pt",
@@ -13400,6 +13562,15 @@
           "country": "Germany",
           "apps": 14,
           "goals": 2
+        },
+        {
+          "years": "2015",
+          "club": "Kaiserslautern II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 3,
+          "goals": 0
         },
         {
           "years": "2015–2015",
@@ -15316,6 +15487,15 @@
           "goals": 1
         },
         {
+          "years": "2018",
+          "club": "Borussia Dortmund II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2019",
           "club": "Celtic",
           "league": null,
@@ -16477,6 +16657,15 @@
           "country": null,
           "apps": 9,
           "goals": 0
+        },
+        {
+          "years": "2026",
+          "club": "Miedź Legnica II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 1
         },
         {
           "years": "2026",
@@ -18946,6 +19135,15 @@
           "goals": 5
         },
         {
+          "years": "2017",
+          "club": "Nürnberg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 21,
+          "goals": 12
+        },
+        {
           "years": "2017–2019",
           "club": "Huddersfield",
           "league": "pl",
@@ -19342,6 +19540,15 @@
           "goals": 0
         },
         {
+          "years": "2020",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 5,
+          "goals": 1
+        },
+        {
           "years": "2020–2021",
           "club": "RB Leipzig",
           "league": "bundesliga",
@@ -19699,6 +19906,24 @@
           "country": "Germany",
           "apps": 6,
           "goals": 0
+        },
+        {
+          "years": "2017",
+          "club": "1860 München II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 17,
+          "goals": 1
+        },
+        {
+          "years": "2016",
+          "club": "1860 Munich II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 17,
+          "goals": 1
         },
         {
           "years": "2017–2019",
@@ -21094,6 +21319,86 @@
         "de": 102,
         "es": 23,
         "pt": 0
+      }
+    },
+    {
+      "id": "malick-laye-thiaw-163189",
+      "name": "Malick Laye Thiaw",
+      "displayName": "Malick Thiaw",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2019–2022",
+          "club": "FC Schalke 04",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 57,
+          "goals": 3
+        },
+        {
+          "years": "2022–2025",
+          "club": "AC Milan",
+          "league": "seriea",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 63,
+          "goals": 0
+        },
+        {
+          "years": "2025–2027",
+          "club": "Newcastle",
+          "league": "pl",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 35,
+          "goals": 4
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Super Cup",
+          "country": "Italy",
+          "count": 1,
+          "seasons": [
+            "2025"
+          ]
+        },
+        {
+          "comp": "Trofeo Silvio Berlusconi",
+          "country": "Italy",
+          "count": 2,
+          "seasons": [
+            "2024",
+            "2023"
+          ]
+        },
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2021/2022"
+          ]
+        },
+        {
+          "comp": "UEFA U21 Championship",
+          "country": "Europe",
+          "count": 1,
+          "seasons": [
+            "2019/2021"
+          ]
+        }
+      ],
+      "fame": 28680,
+      "fameLang": {
+        "it": 3220,
+        "fr": 2733,
+        "de": 13441,
+        "es": 1548,
+        "pt": 517
       }
     },
     {
@@ -22545,9 +22850,9 @@
         {
           "years": "2016–2018",
           "club": "Lorient",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 26,
           "goals": 0
         },
@@ -25008,7 +25313,16 @@
           "leagueRaw": "Ekstraklasa",
           "country": "Poland",
           "apps": 13,
-          "goals": 3,
+          "goals": 3
+        },
+        {
+          "years": "2026",
+          "club": "Legia Warsaw II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 1,
           "current": true
         }
       ],
@@ -25204,9 +25518,9 @@
         {
           "years": "2018–2021",
           "club": "Toulouse",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 33,
           "goals": 1
         },
@@ -25417,6 +25731,15 @@
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2019",
+          "club": "Wolfsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 5,
+          "goals": 4
         },
         {
           "years": "2020",
@@ -27666,6 +27989,152 @@
         "de": 541,
         "es": 210,
         "pt": 0
+      }
+    },
+    {
+      "id": "daniel-van-buyten-114958",
+      "name": "Daniel Van Buyten",
+      "displayName": "Daniel Van Buyten",
+      "nationality": "Belgium",
+      "isGK": false,
+      "career": [
+        {
+          "years": "1998–1999",
+          "club": "Charleroi",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 19,
+          "goals": 1
+        },
+        {
+          "years": "1999–2001",
+          "club": "Standard Liège",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 57,
+          "goals": 7
+        },
+        {
+          "years": "2001–2003",
+          "club": "Marseille",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 76,
+          "goals": 12
+        },
+        {
+          "years": "2003–2004",
+          "club": "Manchester City",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 5,
+          "goals": 0
+        },
+        {
+          "years": "2004–2006",
+          "club": "Hamburger SV",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 61,
+          "goals": 7
+        },
+        {
+          "years": "2006–2014",
+          "club": "Bayern München",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 158,
+          "goals": 20
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "bundesliga",
+          "country": null,
+          "count": 4,
+          "seasons": [
+            "2013/2014",
+            "2012/2013",
+            "2009/2010",
+            "2007/2008"
+          ]
+        },
+        {
+          "comp": "DFB Pokal",
+          "country": "Germany",
+          "count": 4,
+          "seasons": [
+            "2013/2014",
+            "2012/2013",
+            "2009/2010",
+            "2007/2008"
+          ]
+        },
+        {
+          "comp": "UEFA Super Cup",
+          "country": "Europe",
+          "count": 1,
+          "seasons": [
+            "2013/2014"
+          ]
+        },
+        {
+          "comp": "FIFA Club World Cup",
+          "country": "World",
+          "count": 1,
+          "seasons": [
+            "2013 Morocco"
+          ]
+        },
+        {
+          "comp": "Audi Cup",
+          "country": "World",
+          "count": 2,
+          "seasons": [
+            "2013",
+            "2009"
+          ]
+        },
+        {
+          "comp": "Super Cup",
+          "country": "Germany",
+          "count": 2,
+          "seasons": [
+            "2012/2013",
+            "2010/2011"
+          ]
+        },
+        {
+          "comp": "UEFA Champions League",
+          "country": "Europe",
+          "count": 1,
+          "seasons": [
+            "2012/2013"
+          ]
+        },
+        {
+          "comp": "Liga Pokal",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2007"
+          ]
+        }
+      ],
+      "fame": 4689,
+      "fameLang": {
+        "it": 602,
+        "fr": 2738,
+        "de": 1559,
+        "es": 541,
+        "pt": 238
       }
     },
     {
@@ -30812,6 +31281,15 @@
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2012",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga West",
+          "country": null,
+          "apps": 2,
+          "goals": 2
         },
         {
           "years": "2013",
@@ -34511,6 +34989,15 @@
           "goals": 0
         },
         {
+          "years": "2020",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2020–2021",
           "club": "FC Schalke 04",
           "league": "bundesliga",
@@ -35821,6 +36308,15 @@
           "goals": 0
         },
         {
+          "years": "2011–2012",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 15,
+          "goals": 0
+        },
+        {
           "years": "2012–2014",
           "club": "Ferencvarosi TC",
           "league": null,
@@ -36535,6 +37031,15 @@
           "leagueRaw": "Championship",
           "country": "England",
           "apps": 28,
+          "goals": 1
+        },
+        {
+          "years": "2023–2024",
+          "club": "Basel U21",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 37,
           "goals": 1
         }
       ],
@@ -37344,6 +37849,15 @@
           "goals": 1
         },
         {
+          "years": "2011–2012",
+          "club": "Real Madrid II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 36,
+          "goals": 26
+        },
+        {
           "years": "2012–2013",
           "club": "1899 Hoffenheim",
           "league": "bundesliga",
@@ -37661,9 +38175,9 @@
         {
           "years": "2009–2015",
           "club": "Nantes",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 159,
           "goals": 9
         },
@@ -38019,6 +38533,15 @@
           "leagueRaw": "Regionalliga",
           "country": null,
           "apps": 17,
+          "goals": 0
+        },
+        {
+          "years": "2010–2011",
+          "club": "LASK II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 20,
           "goals": 0
         },
         {
@@ -40291,6 +40814,15 @@
           "leagueRaw": "Bundesliga",
           "country": null,
           "apps": 13,
+          "goals": 0
+        },
+        {
+          "years": "2008–2009",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 4,
           "goals": 0
         },
         {
@@ -43482,6 +44014,15 @@
           "goals": 0
         },
         {
+          "years": "2011–2012",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 20,
+          "goals": 3
+        },
+        {
           "years": "2012–2014",
           "club": "Fortuna Düsseldorf",
           "league": "bundesliga",
@@ -45355,6 +45896,15 @@
           "goals": 0
         },
         {
+          "years": "2025",
+          "club": "Nantes II",
+          "league": null,
+          "leagueRaw": "National 3 - Group J",
+          "country": "France",
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2026",
           "club": "FC Zurich",
           "league": null,
@@ -45537,6 +46087,15 @@
           "country": "Germany",
           "apps": 21,
           "goals": 2
+        },
+        {
+          "years": "2011–2012",
+          "club": "Alemannia Aachen II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 8,
+          "goals": 0
         },
         {
           "years": "2012–2014",
@@ -48488,6 +49047,15 @@
         },
         {
           "years": "2023",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2023",
           "club": "FSV Mainz 05 II",
           "league": null,
           "leagueRaw": "Regionalliga - Relegation Round",
@@ -48675,6 +49243,15 @@
           "country": null,
           "apps": 11,
           "goals": 1
+        },
+        {
+          "years": "2020",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 3,
+          "goals": 0
         },
         {
           "years": "2020–2022",
@@ -50640,6 +51217,15 @@
           "goals": 0
         },
         {
+          "years": "2018–2019",
+          "club": "Borussia Dortmund II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 14,
+          "goals": 2
+        },
+        {
           "years": "2019–2021",
           "club": "Huesca",
           "league": null,
@@ -51543,6 +52129,15 @@
         },
         {
           "years": "2026",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2026",
           "club": "Schalke 04",
           "league": null,
           "leagueRaw": "Storico",
@@ -51777,6 +52372,15 @@
           "country": null,
           "apps": 5,
           "goals": 0
+        },
+        {
+          "years": "2018",
+          "club": "Borussia Dortmund II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 11,
+          "goals": 5
         },
         {
           "years": "2019",
@@ -52191,6 +52795,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 20,
+          "goals": 0
+        },
+        {
+          "years": "2018",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
           "goals": 0
         },
         {
@@ -54439,6 +55052,15 @@
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
           "apps": 5,
+          "goals": 0
+        },
+        {
+          "years": "2025",
+          "club": "Eintracht Braunschweig II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 11,
           "goals": 0
         },
         {
@@ -58620,6 +59242,155 @@
       }
     },
     {
+      "id": "javier-horacio-pinola-5992",
+      "name": "Javier Horacio Pinola",
+      "displayName": "Javier Pinola",
+      "nationality": "Argentina",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2000–2002",
+          "club": "Chacarita Juniors",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 55,
+          "goals": 1
+        },
+        {
+          "years": "2002–2003",
+          "club": "Atlético Madrid B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 13,
+          "goals": 0
+        },
+        {
+          "years": "2003–2004",
+          "club": "Atletico Madrid",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2004–2005",
+          "club": "Racing Club",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 54,
+          "goals": 1
+        },
+        {
+          "years": "2005–2015",
+          "club": "1. FC Nürnberg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 262,
+          "goals": 7
+        },
+        {
+          "years": "2015–2017",
+          "club": "Rosario Central",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 40,
+          "goals": 0
+        },
+        {
+          "years": "2017–2022",
+          "club": "River Plate",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 71,
+          "goals": 3
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Liga Profesional Argentina",
+          "country": "Argentina",
+          "count": 1,
+          "seasons": [
+            "2021"
+          ]
+        },
+        {
+          "comp": "Trofeo de Campeones",
+          "country": "Argentina",
+          "count": 1,
+          "seasons": [
+            "2021"
+          ]
+        },
+        {
+          "comp": "Super Copa",
+          "country": "Argentina",
+          "count": 2,
+          "seasons": [
+            "2019/2020",
+            "2017/2018"
+          ]
+        },
+        {
+          "comp": "Copa Argentina",
+          "country": "Argentina",
+          "count": 2,
+          "seasons": [
+            "2019",
+            "2017"
+          ]
+        },
+        {
+          "comp": "CONMEBOL Recopa",
+          "country": "South-America",
+          "count": 1,
+          "seasons": [
+            "2019"
+          ]
+        },
+        {
+          "comp": "CONMEBOL Libertadores",
+          "country": "South-America",
+          "count": 1,
+          "seasons": [
+            "2018"
+          ]
+        },
+        {
+          "comp": "Play-offs 1/2",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2008/2009"
+          ]
+        },
+        {
+          "comp": "DFB Pokal",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2006/2007"
+          ]
+        }
+      ],
+      "fame": 367,
+      "fameLang": {
+        "it": 44,
+        "fr": 25,
+        "de": 838,
+        "es": 1707,
+        "pt": 196
+      }
+    },
+    {
       "id": "rafael-lopez-gomez-47102",
       "name": "Rafael López Gómez",
       "displayName": "Rafa",
@@ -58808,6 +59579,97 @@
         "de": 6433,
         "es": 20954,
         "pt": 2734
+      }
+    },
+    {
+      "id": "marc-torrejon-moya-24847",
+      "name": "Marc Torrejón Moya",
+      "displayName": "Marc Torrejón",
+      "nationality": "Spain",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2003–2005",
+          "club": "Espanyol B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2005–2006",
+          "club": "Málaga B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 35,
+          "goals": 0
+        },
+        {
+          "years": "2006–2009",
+          "club": "Espanyol",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 71,
+          "goals": 1
+        },
+        {
+          "years": "2009–2012",
+          "club": "Racing Santander",
+          "league": "laliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 92,
+          "goals": 2
+        },
+        {
+          "years": "2012–2014",
+          "club": "1. FC Kaiserslautern",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 54,
+          "goals": 1
+        },
+        {
+          "years": "2014–2017",
+          "club": "SC Freiburg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 51,
+          "goals": 1
+        },
+        {
+          "years": "2017–2018",
+          "club": "Union Berlin",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 24,
+          "goals": 0
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2015/2016"
+          ]
+        }
+      ],
+      "fame": 238,
+      "fameLang": {
+        "it": 22,
+        "fr": 26,
+        "de": 117,
+        "es": 293,
+        "pt": 11
       }
     },
     {
@@ -60865,6 +61727,15 @@
           "goals": 0
         },
         {
+          "years": "2013–2014",
+          "club": "Real Madrid II",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 38,
+          "goals": 6
+        },
+        {
           "years": "2014–2015",
           "club": "Derby",
           "league": null,
@@ -61421,6 +62292,134 @@
       }
     },
     {
+      "id": "patrick-ebert-25131",
+      "name": "Patrick Ebert",
+      "displayName": "Patrick Ebert",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2004–2006",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 43,
+          "goals": 7
+        },
+        {
+          "years": "2006–2012",
+          "club": "Hertha BSC",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 121,
+          "goals": 8
+        },
+        {
+          "years": "2012–2013",
+          "club": "Valladolid",
+          "league": "laliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 36,
+          "goals": 9
+        },
+        {
+          "years": "2013–2015",
+          "club": "Spartak Moscow",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 23,
+          "goals": 0
+        },
+        {
+          "years": "2015–2017",
+          "club": "Rayo Vallecano",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 36,
+          "goals": 5
+        },
+        {
+          "years": "2017",
+          "club": "Ingolstadt II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2018",
+          "club": "FC Ingolstadt 04",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 4,
+          "goals": 0
+        },
+        {
+          "years": "2018–2020",
+          "club": "Dynamo Dresden",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 49,
+          "goals": 4
+        },
+        {
+          "years": "2020–2021",
+          "club": "Xanthi",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 22,
+          "goals": 3
+        },
+        {
+          "years": "2022",
+          "club": "Kavala",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 19,
+          "goals": 2
+        },
+        {
+          "years": "2022",
+          "club": "İstanbulspor",
+          "league": null,
+          "leagueRaw": "Süper Lig",
+          "country": "Turkey",
+          "apps": 8,
+          "goals": 0,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2010/2011"
+          ]
+        }
+      ],
+      "fame": 235,
+      "fameLang": {
+        "it": 18,
+        "fr": 15,
+        "de": 1757,
+        "es": 113,
+        "pt": 6
+      }
+    },
+    {
       "id": "jose-rodriguez-martinez-37019",
       "name": "José Rodríguez Martínez",
       "displayName": "José Rodríguez",
@@ -61444,6 +62443,15 @@
           "country": null,
           "apps": 1,
           "goals": 0
+        },
+        {
+          "years": "2013–2014",
+          "club": "Real Madrid II",
+          "league": null,
+          "leagueRaw": "Segunda Division",
+          "country": null,
+          "apps": 37,
+          "goals": 4
         },
         {
           "years": "2014–2015",
@@ -63447,6 +64455,15 @@
           "goals": 0
         },
         {
+          "years": "2015–2017",
+          "club": "Celta de Vigo II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 75,
+          "goals": 46
+        },
+        {
           "years": "2017–2018",
           "club": "Zaragoza",
           "league": null,
@@ -64922,6 +65939,15 @@
           "goals": 0
         },
         {
+          "years": "2016–2017",
+          "club": "Ajax II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 4,
+          "goals": 0
+        },
+        {
           "years": "2017–2018",
           "club": "Austria Vienna",
           "league": null,
@@ -65287,6 +66313,15 @@
           "country": null,
           "apps": 11,
           "goals": 0
+        },
+        {
+          "years": "2017–2018",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 1,
+          "goals": 1
         },
         {
           "years": "2018–2020",
@@ -66039,9 +67074,9 @@
         {
           "years": "2015–2017",
           "club": "VfB Stuttgart",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 36,
           "goals": 30
         },
@@ -66146,8 +67181,8 @@
         {
           "years": "2010–2013",
           "club": "SpVgg Greuther Fürth",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 17,
           "goals": 1
@@ -67435,6 +68470,15 @@
           "goals": 0
         },
         {
+          "years": "2018",
+          "club": "Saint-Étienne II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 4,
+          "goals": 0
+        },
+        {
           "years": "2018–2019",
           "club": "Nottingham Forest",
           "league": null,
@@ -67791,8 +68835,8 @@
         {
           "years": "2009–2010",
           "club": "Bayern München",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 5,
           "goals": 0
@@ -71461,8 +72505,8 @@
         {
           "years": "2009–2012",
           "club": "FC Schalke 04",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 28,
           "goals": 0
@@ -71483,6 +72527,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 33,
+          "goals": 1
+        },
+        {
+          "years": "2016–2017",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 3,
           "goals": 1
         },
         {
@@ -71861,6 +72914,15 @@
           "goals": 0
         },
         {
+          "years": "2014",
+          "club": "Eintracht Braunschw. II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2014–2020",
           "club": "SpVgg Greuther Fürth",
           "league": null,
@@ -71918,8 +72980,8 @@
         {
           "years": "2008–2010",
           "club": "Borussia Mönchengladbach",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 11,
           "goals": 0
@@ -72018,9 +73080,9 @@
         {
           "years": "2013–2019",
           "club": "Fortuna Düsseldorf",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 132,
           "goals": 94
         }
@@ -73131,8 +74193,8 @@
         {
           "years": "2005–2011",
           "club": "Eintracht Frankfurt",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 174,
           "goals": 4
@@ -73156,6 +74218,15 @@
           "goals": 0
         },
         {
+          "years": "2013",
+          "club": "Wolfsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2013–2014",
           "club": "VfL Wolfsburg",
           "league": "bundesliga",
@@ -73163,6 +74234,15 @@
           "country": null,
           "apps": 17,
           "goals": 0
+        },
+        {
+          "years": "2014–2015",
+          "club": "Wolfsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 4,
+          "goals": 1
         },
         {
           "years": "2016–2017",
@@ -73583,6 +74663,15 @@
           "country": "France",
           "apps": 24,
           "goals": 2
+        },
+        {
+          "years": "2015–2016",
+          "club": "Nürnberg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
         }
       ],
       "careerComplete": true,
@@ -73717,6 +74806,15 @@
           "country": null,
           "apps": 152,
           "goals": 20
+        },
+        {
+          "years": "2018–2025",
+          "club": "Hamburger SV III",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 90,
+          "goals": 58
         }
       ],
       "careerComplete": true,
@@ -73796,6 +74894,15 @@
           "country": null,
           "apps": 274,
           "goals": 20
+        },
+        {
+          "years": "2009–2010",
+          "club": "Borussia Dortmund II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
         },
         {
           "years": "2010–2015",
@@ -74312,6 +75419,15 @@
           "goals": 44
         },
         {
+          "years": "2004",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2005–2010",
           "club": "FC Schalke 04",
           "league": null,
@@ -74337,6 +75453,15 @@
           "country": null,
           "apps": 27,
           "goals": 5
+        },
+        {
+          "years": "2013–2015",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 49,
+          "goals": 8
         }
       ],
       "careerComplete": true,
@@ -74758,6 +75883,103 @@
       }
     },
     {
+      "id": "hans-jorg-butt-115053",
+      "name": "Hans-Jörg Butt",
+      "displayName": "Hans-Jörg Butt",
+      "nationality": "Germany",
+      "isGK": true,
+      "career": [
+        {
+          "years": "1994–1997",
+          "club": "VfB Oldenburg",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 87,
+          "goals": 5
+        },
+        {
+          "years": "1997–2001",
+          "club": "Hamburger SV",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 133,
+          "goals": 19
+        },
+        {
+          "years": "2001–2007",
+          "club": "Bayer Leverkusen",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 191,
+          "goals": 7
+        },
+        {
+          "years": "2007–2008",
+          "club": "Benfica",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2008–2012",
+          "club": "Bayern München",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 63,
+          "goals": 0
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Super Cup",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2010/2011"
+          ]
+        },
+        {
+          "comp": "bundesliga",
+          "country": null,
+          "count": 1,
+          "seasons": [
+            "2009/2010"
+          ]
+        },
+        {
+          "comp": "DFB Pokal",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2009/2010"
+          ]
+        },
+        {
+          "comp": "Audi Cup",
+          "country": "World",
+          "count": 1,
+          "seasons": [
+            "2009"
+          ]
+        }
+      ],
+      "fame": 4504,
+      "fameLang": {
+        "it": 1153,
+        "fr": 720,
+        "de": 4520,
+        "es": 521,
+        "pt": 280
+      }
+    },
+    {
       "id": "mohammadou-idrissou-115070",
       "name": "Mohammadou Idrissou",
       "displayName": "Mohamadou Idrissou",
@@ -75065,6 +76287,106 @@
       }
     },
     {
+      "id": "florian-fromlowitz-115114",
+      "name": "Florian Fromlowitz",
+      "displayName": "Florian Fromlowitz",
+      "nationality": "Germany",
+      "isGK": true,
+      "career": [
+        {
+          "years": "2004–2005",
+          "club": "1. FC Kaiserslautern",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 22,
+          "goals": 0
+        },
+        {
+          "years": "2005–2007",
+          "club": "Kaiserslautern II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 39,
+          "goals": 0
+        },
+        {
+          "years": "2008–2011",
+          "club": "Hannover 96",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 58,
+          "goals": 0
+        },
+        {
+          "years": "2011–2012",
+          "club": "MSV Duisburg",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 14,
+          "goals": 0
+        },
+        {
+          "years": "2012–2013",
+          "club": "Dynamo Dresden",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2014",
+          "club": "SV Wehen",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2014",
+          "club": "SV Wehen Wiesbaden II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2015–2016",
+          "club": "FC 08 Homburg",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 10,
+          "goals": 0
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Reg. Cup Saarland",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2015/2016"
+          ]
+        }
+      ],
+      "fame": 125,
+      "fameLang": {
+        "it": 13,
+        "fr": 10,
+        "de": 922,
+        "es": 13,
+        "pt": 0
+      }
+    },
+    {
       "id": "elkin-soto-jaramillo-13688",
       "name": "Elkin Soto Jaramillo",
       "displayName": "Elkin Soto",
@@ -75179,6 +76501,15 @@
           "country": null,
           "apps": 192,
           "goals": 15
+        },
+        {
+          "years": "2016",
+          "club": "Borussia Dortmund II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 1
         },
         {
           "years": "2017",
@@ -75991,6 +77322,15 @@
           "goals": 0
         },
         {
+          "years": "2007–2009",
+          "club": "Bayern München II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": null,
+          "apps": 51,
+          "goals": 2
+        },
+        {
           "years": "2009–2009",
           "club": "Greuther Fürth II",
           "league": null,
@@ -76124,6 +77464,15 @@
           "goals": 3
         },
         {
+          "years": "2010–2011",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 12,
+          "goals": 7
+        },
+        {
           "years": "2011–2011",
           "club": "Hertha BSC",
           "league": "bundesliga",
@@ -76149,6 +77498,15 @@
           "country": null,
           "apps": 54,
           "goals": 11
+        },
+        {
+          "years": "2015",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 3,
+          "goals": 2
         },
         {
           "years": "2016",
@@ -76256,7 +77614,16 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 10,
-          "goals": 2,
+          "goals": 2
+        },
+        {
+          "years": "2023–2025",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 44,
+          "goals": 9,
           "current": true
         }
       ],
@@ -76755,12 +78122,21 @@
           "goals": 7
         },
         {
-          "years": "2013–2014",
+          "years": "2013–2013",
           "club": "VfB Stuttgart",
           "league": "bundesliga",
           "leagueRaw": null,
           "country": null,
           "apps": 6,
+          "goals": 1
+        },
+        {
+          "years": "2013–2015",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 8,
           "goals": 1
         },
         {
@@ -76808,6 +78184,152 @@
         "de": 240,
         "es": 36,
         "pt": 9
+      }
+    },
+    {
+      "id": "marcel-biyouha-n-djeng-114929",
+      "name": "Marcel Biyouha N'Djeng",
+      "displayName": "Marcel Ndjeng",
+      "nationality": "Cameroon",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2001–2004",
+          "club": "1. FC Köln II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 65,
+          "goals": 12
+        },
+        {
+          "years": "2004–2005",
+          "club": "Fortuna Düsseldorf",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 34,
+          "goals": 3
+        },
+        {
+          "years": "2005–2006",
+          "club": "SC Paderborn",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 34,
+          "goals": 9
+        },
+        {
+          "years": "2006–2007",
+          "club": "Arminia Bielefeld",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 10,
+          "goals": 2
+        },
+        {
+          "years": "2007",
+          "club": "Arminia Bielefeld II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 6,
+          "goals": 1
+        },
+        {
+          "years": "2008",
+          "club": "Borussia Mönchengladbach",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 9,
+          "goals": 0
+        },
+        {
+          "years": "2009",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2010",
+          "club": "Hamburger SV",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2011",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 5,
+          "goals": 3
+        },
+        {
+          "years": "2009–2012",
+          "club": "FC Augsburg",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 63,
+          "goals": 6
+        },
+        {
+          "years": "2012–2015",
+          "club": "Hertha BSC",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 61,
+          "goals": 5
+        },
+        {
+          "years": "2015–2016",
+          "club": "SC Paderborn 07",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 19,
+          "goals": 1
+        },
+        {
+          "years": "2016–2018",
+          "club": "Atlético Baleares",
+          "league": null,
+          "leagueRaw": "Segunda B",
+          "country": null,
+          "apps": 45,
+          "goals": 4
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 2,
+          "seasons": [
+            "2012/2013",
+            "2007/2008"
+          ]
+        }
+      ],
+      "fame": 100,
+      "fameLang": {
+        "it": 15,
+        "fr": 27,
+        "de": 536,
+        "es": 22,
+        "pt": 0
       }
     },
     {
@@ -76983,8 +78505,8 @@
         {
           "years": "2008–2013",
           "club": "1899 Hoffenheim",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 94,
           "goals": 2
@@ -77033,6 +78555,89 @@
         "it": 8,
         "fr": 8,
         "de": 573,
+        "es": 0,
+        "pt": 0
+      }
+    },
+    {
+      "id": "ralph-gunesch-115099",
+      "name": "Ralph Gunesch",
+      "displayName": "Ralph Gunesch",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2001–2003",
+          "club": "Alemannia Aachen",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 40,
+          "goals": 1
+        },
+        {
+          "years": "2003–2006",
+          "club": "FC St. Pauli",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 84,
+          "goals": 3
+        },
+        {
+          "years": "2006–2007",
+          "club": "FSV Mainz 05",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 9,
+          "goals": 0
+        },
+        {
+          "years": "2007–2011",
+          "club": "FC St. Pauli",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 90,
+          "goals": 1
+        },
+        {
+          "years": "2011–2015",
+          "club": "FC Ingolstadt 04",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 50,
+          "goals": 0
+        },
+        {
+          "years": "2015",
+          "club": "FC Ingolstadt 04 II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 0,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2014/2015"
+          ]
+        }
+      ],
+      "fame": 76,
+      "fameLang": {
+        "it": 7,
+        "fr": 4,
+        "de": 619,
         "es": 0,
         "pt": 0
       }
@@ -77507,6 +79112,15 @@
           "goals": 0
         },
         {
+          "years": "2017–2018",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 4,
+          "goals": 1
+        },
+        {
           "years": "2018–2019",
           "club": "Melbourne Victory",
           "league": null,
@@ -77610,9 +79224,9 @@
         {
           "years": "2012–2015",
           "club": "Hertha BSC",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 71,
           "goals": 7
         },
@@ -77749,6 +79363,15 @@
           "goals": 0
         },
         {
+          "years": "2016–2017",
+          "club": "Greuther Fürth II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2017–2020",
           "club": "Sonderjyske",
           "league": null,
@@ -77783,6 +79406,16 @@
           "country": "Germany",
           "apps": 28,
           "goals": 0
+        },
+        {
+          "years": "2024–2025",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 5,
+          "goals": 0,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -78989,6 +80622,90 @@
       }
     },
     {
+      "id": "fabian-lustenberger-25354",
+      "name": "Fabian Lustenberger",
+      "displayName": "Fabian Lustenberger",
+      "nationality": "Switzerland",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2006–2007",
+          "club": "FC Luzern",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": null,
+          "apps": 30,
+          "goals": 0
+        },
+        {
+          "years": "2007–2019",
+          "club": "Hertha BSC",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 271,
+          "goals": 4
+        },
+        {
+          "years": "2019–2024",
+          "club": "BSC Young Boys",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": "Switzerland",
+          "apps": 116,
+          "goals": 2
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Super League",
+          "country": "Switzerland",
+          "count": 4,
+          "seasons": [
+            "2023/2024",
+            "2022/2023",
+            "2020/2021",
+            "2019/2020"
+          ]
+        },
+        {
+          "comp": "Schweizer Pokal",
+          "country": "Switzerland",
+          "count": 2,
+          "seasons": [
+            "2022/2023",
+            "2019/2020"
+          ]
+        },
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 2,
+          "seasons": [
+            "2012/2013",
+            "2010/2011"
+          ]
+        },
+        {
+          "comp": "Challenge League",
+          "country": "Switzerland",
+          "count": 1,
+          "seasons": [
+            "2005/2006"
+          ]
+        }
+      ],
+      "fame": 159,
+      "fameLang": {
+        "it": 30,
+        "fr": 64,
+        "de": 748,
+        "es": 12,
+        "pt": 5
+      }
+    },
+    {
       "id": "raphael-wolf-25447",
       "name": "Raphael Wolf",
       "displayName": "Raphael Wolf",
@@ -79038,6 +80755,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 48,
+          "goals": 0
+        },
+        {
+          "years": "2015–2016",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -80077,6 +81803,15 @@
           "country": "Germany",
           "apps": 4,
           "goals": 0
+        },
+        {
+          "years": "2022",
+          "club": "Nürnberg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Nord",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
         }
       ],
       "careerComplete": true,
@@ -80462,6 +82197,95 @@
         "de": 8075,
         "es": 1297,
         "pt": 182
+      }
+    },
+    {
+      "id": "marcel-schafer-102802",
+      "name": "Marcel Schäfer",
+      "displayName": "Marcel Schäfer",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2003–2004",
+          "club": "1860 Munich",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 91,
+          "goals": 3
+        },
+        {
+          "years": "2004",
+          "club": "1860 Munich II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 7,
+          "goals": 3
+        },
+        {
+          "years": "2005–2007",
+          "club": "TSV 1860 München",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 63,
+          "goals": 1
+        },
+        {
+          "years": "2007–2017",
+          "club": "VfL Wolfsburg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 256,
+          "goals": 13
+        },
+        {
+          "years": "2017–2018",
+          "club": "Tampa Bay Rowdies",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 43,
+          "goals": 5
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Super Cup",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2015/2016"
+          ]
+        },
+        {
+          "comp": "DFB Pokal",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2014/2015"
+          ]
+        },
+        {
+          "comp": "bundesliga",
+          "country": null,
+          "count": 1,
+          "seasons": [
+            "2008/2009"
+          ]
+        }
+      ],
+      "fame": 505,
+      "fameLang": {
+        "it": 53,
+        "fr": 37,
+        "de": 1596,
+        "es": 74,
+        "pt": 20
       }
     },
     {
@@ -81040,6 +82864,15 @@
           "leagueRaw": "Bundesliga",
           "country": null,
           "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2007",
+          "club": "Red Bull Salzburg II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 8,
           "goals": 0
         },
         {
@@ -81806,8 +83639,8 @@
         {
           "years": "2009–2012",
           "club": "VfB Stuttgart",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 30,
           "goals": 0
@@ -81879,8 +83712,8 @@
         {
           "years": "2009–2014",
           "club": "Hertha BSC",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 47,
           "goals": 0
@@ -82030,7 +83863,16 @@
           "leagueRaw": null,
           "country": null,
           "apps": 206,
-          "goals": 6,
+          "goals": 6
+        },
+        {
+          "years": "2021–2023",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 45,
+          "goals": 7,
           "current": true
         }
       ],
@@ -82107,12 +83949,30 @@
           "goals": 1
         },
         {
-          "years": "2024–2027",
+          "years": "2025",
           "club": "České Budějovice",
           "league": null,
           "leagueRaw": "Czech Liga",
           "country": "Czech-Republic",
           "apps": 5,
+          "goals": 0
+        },
+        {
+          "years": "2025–2026",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 16,
+          "goals": 0
+        },
+        {
+          "years": "2026–2027",
+          "club": "České Budějovice",
+          "league": null,
+          "leagueRaw": null,
+          "country": null,
+          "apps": 0,
           "goals": 0,
           "current": true
         }
@@ -82315,6 +84175,15 @@
           "goals": 0
         },
         {
+          "years": "2009–2011",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 38,
+          "goals": 4
+        },
+        {
           "years": "2011–2013",
           "club": "SV Darmstadt 98",
           "league": null,
@@ -82391,6 +84260,114 @@
       }
     },
     {
+      "id": "mike-frantz-26246",
+      "name": "Mike Frantz",
+      "displayName": "Mike Frantz",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2005–2006",
+          "club": "Borussia Neunkirchen",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 39,
+          "goals": 8
+        },
+        {
+          "years": "2006",
+          "club": "1. FC Saarbrücken II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 12,
+          "goals": 4
+        },
+        {
+          "years": "2006–2008",
+          "club": "FC Saarbrücken",
+          "league": null,
+          "leagueRaw": "Oberliga",
+          "country": null,
+          "apps": 41,
+          "goals": 14
+        },
+        {
+          "years": "2008–2008",
+          "club": "Nürnberg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 3,
+          "goals": 0
+        },
+        {
+          "years": "2008–2014",
+          "club": "1. FC Nürnberg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 125,
+          "goals": 10
+        },
+        {
+          "years": "2014–2020",
+          "club": "SC Freiburg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 150,
+          "goals": 12
+        },
+        {
+          "years": "2020–2022",
+          "club": "Hannover 96",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 21,
+          "goals": 0
+        },
+        {
+          "years": "2022–2023",
+          "club": "FC Saarbrücken",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 14,
+          "goals": 0
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2015/2016"
+          ]
+        },
+        {
+          "comp": "Play-offs 1/2",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2008/2009"
+          ]
+        }
+      ],
+      "fame": 129,
+      "fameLang": {
+        "it": 10,
+        "fr": 13,
+        "de": 1242,
+        "es": 10,
+        "pt": 5
+      }
+    },
+    {
       "id": "marco-terrazzino-26259",
       "name": "Marco Terrazzino",
       "displayName": "Marco Terrazzino",
@@ -82443,6 +84420,15 @@
           "goals": 1
         },
         {
+          "years": "2017",
+          "club": "Hoffenheim II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 3,
+          "goals": 3
+        },
+        {
           "years": "2017–2019",
           "club": "SC Freiburg",
           "league": "bundesliga",
@@ -82450,6 +84436,15 @@
           "country": null,
           "apps": 37,
           "goals": 1
+        },
+        {
+          "years": "2019",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 2,
+          "goals": 0
         },
         {
           "years": "2020",
@@ -82615,6 +84610,15 @@
           "country": null,
           "apps": 56,
           "goals": 4
+        },
+        {
+          "years": "2020–2021",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "Regionalliga - SudWest",
+          "country": "Germany",
+          "apps": 28,
+          "goals": 0
         },
         {
           "years": "2021–2022",
@@ -83214,8 +85218,8 @@
         {
           "years": "2008–2011",
           "club": "Hamburger SV",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 27,
           "goals": 2
@@ -83476,8 +85480,8 @@
         {
           "years": "2009–2011",
           "club": "FC St. Pauli",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 22,
           "goals": 2
@@ -83490,6 +85494,15 @@
           "country": null,
           "apps": 24,
           "goals": 0
+        },
+        {
+          "years": "2012",
+          "club": "Kaiserslautern II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 1
         },
         {
           "years": "2012–2013",
@@ -83912,6 +85925,89 @@
         "de": 650,
         "es": 14,
         "pt": 6
+      }
+    },
+    {
+      "id": "adil-chihi-88080",
+      "name": "Adil Chihi",
+      "displayName": "Adil Chihi",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2005–2006",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 14,
+          "goals": 2
+        },
+        {
+          "years": "2006–2014",
+          "club": "1. FC Köln",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 131,
+          "goals": 21
+        },
+        {
+          "years": "2014–2015",
+          "club": "Fulham",
+          "league": null,
+          "leagueRaw": "Championship",
+          "country": "England",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2016",
+          "club": "Esteghlal",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 5,
+          "goals": 0
+        },
+        {
+          "years": "2016",
+          "club": "FSV Frankfurt",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 6,
+          "goals": 0
+        },
+        {
+          "years": "2017",
+          "club": "IR Tanger",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 0,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2013/2014"
+          ]
+        }
+      ],
+      "fame": 148,
+      "fameLang": {
+        "it": 12,
+        "fr": 71,
+        "de": 280,
+        "es": 16,
+        "pt": 0
       }
     },
     {
@@ -84431,6 +86527,15 @@
           "goals": 12
         },
         {
+          "years": "2013",
+          "club": "Eintracht Braunschw. II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 4,
+          "goals": 0
+        },
+        {
           "years": "2014",
           "club": "Eintracht Braunschweig",
           "league": "bundesliga",
@@ -84438,6 +86543,15 @@
           "country": null,
           "apps": 11,
           "goals": 2
+        },
+        {
+          "years": "2013–2015",
+          "club": "Eintracht Braunschweig II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 6,
+          "goals": 0
         },
         {
           "years": "2015",
@@ -85744,6 +87858,15 @@
           "goals": 0
         },
         {
+          "years": "2011",
+          "club": "Greuther Fürth II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 7,
+          "goals": 0
+        },
+        {
           "years": "2011–2012",
           "club": "VfL Osnabrück",
           "league": null,
@@ -86517,6 +88640,15 @@
           "goals": 1
         },
         {
+          "years": "2021",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga - SudWest",
+          "country": "Germany",
+          "apps": 7,
+          "goals": 0
+        },
+        {
           "years": "2021–2022",
           "club": "Lechia Gdansk",
           "league": null,
@@ -87006,8 +89138,8 @@
         {
           "years": "2008–2013",
           "club": "SC Freiburg",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 123,
           "goals": 7
@@ -87029,6 +89161,15 @@
           "country": "Germany",
           "apps": 78,
           "goals": 5
+        },
+        {
+          "years": "2020–2022",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - SudWest",
+          "country": "Germany",
+          "apps": 52,
+          "goals": 4
         }
       ],
       "careerComplete": true,
@@ -87070,8 +89211,8 @@
         {
           "years": "2009–2013",
           "club": "FC Schalke 04",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 54,
           "goals": 1
@@ -87573,6 +89714,15 @@
           "goals": 3
         },
         {
+          "years": "2014",
+          "club": "Nürnberg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2014–2018",
           "club": "VfB Stuttgart",
           "league": "bundesliga",
@@ -87940,6 +90090,141 @@
       }
     },
     {
+      "id": "albert-bunjaku-26079",
+      "name": "Albert Bunjaku",
+      "displayName": "Albert Bunjaku",
+      "nationality": "Kosovo",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2004–2005",
+          "club": "FC Schaffhausen",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": null,
+          "apps": 39,
+          "goals": 3
+        },
+        {
+          "years": "2005–2006",
+          "club": "SC Paderborn 07",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 10,
+          "goals": 1
+        },
+        {
+          "years": "2006–2007",
+          "club": "Rot-Weiß Erfurt",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 74,
+          "goals": 34
+        },
+        {
+          "years": "2006–2008",
+          "club": "FC Rot-Weiß Erfurt",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 56,
+          "goals": 25
+        },
+        {
+          "years": "2008–2012",
+          "club": "1. FC Nürnberg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 55,
+          "goals": 14
+        },
+        {
+          "years": "2012–2014",
+          "club": "1. FC Kaiserslautern",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 31,
+          "goals": 13
+        },
+        {
+          "years": "2014–2016",
+          "club": "FC ST. Gallen",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": null,
+          "apps": 64,
+          "goals": 12
+        },
+        {
+          "years": "2016–2018",
+          "club": "Erzgebirge Aue",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 23,
+          "goals": 1
+        },
+        {
+          "years": "2018–2021",
+          "club": "FC Viktoria Köln",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 89,
+          "goals": 34
+        },
+        {
+          "years": "2021–2022",
+          "club": "Bonner SC",
+          "league": null,
+          "leagueRaw": "Regionalliga - Nord",
+          "country": "Germany",
+          "apps": 11,
+          "goals": 1,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Reg. Cup Mittelrhein",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2020/2021"
+          ]
+        },
+        {
+          "comp": "Play-offs 1/2",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2008/2009"
+          ]
+        },
+        {
+          "comp": "Challenge League",
+          "country": "Switzerland",
+          "count": 1,
+          "seasons": [
+            "2003/2004"
+          ]
+        }
+      ],
+      "fame": 306,
+      "fameLang": {
+        "it": 37,
+        "fr": 51,
+        "de": 440,
+        "es": 29,
+        "pt": 13
+      }
+    },
+    {
       "id": "manuel-gulde-26235",
       "name": "Manuel Gulde",
       "displayName": "Manuel Gulde",
@@ -87949,11 +90234,20 @@
         {
           "years": "2009–2011",
           "club": "1899 Hoffenheim",
-          "league": null,
-          "leagueRaw": "Bundesliga",
+          "league": "bundesliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 7,
           "goals": 0
+        },
+        {
+          "years": "2011–2012",
+          "club": "Hoffenheim II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 15,
+          "goals": 1
         },
         {
           "years": "2012–2013",
@@ -87981,6 +90275,15 @@
           "country": null,
           "apps": 172,
           "goals": 7
+        },
+        {
+          "years": "2024–2025",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
         }
       ],
       "careerComplete": true,
@@ -88074,6 +90377,95 @@
         "de": 862,
         "es": 22,
         "pt": 14
+      }
+    },
+    {
+      "id": "dominic-maroh-26485",
+      "name": "Dominic Maroh",
+      "displayName": "Dominic Maroh",
+      "nationality": "Slovenia",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2006–2008",
+          "club": "SSV Reutlingen",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 13,
+          "goals": 1
+        },
+        {
+          "years": "2008–2008",
+          "club": "Nürnberg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 8,
+          "goals": 0
+        },
+        {
+          "years": "2008–2012",
+          "club": "1. FC Nürnberg",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 76,
+          "goals": 3
+        },
+        {
+          "years": "2012–2018",
+          "club": "1. FC Köln",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 142,
+          "goals": 5
+        },
+        {
+          "years": "2018–2020",
+          "club": "KFC Uerdingen 05",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 42,
+          "goals": 1
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Reg. Cup Niederrhein",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2018/2019"
+          ]
+        },
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2013/2014"
+          ]
+        },
+        {
+          "comp": "Play-offs 1/2",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2008/2009"
+          ]
+        }
+      ],
+      "fame": 76,
+      "fameLang": {
+        "it": 8,
+        "fr": 7,
+        "de": 320,
+        "es": 9,
+        "pt": 4
       }
     },
     {
@@ -88792,6 +91184,113 @@
       }
     },
     {
+      "id": "pavel-krmas-114931",
+      "name": "Pavel Krmaš",
+      "displayName": "Pavel Krmaš",
+      "nationality": "Czech Republic",
+      "isGK": false,
+      "career": [
+        {
+          "years": "1999–2001",
+          "club": "Admira / Slavoj Prague",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 0,
+          "goals": 0
+        },
+        {
+          "years": "2001–2002",
+          "club": "Sparta Prague",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 0,
+          "goals": 0
+        },
+        {
+          "years": "2002–2003",
+          "club": "Hradec Králové",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 29,
+          "goals": 5
+        },
+        {
+          "years": "2003–2004",
+          "club": "Sparta Prague",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 0
+        },
+        {
+          "years": "2004–2007",
+          "club": "Teplice",
+          "league": null,
+          "leagueRaw": "Czech Liga",
+          "country": null,
+          "apps": 86,
+          "goals": 4
+        },
+        {
+          "years": "2007–2015",
+          "club": "SC Freiburg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 157,
+          "goals": 8
+        },
+        {
+          "years": "2015–2016",
+          "club": "Hradec Králové",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 23,
+          "goals": 2
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "FNL",
+          "country": "Czech-Republic",
+          "count": 1,
+          "seasons": [
+            "2015/2016"
+          ]
+        },
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2008/2009"
+          ]
+        },
+        {
+          "comp": "Cup",
+          "country": "Czech-Republic",
+          "count": 1,
+          "seasons": [
+            "2003/2004"
+          ]
+        }
+      ],
+      "fame": 42,
+      "fameLang": {
+        "it": 6,
+        "fr": 4,
+        "de": 54,
+        "es": 0,
+        "pt": 0
+      }
+    },
+    {
       "id": "didier-ya-konan-114934",
       "name": "Didier Ya Konan",
       "displayName": "Didier Ya Konan",
@@ -88873,6 +91372,97 @@
         "de": 569,
         "es": 52,
         "pt": 22
+      }
+    },
+    {
+      "id": "heinz-muller-114954",
+      "name": "Heinz Müller",
+      "displayName": "Heinz Müller",
+      "nationality": "Germany",
+      "isGK": true,
+      "career": [
+        {
+          "years": "1997–2001",
+          "club": "Hannover 96",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 9,
+          "goals": 0
+        },
+        {
+          "years": "2001–2002",
+          "club": "Arminia Bielefeld",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2002–2003",
+          "club": "FC St. Pauli",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 16,
+          "goals": 0
+        },
+        {
+          "years": "2003–2004",
+          "club": "Jahn Regensburg",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 4,
+          "goals": 0
+        },
+        {
+          "years": "2004–2005",
+          "club": "Odd Grenland",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 7,
+          "goals": 0
+        },
+        {
+          "years": "2005–2007",
+          "club": "Lillestrom",
+          "league": null,
+          "leagueRaw": "Eliteserien",
+          "country": null,
+          "apps": 37,
+          "goals": 0
+        },
+        {
+          "years": "2007–2009",
+          "club": "Barnsley",
+          "league": null,
+          "leagueRaw": "Championship",
+          "country": null,
+          "apps": 64,
+          "goals": 0
+        },
+        {
+          "years": "2009–2014",
+          "club": "FSV Mainz 05",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 65,
+          "goals": 0
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [],
+      "fame": 149,
+      "fameLang": {
+        "it": 13,
+        "fr": 7,
+        "de": 354,
+        "es": 0,
+        "pt": 0
       }
     },
     {
@@ -89133,8 +91723,16 @@
           "leagueRaw": "Regionalliga",
           "country": null,
           "apps": 2,
-          "goals": 0,
-          "current": true
+          "goals": 0
+        },
+        {
+          "years": "2016–2017",
+          "club": "Stuttgarter Kickers II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 15,
+          "goals": 2
         }
       ],
       "careerComplete": true,
@@ -89829,6 +92427,15 @@
           "goals": 0
         },
         {
+          "years": "2011–2012",
+          "club": "Bayer Leverkusen II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2012–2016",
           "club": "FC Ingolstadt 04",
           "league": null,
@@ -90440,6 +93047,15 @@
           "goals": 1
         },
         {
+          "years": "2013",
+          "club": "St. Pauli II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2013–2015",
           "club": "Hallescher FC",
           "league": null,
@@ -90866,6 +93482,15 @@
           "goals": 2
         },
         {
+          "years": "2016",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 3
+        },
+        {
           "years": "2017",
           "club": "Hertha BSC",
           "league": "bundesliga",
@@ -91017,6 +93642,15 @@
           "country": null,
           "apps": 44,
           "goals": 2
+        },
+        {
+          "years": "2021–2023",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Nord",
+          "country": "Germany",
+          "apps": 28,
+          "goals": 3
         }
       ],
       "careerComplete": true,
@@ -91947,6 +94581,16 @@
           "country": null,
           "apps": 327,
           "goals": 11
+        },
+        {
+          "years": "2026",
+          "club": "SC Freiburg II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 6,
+          "goals": 0,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -92127,11 +94771,29 @@
           "goals": 0
         },
         {
+          "years": "2014",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2014–2015",
           "club": "Fortuna Düsseldorf",
           "league": null,
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
+          "apps": 10,
+          "goals": 0
+        },
+        {
+          "years": "2016–2017",
+          "club": "Fortuna Düsseldorf II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
           "apps": 10,
           "goals": 0
         },
@@ -92699,6 +95361,15 @@
           "goals": 0
         },
         {
+          "years": "2005",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 3
+        },
+        {
           "years": "2006",
           "club": "Vitoria Setubal",
           "league": null,
@@ -93109,6 +95780,15 @@
           "goals": 1
         },
         {
+          "years": "2014–2015",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 4,
+          "goals": 0
+        },
+        {
           "years": "2015–2018",
           "club": "Valerenga",
           "league": null,
@@ -93188,6 +95868,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 3,
+          "goals": 0
+        },
+        {
+          "years": "2012–2013",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 6,
           "goals": 0
         },
         {
@@ -93328,6 +96017,15 @@
           "goals": 0
         },
         {
+          "years": "2014–2015",
+          "club": "Ingolstadt II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2015–2017",
           "club": "Esbjerg",
           "league": null,
@@ -93355,6 +96053,98 @@
         "de": 72,
         "es": 11,
         "pt": 0
+      }
+    },
+    {
+      "id": "deniz-naki-115072",
+      "name": "Deniz Naki",
+      "displayName": "Deniz Naki",
+      "nationality": "Turkey",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2007–2008",
+          "club": "Bayer Leverkusen II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 36,
+          "goals": 7
+        },
+        {
+          "years": "2008–2009",
+          "club": "Rot Weiss Ahlen",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 11,
+          "goals": 4
+        },
+        {
+          "years": "2009–2009",
+          "club": "St. Pauli II",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 30,
+          "goals": 7
+        },
+        {
+          "years": "2009–2012",
+          "club": "FC St. Pauli",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 71,
+          "goals": 12
+        },
+        {
+          "years": "2012–2013",
+          "club": "SC Paderborn 07",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 23,
+          "goals": 2
+        },
+        {
+          "years": "2013–2015",
+          "club": "Gençlerbirliği S.K.",
+          "league": null,
+          "leagueRaw": "Süper Lig",
+          "country": "Turkey",
+          "apps": 25,
+          "goals": 1
+        },
+        {
+          "years": "2015–2018",
+          "club": "Amed",
+          "league": null,
+          "leagueRaw": "2. Lig",
+          "country": "Turkey",
+          "apps": 73,
+          "goals": 34
+        },
+        {
+          "years": "2023",
+          "club": "SV. Kurdistan",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 1,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [],
+      "fame": 688,
+      "fameLang": {
+        "it": 17,
+        "fr": 75,
+        "de": 1149,
+        "es": 30,
+        "pt": 4
       }
     },
     {
@@ -93739,6 +96529,15 @@
           "leagueRaw": "2. Bundesliga",
           "country": null,
           "apps": 8,
+          "goals": 0
+        },
+        {
+          "years": "2009",
+          "club": "1860 München II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 10,
           "goals": 0
         },
         {
@@ -94167,9 +96966,9 @@
         {
           "years": "2011–2015",
           "club": "1. FC Kaiserslautern",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 68,
           "goals": 7
         },
@@ -95014,6 +97813,15 @@
           "goals": 0
         },
         {
+          "years": "2014",
+          "club": "Hoffenheim II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2015",
           "club": "Werder Bremen",
           "league": "bundesliga",
@@ -95340,6 +98148,15 @@
           "country": null,
           "apps": 44,
           "goals": 2
+        },
+        {
+          "years": "2023–2025",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 51,
+          "goals": 2
         }
       ],
       "careerComplete": true,
@@ -95429,6 +98246,15 @@
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2016–2017",
+          "club": "FSV Mainz 05 II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 25,
+          "goals": 5
         },
         {
           "years": "2017–2019",
@@ -95771,6 +98597,15 @@
           "goals": 0
         },
         {
+          "years": "2012–2013",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 18,
+          "goals": 1
+        },
+        {
           "years": "2013–2016",
           "club": "SC Paderborn 07",
           "league": null,
@@ -95944,6 +98779,61 @@
         "de": 107,
         "es": 0,
         "pt": 0
+      }
+    },
+    {
+      "id": "fabian-holland-25040",
+      "name": "Fabian Holland",
+      "displayName": "Fabian Holland",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2008–2011",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 68,
+          "goals": 9
+        },
+        {
+          "years": "2011–2014",
+          "club": "Hertha BSC",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 23,
+          "goals": 0
+        },
+        {
+          "years": "2014–2026",
+          "club": "SV Darmstadt 98",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 301,
+          "goals": 7
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2012/2013"
+          ]
+        }
+      ],
+      "fame": 261,
+      "fameLang": {
+        "it": 15,
+        "fr": 0,
+        "de": 435,
+        "es": 0,
+        "pt": 21
       }
     },
     {
@@ -96325,6 +99215,16 @@
           "country": "Germany",
           "apps": 52,
           "goals": 5
+        },
+        {
+          "years": "2023–2024",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 27,
+          "goals": 0,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -96886,6 +99786,16 @@
           "country": "Turkey",
           "apps": 19,
           "goals": 1
+        },
+        {
+          "years": "2025",
+          "club": "Mainz 05 II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 36,
+          "goals": 10,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -97089,6 +99999,15 @@
           "goals": 0
         },
         {
+          "years": "2014–2015",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 34,
+          "goals": 3
+        },
+        {
           "years": "2015–2015",
           "club": "Stuttgart II",
           "league": null,
@@ -97100,9 +100019,9 @@
         {
           "years": "2015–2018",
           "club": "VfB Stuttgart",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 32,
           "goals": 1
         },
@@ -98606,6 +101525,15 @@
           "goals": 0
         },
         {
+          "years": "2014",
+          "club": "Augsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 2
+        },
+        {
           "years": "2014–2014",
           "club": "Austria Vienna (Am)",
           "league": null,
@@ -99602,6 +102530,15 @@
           "goals": 0
         },
         {
+          "years": "2014",
+          "club": "Saint-Étienne II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2015",
           "club": "Deportivo La Coruna",
           "league": null,
@@ -99893,6 +102830,79 @@
       }
     },
     {
+      "id": "tobias-werner-90681",
+      "name": "Tobias Werner",
+      "displayName": "Tobias Werner",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2004–2008",
+          "club": "Carl Zeiss Jena",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 90,
+          "goals": 12
+        },
+        {
+          "years": "2008–2016",
+          "club": "FC Augsburg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 187,
+          "goals": 35
+        },
+        {
+          "years": "2016–2017",
+          "club": "VfB Stuttgart",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 6,
+          "goals": 0
+        },
+        {
+          "years": "2017–2018",
+          "club": "1. FC Nürnberg",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 26,
+          "goals": 2
+        },
+        {
+          "years": "2018–2019",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 16,
+          "goals": 0
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2016/2017"
+          ]
+        }
+      ],
+      "fame": 59,
+      "fameLang": {
+        "it": 8,
+        "fr": 8,
+        "de": 393,
+        "es": 10,
+        "pt": 0
+      }
+    },
+    {
       "id": "ozkan-y-ld-r-m-90684",
       "name": "Özkan Yıldırım",
       "displayName": "Özkan Yıldırım",
@@ -100043,6 +103053,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2012–2015",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 27,
           "goals": 0
         },
         {
@@ -100398,6 +103417,15 @@
           "country": "Germany",
           "apps": 19,
           "goals": 2
+        },
+        {
+          "years": "2014",
+          "club": "FSV Mainz 05 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
         },
         {
           "years": "2014–2015",
@@ -101683,9 +104711,9 @@
         {
           "years": "2012–2015",
           "club": "1. FC Nürnberg",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 54,
           "goals": 3
         },
@@ -101899,6 +104927,15 @@
           "goals": 2
         },
         {
+          "years": "2015–2016",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 4,
+          "goals": 0
+        },
+        {
           "years": "2016–2016",
           "club": "Angers SCO II",
           "league": null,
@@ -102034,6 +105071,15 @@
           "goals": 0
         },
         {
+          "years": "2015–2017",
+          "club": "Wolfsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 7,
+          "goals": 0
+        },
+        {
           "years": "2019–2020",
           "club": "Borussia M'gladbach II",
           "league": null,
@@ -102124,6 +105170,15 @@
           "goals": 0
         },
         {
+          "years": "2015–2016",
+          "club": "Augsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 5,
+          "goals": 2
+        },
+        {
           "years": "2016–2016",
           "club": "Nürnberg II",
           "league": null,
@@ -102151,13 +105206,22 @@
           "goals": 0
         },
         {
-          "years": "2018–2019",
+          "years": "2018–2018",
           "club": "SpVgg Greuther Fürth",
           "league": null,
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
           "apps": 5,
           "goals": 1
+        },
+        {
+          "years": "2018–2020",
+          "club": "Greuther Fürth II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 8,
+          "goals": 0
         }
       ],
       "careerComplete": true,
@@ -102454,9 +105518,9 @@
         {
           "years": "2014–2017",
           "club": "RB Leipzig",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 51,
           "goals": 0
         },
@@ -102605,6 +105669,16 @@
           "country": "Turkey",
           "apps": 9,
           "goals": 2
+        },
+        {
+          "years": "2023–2025",
+          "club": "Greuther Fürth II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 35,
+          "goals": 1,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -102646,9 +105720,9 @@
         {
           "years": "2010–2013",
           "club": "SpVgg Greuther Fürth",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 62,
           "goals": 6
         },
@@ -103878,6 +106952,15 @@
         },
         {
           "years": "2013",
+          "club": "Fortuna Düsseldorf II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2013",
           "club": "FSV Mainz 05",
           "league": "bundesliga",
           "leagueRaw": null,
@@ -103887,11 +106970,29 @@
         },
         {
           "years": "2014",
+          "club": "FSV Mainz 05 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2014",
           "club": "SC Freiburg",
           "league": "bundesliga",
           "leagueRaw": null,
           "country": null,
           "apps": 12,
+          "goals": 0
+        },
+        {
+          "years": "2015",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
           "goals": 0
         },
         {
@@ -104558,9 +107659,9 @@
         {
           "years": "2013–2017",
           "club": "SC Freiburg",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 81,
           "goals": 18
         },
@@ -106225,6 +109326,61 @@
       }
     },
     {
+      "id": "jan-hochscheidt-25099",
+      "name": "Jan Hochscheidt",
+      "displayName": "Jan Hochscheidt",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2006–2008",
+          "club": "Energie Cottbus II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 42,
+          "goals": 5
+        },
+        {
+          "years": "2008–2013",
+          "club": "Erzgebirge Aue",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": null,
+          "apps": 164,
+          "goals": 26
+        },
+        {
+          "years": "2013–2018",
+          "club": "Eintracht Braunschweig",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 109,
+          "goals": 12
+        },
+        {
+          "years": "2018–2022",
+          "club": "Erzgebirge Aue",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 116,
+          "goals": 19
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [],
+      "fame": 32,
+      "fameLang": {
+        "it": 6,
+        "fr": 0,
+        "de": 214,
+        "es": 0,
+        "pt": 0
+      }
+    },
+    {
       "id": "paul-seguin-25161",
       "name": "Paul Seguin",
       "displayName": "Paul Seguin",
@@ -106248,6 +109404,15 @@
           "country": null,
           "apps": 26,
           "goals": 1
+        },
+        {
+          "years": "2017",
+          "club": "Wolfsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 0
         },
         {
           "years": "2018",
@@ -106355,6 +109520,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 5,
+          "goals": 0
+        },
+        {
+          "years": "2015",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
           "goals": 0
         },
         {
@@ -106480,6 +109654,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 8,
+          "goals": 1
+        },
+        {
+          "years": "2014",
+          "club": "Wolfsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 6,
           "goals": 1
         },
         {
@@ -107172,6 +110355,15 @@
           "goals": 1
         },
         {
+          "years": "2015–2016",
+          "club": "Borussia Dortmund II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 28,
+          "goals": 15
+        },
+        {
           "years": "2016–2016",
           "club": "FC St. Pauli",
           "league": null,
@@ -107470,6 +110662,15 @@
           "country": "Germany",
           "apps": 21,
           "goals": 0
+        },
+        {
+          "years": "2025–2026",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 17,
+          "goals": 0
         }
       ],
       "careerComplete": true,
@@ -107602,6 +110803,106 @@
       }
     },
     {
+      "id": "benjamin-kessel-26269",
+      "name": "Benjamin Kessel",
+      "displayName": "Benjamin Kessel",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2006–2007",
+          "club": "1. FC Kaiserslautern II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 17,
+          "goals": 0
+        },
+        {
+          "years": "2007–2008",
+          "club": "Wormatia Worms",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 32,
+          "goals": 1
+        },
+        {
+          "years": "2008–2010",
+          "club": "FSV Mainz 05 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 61,
+          "goals": 6
+        },
+        {
+          "years": "2010–2015",
+          "club": "Eintracht Braunschweig",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 101,
+          "goals": 8
+        },
+        {
+          "years": "2015–2017",
+          "club": "Union Berlin",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 40,
+          "goals": 6
+        },
+        {
+          "years": "2017–2018",
+          "club": "1. FC Kaiserslautern",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 24,
+          "goals": 1
+        },
+        {
+          "years": "2018–2018",
+          "club": "FC Saarbrücken",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 14,
+          "goals": 1
+        },
+        {
+          "years": "2018–2021",
+          "club": "Eintracht Braunschweig",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 66,
+          "goals": 6
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "3. Liga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2010/2011"
+          ]
+        }
+      ],
+      "fame": 72,
+      "fameLang": {
+        "it": 4,
+        "fr": 0,
+        "de": 288,
+        "es": 0,
+        "pt": 0
+      }
+    },
+    {
       "id": "philipp-hofmann-26287",
       "name": "Philipp Hofmann",
       "displayName": "Philipp Hofmann",
@@ -107634,6 +110935,15 @@
           "country": "Germany",
           "apps": 31,
           "goals": 8
+        },
+        {
+          "years": "2014",
+          "club": "Ingolstadt II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 3,
+          "goals": 6
         },
         {
           "years": "2014",
@@ -108004,12 +111314,21 @@
           "goals": 1
         },
         {
-          "years": "2015–2017",
+          "years": "2015–2016",
           "club": "Borussia Dortmund",
           "league": "bundesliga",
           "leagueRaw": null,
           "country": null,
           "apps": 7,
+          "goals": 0
+        },
+        {
+          "years": "2016–2018",
+          "club": "Borussia Dortmund II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 6,
           "goals": 0
         },
         {
@@ -110564,6 +113883,98 @@
       }
     },
     {
+      "id": "gideon-jung-24867",
+      "name": "Gideon Jung",
+      "displayName": "Gideon Jung",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2013–2014",
+          "club": "Rot-weiss Oberhausen",
+          "league": null,
+          "leagueRaw": "Regionalliga West",
+          "country": null,
+          "apps": 1,
+          "goals": 1
+        },
+        {
+          "years": "2014–2015",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 7,
+          "goals": 2
+        },
+        {
+          "years": "2015–2021",
+          "club": "Hamburger SV",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 133,
+          "goals": 2
+        },
+        {
+          "years": "2021–2021",
+          "club": "Greuther Fürth II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Nord",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 1
+        },
+        {
+          "years": "2021–2025",
+          "club": "SpVgg Greuther Fürth",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 75,
+          "goals": 2
+        },
+        {
+          "years": "2025–2025",
+          "club": "Kayserispor",
+          "league": null,
+          "leagueRaw": "Süper Lig",
+          "country": "Turkey",
+          "apps": 4,
+          "goals": 0
+        },
+        {
+          "years": "2025–2027",
+          "club": "Alemannia Aachen",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 5,
+          "goals": 0,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "UEFA U21 Championship",
+          "country": "Europe",
+          "count": 1,
+          "seasons": [
+            "2015/2017"
+          ]
+        }
+      ],
+      "fame": 225,
+      "fameLang": {
+        "it": 22,
+        "fr": 12,
+        "de": 522,
+        "es": 17,
+        "pt": 0
+      }
+    },
+    {
       "id": "marnon-thomas-busch-24897",
       "name": "Marnon-Thomas Busch",
       "displayName": "Marnon Busch",
@@ -110587,6 +113998,15 @@
           "country": null,
           "apps": 9,
           "goals": 1
+        },
+        {
+          "years": "2015–2016",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 28,
+          "goals": 0
         },
         {
           "years": "2016",
@@ -111324,9 +114744,9 @@
         {
           "years": "2013–2016",
           "club": "1. FC Köln",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 74,
           "goals": 6
         },
@@ -111543,9 +114963,9 @@
         {
           "years": "2014–2016",
           "club": "SC Freiburg",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 5,
           "goals": 0
         },
@@ -111559,6 +114979,15 @@
           "goals": 3
         },
         {
+          "years": "2017",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 1,
+          "goals": 2
+        },
+        {
           "years": "2018",
           "club": "SC Freiburg",
           "league": "bundesliga",
@@ -111568,6 +114997,15 @@
           "goals": 1
         },
         {
+          "years": "2019–2020",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2020–2022",
           "club": "1. FC Magdeburg",
           "league": null,
@@ -111575,6 +115013,16 @@
           "country": "Germany",
           "apps": 31,
           "goals": 3
+        },
+        {
+          "years": "2024",
+          "club": "1. FC Magdeburg II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 1,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -111632,9 +115080,9 @@
         {
           "years": "2014–2019",
           "club": "VfB Stuttgart",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 115,
           "goals": 2
         },
@@ -111916,6 +115364,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 8,
+          "goals": 0
+        },
+        {
+          "years": "2016–2017",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
           "goals": 0
         },
         {
@@ -114090,6 +117547,15 @@
         },
         {
           "years": "2015",
+          "club": "Rennes II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 2,
+          "goals": 1
+        },
+        {
+          "years": "2015",
           "club": "Köln II",
           "league": null,
           "leagueRaw": "Regionalliga",
@@ -114492,6 +117958,15 @@
           "goals": 0
         },
         {
+          "years": "2023",
+          "club": "Sochaux II",
+          "league": null,
+          "leagueRaw": "National 3 - Group M",
+          "country": "France",
+          "apps": 3,
+          "goals": 1
+        },
+        {
           "years": "2023–2024",
           "club": "Gençlerbirliği S.K.",
           "league": null,
@@ -114706,6 +118181,15 @@
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
           "apps": 23,
+          "goals": 0
+        },
+        {
+          "years": "2020",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 1,
           "goals": 0
         },
         {
@@ -115230,6 +118714,15 @@
           "goals": 0
         },
         {
+          "years": "2016–2018",
+          "club": "Bayern München II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 60,
+          "goals": 27
+        },
+        {
           "years": "2018–2022",
           "club": "VfL Bochum",
           "league": null,
@@ -115608,8 +119101,16 @@
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
           "apps": 8,
-          "goals": 0,
-          "current": true
+          "goals": 0
+        },
+        {
+          "years": "2019",
+          "club": "Ingolstadt II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 2,
+          "goals": 0
         }
       ],
       "careerComplete": true,
@@ -115812,6 +119313,15 @@
           "leagueRaw": "Ekstraklasa",
           "country": "Poland",
           "apps": 9,
+          "goals": 2
+        },
+        {
+          "years": "2021–2022",
+          "club": "Lech Poznań II",
+          "league": null,
+          "leagueRaw": "II Liga - East",
+          "country": "Poland",
+          "apps": 1,
           "goals": 2
         },
         {
@@ -116028,6 +119538,98 @@
       }
     },
     {
+      "id": "iver-tobias-r-rvik-fossum-25378",
+      "name": "Iver Tobias Rørvik Fossum",
+      "displayName": "Iver Fossum",
+      "nationality": "Norway",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2013–2015",
+          "club": "Stromsgodset",
+          "league": null,
+          "leagueRaw": "Eliteserien",
+          "country": null,
+          "apps": 60,
+          "goals": 14
+        },
+        {
+          "years": "2015–2019",
+          "club": "Hannover 96",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 62,
+          "goals": 2
+        },
+        {
+          "years": "2019–2020",
+          "club": "AaB",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 121,
+          "goals": 23
+        },
+        {
+          "years": "2019–2023",
+          "club": "Aalborg",
+          "league": null,
+          "leagueRaw": "Superliga",
+          "country": "Denmark",
+          "apps": 121,
+          "goals": 23
+        },
+        {
+          "years": "2023–2023",
+          "club": "FC Midtjylland",
+          "league": null,
+          "leagueRaw": "Superliga",
+          "country": "Denmark",
+          "apps": 4,
+          "goals": 0
+        },
+        {
+          "years": "2023–2025",
+          "club": "Kortrijk",
+          "league": null,
+          "leagueRaw": "Jupiler Pro League",
+          "country": "Belgium",
+          "apps": 40,
+          "goals": 0
+        },
+        {
+          "years": "2025–2027",
+          "club": "Rosenborg",
+          "league": null,
+          "leagueRaw": "Eliteserien",
+          "country": "Norway",
+          "apps": 22,
+          "goals": 2,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "Eliteserien",
+          "country": "Norway",
+          "count": 1,
+          "seasons": [
+            "2013"
+          ]
+        }
+      ],
+      "fame": 309,
+      "fameLang": {
+        "it": 26,
+        "fr": 13,
+        "de": 34,
+        "es": 19,
+        "pt": 0
+      }
+    },
+    {
       "id": "noah-joel-sarenren-bazee-25385",
       "name": "Noah Joel Sarenren Bazee",
       "displayName": "Noah Sarenren Bazee",
@@ -116046,9 +119648,9 @@
         {
           "years": "2015–2019",
           "club": "Hannover 96",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 28,
           "goals": 1
         },
@@ -116283,9 +119885,9 @@
         {
           "years": "2012–2015",
           "club": "Metz",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 106,
           "goals": 11
         },
@@ -116305,6 +119907,15 @@
           "leagueRaw": "Regionalliga",
           "country": null,
           "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2018",
+          "club": "FSV Mainz 05 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 3,
           "goals": 0
         },
         {
@@ -116876,7 +120487,16 @@
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
           "apps": 18,
-          "goals": 1,
+          "goals": 1
+        },
+        {
+          "years": "2026",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0,
           "current": true
         }
       ],
@@ -117032,6 +120652,25 @@
           "country": "Germany",
           "apps": 13,
           "goals": 1
+        },
+        {
+          "years": "2025",
+          "club": "Fortuna Düsseldorf II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 9,
+          "goals": 2
+        },
+        {
+          "years": "2026–2027",
+          "club": "Fortuna Düsseldorf II",
+          "league": null,
+          "leagueRaw": null,
+          "country": null,
+          "apps": 0,
+          "goals": 0,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -118544,6 +122183,15 @@
           "goals": 0
         },
         {
+          "years": "2016",
+          "club": "Lille II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 4,
+          "goals": 4
+        },
+        {
           "years": "2017",
           "club": "Auxerre",
           "league": null,
@@ -118564,9 +122212,9 @@
         {
           "years": "2016–2018",
           "club": "1. FC Köln",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 37,
           "goals": 6
         },
@@ -118760,6 +122408,15 @@
           "country": "Germany",
           "apps": 28,
           "goals": 5
+        },
+        {
+          "years": "2020",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 2,
+          "goals": 1
         },
         {
           "years": "2020–2022",
@@ -119013,6 +122670,44 @@
         "fr": 20,
         "de": 532,
         "es": 22,
+        "pt": 0
+      }
+    },
+    {
+      "id": "bakery-jatta-24880",
+      "name": "Bakery Jatta",
+      "displayName": "Bakery Jatta",
+      "nationality": "Gambia",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2016–2016",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 16,
+          "goals": 11
+        },
+        {
+          "years": "2016–2026",
+          "club": "Hamburger SV",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 216,
+          "goals": 26,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [],
+      "fame": 1118,
+      "fameLang": {
+        "it": 66,
+        "fr": 70,
+        "de": 3218,
+        "es": 56,
         "pt": 0
       }
     },
@@ -119994,9 +123689,9 @@
         {
           "years": "2020–2026",
           "club": "SpVgg Greuther Fürth",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 117,
           "goals": 1
         }
@@ -120293,6 +123988,15 @@
           "goals": 0
         },
         {
+          "years": "2017–2018",
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 30,
+          "goals": 3
+        },
+        {
           "years": "2018",
           "club": "SV Wehen",
           "league": null,
@@ -120400,6 +124104,15 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 84,
+          "goals": 0
+        },
+        {
+          "years": "2017–2019",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 52,
           "goals": 0
         },
         {
@@ -120659,6 +124372,97 @@
         "de": 931,
         "es": 67,
         "pt": 10
+      }
+    },
+    {
+      "id": "amir-abrashi-26245",
+      "name": "Amir Abrashi",
+      "displayName": "Amir Abrashi",
+      "nationality": "Albania",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2007",
+          "club": "Winterthur II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 16,
+          "goals": 2
+        },
+        {
+          "years": "2007–2010",
+          "club": "FC Winterthur",
+          "league": null,
+          "leagueRaw": "Challenge League",
+          "country": null,
+          "apps": 55,
+          "goals": 4
+        },
+        {
+          "years": "2010–2015",
+          "club": "Grasshoppers",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": null,
+          "apps": 127,
+          "goals": 6
+        },
+        {
+          "years": "2015–2020",
+          "club": "SC Freiburg",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 93,
+          "goals": 4
+        },
+        {
+          "years": "2020–2021",
+          "club": "FC Basel 1893",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": "Switzerland",
+          "apps": 10,
+          "goals": 0
+        },
+        {
+          "years": "2021–2026",
+          "club": "Grasshoppers",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": "Switzerland",
+          "apps": 123,
+          "goals": 0,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2015/2016"
+          ]
+        },
+        {
+          "comp": "Schweizer Pokal",
+          "country": "Switzerland",
+          "count": 1,
+          "seasons": [
+            "2012/2013"
+          ]
+        }
+      ],
+      "fame": 549,
+      "fameLang": {
+        "it": 85,
+        "fr": 66,
+        "de": 720,
+        "es": 24,
+        "pt": 8
       }
     },
     {
@@ -121295,6 +125099,15 @@
           "goals": 1
         },
         {
+          "years": "2019",
+          "club": "Wolfsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2020",
           "club": "Kayserispor",
           "league": null,
@@ -121716,6 +125529,15 @@
         },
         {
           "years": "2019",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 3
+        },
+        {
+          "years": "2019",
           "club": "Hannover 96",
           "league": null,
           "leagueRaw": "2. Bundesliga",
@@ -121906,6 +125728,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 3,
+          "goals": 1
+        },
+        {
+          "years": "2018–2019",
+          "club": "Hoffenheim II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 9,
           "goals": 1
         },
         {
@@ -122799,9 +126630,9 @@
         {
           "years": "2016–2018",
           "club": "VfB Stuttgart",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 46,
           "goals": 1
         },
@@ -122890,13 +126721,22 @@
       "isGK": false,
       "career": [
         {
-          "years": "2017–2018",
+          "years": "2017–2017",
           "club": "1. FC Köln",
           "league": "bundesliga",
           "leagueRaw": null,
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2017–2019",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 64,
+          "goals": 7
         },
         {
           "years": "2019–2020",
@@ -124379,6 +128219,15 @@
           "goals": 0
         },
         {
+          "years": "2016",
+          "club": "Freiburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 8,
+          "goals": 2
+        },
+        {
           "years": "2016–2017",
           "club": "1. FC Heidenheim",
           "league": null,
@@ -124732,6 +128581,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2019",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 1,
           "goals": 0
         },
         {
@@ -125397,6 +129255,15 @@
           "country": null,
           "apps": 12,
           "goals": 3
+        },
+        {
+          "years": "2019",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 4,
+          "goals": 2
         },
         {
           "years": "2020",
@@ -128482,6 +132349,24 @@
           "goals": 0
         },
         {
+          "years": "2017",
+          "club": "1860 München II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 6,
+          "goals": 1
+        },
+        {
+          "years": "2016",
+          "club": "1860 Munich II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 6,
+          "goals": 1
+        },
+        {
           "years": "2017–2018",
           "club": "Fortuna Düsseldorf",
           "league": null,
@@ -128809,6 +132694,15 @@
           "country": "Netherlands",
           "apps": 9,
           "goals": 1
+        },
+        {
+          "years": "2020",
+          "club": "Jong Utrecht",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": "Netherlands",
+          "apps": 2,
+          "goals": 3
         },
         {
           "years": "2020",
@@ -129999,6 +133893,15 @@
           "goals": 6
         },
         {
+          "years": "2022–2023",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2023–2024",
           "club": "1. FC Nürnberg",
           "league": null,
@@ -130802,6 +134705,15 @@
           "country": "Germany",
           "apps": 25,
           "goals": 1
+        },
+        {
+          "years": "2025–2026",
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 8,
+          "goals": 0
         },
         {
           "years": "2026–2027",
@@ -131717,6 +135629,15 @@
           "goals": 2
         },
         {
+          "years": "2025–2026",
+          "club": "1. FC Köln II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 21,
+          "goals": 7
+        },
+        {
           "years": "2026–2027",
           "club": "1.FC Köln",
           "league": null,
@@ -132323,6 +136244,15 @@
           "country": null,
           "apps": 59,
           "goals": 2
+        },
+        {
+          "years": "2024–2025",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 2,
+          "goals": 0
         }
       ],
       "careerComplete": true,
@@ -132548,6 +136478,15 @@
           "country": null,
           "apps": 18,
           "goals": 4
+        },
+        {
+          "years": "2023",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
         },
         {
           "years": "2023",
@@ -132884,6 +136823,44 @@
         "fr": 40,
         "de": 735,
         "es": 0,
+        "pt": 0
+      }
+    },
+    {
+      "id": "marton-dardai-199934",
+      "name": "Márton Dárdai",
+      "displayName": "Márton Dárdai",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2019–2020",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 6,
+          "goals": 0
+        },
+        {
+          "years": "2020–2026",
+          "club": "Hertha BSC",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 138,
+          "goals": 1,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [],
+      "fame": 1173,
+      "fameLang": {
+        "it": 94,
+        "fr": 74,
+        "de": 688,
+        "es": 59,
         "pt": 0
       }
     },
@@ -134424,6 +138401,15 @@
           "goals": 0
         },
         {
+          "years": "2024–2025",
+          "club": "Augsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 8,
+          "goals": 1
+        },
+        {
           "years": "2025–2027",
           "club": "Kyoto Sanga",
           "league": null,
@@ -134571,6 +138557,15 @@
           "goals": 0
         },
         {
+          "years": "2017–2018",
+          "club": "Fortuna Düsseldorf II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 22,
+          "goals": 1
+        },
+        {
           "years": "2018–2021",
           "club": "Arminia Bielefeld",
           "league": "bundesliga",
@@ -134604,6 +138599,15 @@
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
           "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2024",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 4,
           "goals": 0
         },
         {
@@ -134689,6 +138693,15 @@
           "country": "Portugal",
           "apps": 16,
           "goals": 4
+        },
+        {
+          "years": "2023",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
         },
         {
           "years": "2024",
@@ -134903,9 +138916,9 @@
         {
           "years": "2019–2022",
           "club": "VfB Stuttgart",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 71,
           "goals": 8
         },
@@ -136286,6 +140299,15 @@
           "goals": 1
         },
         {
+          "years": "2025",
+          "club": "Holstein Kiel II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2025–2026",
           "club": "1. FC Magdeburg",
           "league": null,
@@ -136484,6 +140506,88 @@
       }
     },
     {
+      "id": "henning-matriciani-178375",
+      "name": "Henning Matriciani",
+      "displayName": "Henning Matriciani",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2018–2019",
+          "club": "SV Lippstadt",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 17,
+          "goals": 0
+        },
+        {
+          "years": "2018–2020",
+          "club": "Lippstadt 08",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 17,
+          "goals": 0
+        },
+        {
+          "years": "2020–2020",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - SudWest",
+          "country": "Germany",
+          "apps": 30,
+          "goals": 0
+        },
+        {
+          "years": "2020–2024",
+          "club": "FC Schalke 04",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 60,
+          "goals": 0
+        },
+        {
+          "years": "2024–2025",
+          "club": "Waldhof Mannheim",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 33,
+          "goals": 1
+        },
+        {
+          "years": "2025–2026",
+          "club": "FC Schalke 04",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2021/2022"
+          ]
+        }
+      ],
+      "fame": 367,
+      "fameLang": {
+        "it": 148,
+        "fr": 31,
+        "de": 1150,
+        "es": 0,
+        "pt": 0
+      }
+    },
+    {
       "id": "jan-jakob-olschowsky-178405",
       "name": "Jan Jakob Olschowsky",
       "displayName": "Jan Olschowsky",
@@ -136509,6 +140613,15 @@
           "goals": 0
         },
         {
+          "years": "2021–2022",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Nord",
+          "country": "Germany",
+          "apps": 27,
+          "goals": 0
+        },
+        {
           "years": "2022–2023",
           "club": "Borussia Mönchengladbach",
           "league": "bundesliga",
@@ -136516,6 +140629,15 @@
           "country": null,
           "apps": 21,
           "goals": 11
+        },
+        {
+          "years": "2023–2024",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 12,
+          "goals": 0
         },
         {
           "years": "2024–2026",
@@ -136686,9 +140808,9 @@
         {
           "years": "2020–2023",
           "club": "Werder Bremen",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 55,
           "goals": 1
         },
@@ -136813,6 +140935,15 @@
           "goals": 0
         },
         {
+          "years": "2021",
+          "club": "Borussia M'gladbach II",
+          "league": null,
+          "leagueRaw": "Regionalliga - SudWest",
+          "country": "Germany",
+          "apps": 6,
+          "goals": 0
+        },
+        {
           "years": "2021–2022",
           "club": "St. Truiden",
           "league": null,
@@ -136868,6 +140999,80 @@
         "de": 3373,
         "es": 94,
         "pt": 44
+      }
+    },
+    {
+      "id": "mehmet-can-ayd-n-203018",
+      "name": "Mehmet Can Aydın",
+      "displayName": "Mehmet-Can Aydın",
+      "nationality": "Türkiye",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2020–2020",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - SudWest",
+          "country": "Germany",
+          "apps": 5,
+          "goals": 0
+        },
+        {
+          "years": "2020–2023",
+          "club": "FC Schalke 04",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 40,
+          "goals": 1
+        },
+        {
+          "years": "2023–2024",
+          "club": "Trabzonspor",
+          "league": null,
+          "leagueRaw": "Süper Lig",
+          "country": "Turkey",
+          "apps": 23,
+          "goals": 0
+        },
+        {
+          "years": "2024–2024",
+          "club": "FC Schalke 04",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 29,
+          "goals": 0
+        },
+        {
+          "years": "2024–2027",
+          "club": "Eintracht Braunschweig",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": "Germany",
+          "apps": 65,
+          "goals": 5,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [
+        {
+          "comp": "2. Bundesliga",
+          "country": "Germany",
+          "count": 1,
+          "seasons": [
+            "2021/2022"
+          ]
+        }
+      ],
+      "fame": 224,
+      "fameLang": {
+        "it": 23,
+        "fr": 21,
+        "de": 423,
+        "es": 0,
+        "pt": 0
       }
     },
     {
@@ -137701,6 +141906,15 @@
           "country": null,
           "apps": 10,
           "goals": 1
+        },
+        {
+          "years": "2023",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 10,
+          "goals": 3
         },
         {
           "years": "2024",
@@ -139416,6 +143630,15 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 6,
+          "goals": 0
+        },
+        {
+          "years": "2023–2024",
+          "club": "FSV Mainz 05 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 11,
           "goals": 0
         },
         {
@@ -142551,9 +146774,9 @@
         {
           "years": "2018–2022",
           "club": "Toulouse",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 48,
           "goals": 10
         },
@@ -143716,12 +147939,21 @@
           "goals": 0
         },
         {
-          "years": "2019–2020",
+          "years": "2019–2019",
           "club": "Toulouse",
           "league": "ligue1",
           "leagueRaw": null,
           "country": null,
           "apps": 10,
+          "goals": 0
+        },
+        {
+          "years": "2019–2021",
+          "club": "Toulouse II",
+          "league": null,
+          "leagueRaw": "National 3 - Group M",
+          "country": "France",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -143740,6 +147972,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 20,
+          "goals": 0
+        },
+        {
+          "years": "2023–2024",
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 4,
           "goals": 0
         },
         {
@@ -144141,6 +148382,15 @@
           "goals": 0
         },
         {
+          "years": "2024–2025",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2025–2027",
           "club": "Botev Plovdiv",
           "league": null,
@@ -144302,6 +148552,15 @@
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
           "apps": 20,
+          "goals": 0
+        },
+        {
+          "years": "2022",
+          "club": "Nürnberg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Nord",
+          "country": "Germany",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -144713,9 +148972,9 @@
         {
           "years": "2022–2025",
           "club": "Hertha BSC",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 72,
           "goals": 10
         },
@@ -144758,13 +149017,22 @@
           "goals": 0
         },
         {
-          "years": "2024–2025",
+          "years": "2024–2024",
           "club": "VfB Stuttgart",
           "league": "bundesliga",
           "leagueRaw": null,
           "country": null,
           "apps": 9,
-          "goals": 1,
+          "goals": 1
+        },
+        {
+          "years": "2024–2026",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 25,
+          "goals": 3,
           "current": true
         }
       ],
@@ -144855,6 +149123,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 26,
+          "goals": 0
+        },
+        {
+          "years": "2025",
+          "club": "Augsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -145203,12 +149480,30 @@
         },
         {
           "years": "2023",
+          "club": "Hoffenheim II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 20,
+          "goals": 7
+        },
+        {
+          "years": "2023",
           "club": "Hannover 96",
           "league": null,
           "leagueRaw": "2. Bundesliga",
           "country": "Germany",
           "apps": 4,
           "goals": 0
+        },
+        {
+          "years": "2024",
+          "club": "Hannover 96 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 8,
+          "goals": 9
         },
         {
           "years": "2024–2025",
@@ -145678,9 +149973,9 @@
         {
           "years": "2022–2025",
           "club": "Hertha BSC",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 48,
           "goals": 7
         },
@@ -145732,6 +150027,15 @@
           "goals": 1
         },
         {
+          "years": "2018–2019",
+          "club": "Jong Ajax",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": "Netherlands",
+          "apps": 22,
+          "goals": 10
+        },
+        {
           "years": "2019",
           "club": "Utrecht",
           "league": null,
@@ -145739,6 +150043,15 @@
           "country": null,
           "apps": 13,
           "goals": 0
+        },
+        {
+          "years": "2019",
+          "club": "Jong Utrecht",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": "Netherlands",
+          "apps": 3,
+          "goals": 2
         },
         {
           "years": "2020–2023",
@@ -147066,6 +151379,15 @@
           "goals": 0
         },
         {
+          "years": "2017",
+          "club": "Sochaux II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 6,
+          "goals": 0
+        },
+        {
           "years": "2017–2019",
           "club": "Clermont Foot",
           "league": null,
@@ -147081,6 +151403,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 12,
+          "goals": 0
+        },
+        {
+          "years": "2020",
+          "club": "Saint-Étienne II",
+          "league": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
+          "apps": 1,
           "goals": 0
         },
         {
@@ -147347,6 +151678,15 @@
           "league": null,
           "leagueRaw": "2. Liga",
           "country": "Austria",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2022",
+          "club": "Austria Wien II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
           "apps": 1,
           "goals": 0
         },
@@ -148893,6 +153233,15 @@
         },
         {
           "years": "2018",
+          "club": "Würzburger Kickers II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2018",
           "club": "Ingolstadt II",
           "league": null,
           "leagueRaw": "Regionalliga",
@@ -149525,6 +153874,15 @@
           "country": "Germany",
           "apps": 24,
           "goals": 2
+        },
+        {
+          "years": "2022",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Nord",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
         },
         {
           "years": "2022–2022",
@@ -150331,6 +154689,15 @@
           "goals": 0
         },
         {
+          "years": "2025",
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2026",
           "club": "1. FC Heidenheim",
           "league": "bundesliga",
@@ -150411,6 +154778,15 @@
           "country": "Germany",
           "apps": 11,
           "goals": 0
+        },
+        {
+          "years": "2023",
+          "club": "1. FC Magdeburg II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 10,
+          "goals": 13
         },
         {
           "years": "2023",
@@ -151243,6 +155619,15 @@
           "country": "Germany",
           "apps": 17,
           "goals": 3
+        },
+        {
+          "years": "2024",
+          "club": "Schalke 04 II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
         },
         {
           "years": "2024–2026",
@@ -152446,6 +156831,15 @@
           "goals": 4
         },
         {
+          "years": "2018",
+          "club": "Nancy II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2018–2022",
           "club": "Saint Etienne",
           "league": "ligue1",
@@ -152599,6 +156993,15 @@
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
+          "apps": 50,
+          "goals": 47
+        },
+        {
+          "years": "2012–2014",
+          "club": "Dinamo Tbilisi II",
+          "league": null,
+          "leagueRaw": "Erovnuli Liga 2",
+          "country": "Georgia",
           "apps": 50,
           "goals": 47
         },
@@ -154180,8 +158583,16 @@
           "leagueRaw": null,
           "country": null,
           "apps": 24,
-          "goals": 2,
-          "current": true
+          "goals": 2
+        },
+        {
+          "years": "2025",
+          "club": "St. Pauli II",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 3,
+          "goals": 0
         }
       ],
       "careerComplete": true,
@@ -154361,6 +158772,15 @@
           "leagueRaw": "Eredivisie",
           "country": "Netherlands",
           "apps": 4,
+          "goals": 0
+        },
+        {
+          "years": "2023",
+          "club": "Jong Utrecht",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": "Netherlands",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -154768,6 +159188,15 @@
         },
         {
           "years": "2023",
+          "club": "Lorient II",
+          "league": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2023",
           "club": "Clermont Foot",
           "league": "ligue1",
           "leagueRaw": null,
@@ -155097,6 +159526,80 @@
         "de": 1099,
         "es": 892,
         "pt": 172
+      }
+    },
+    {
+      "id": "phil-harres-202514",
+      "name": "Phil Harres",
+      "displayName": "Phil Harres",
+      "nationality": "Germany",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2021–2022",
+          "club": "SSV Ulm 1846",
+          "league": null,
+          "leagueRaw": "Regionalliga - Nord",
+          "country": "Germany",
+          "apps": 34,
+          "goals": 8
+        },
+        {
+          "years": "2022",
+          "club": "Dynamo Dresden",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": "Germany",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2023",
+          "club": "Viktoria Berlin",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 28,
+          "goals": 8
+        },
+        {
+          "years": "2023",
+          "club": "FC 08 Homburg",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 34,
+          "goals": 24
+        },
+        {
+          "years": "2023–2024",
+          "club": "FC Homburg",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 34,
+          "goals": 24
+        },
+        {
+          "years": "2024–2026",
+          "club": "Holstein Kiel",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 60,
+          "goals": 18,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [],
+      "fame": 210,
+      "fameLang": {
+        "it": 21,
+        "fr": 13,
+        "de": 718,
+        "es": 0,
+        "pt": 0
       }
     },
     {
@@ -157267,6 +161770,24 @@
           "goals": 0
         },
         {
+          "years": "2024",
+          "club": "Quevilly II",
+          "league": null,
+          "leagueRaw": "National 3 - Group M",
+          "country": "France",
+          "apps": 3,
+          "goals": 1
+        },
+        {
+          "years": "2022",
+          "club": "Quevilly-Rouen II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 1
+        },
+        {
           "years": "2023–2024",
           "club": "Rodez",
           "league": null,
@@ -157833,6 +162354,61 @@
         "de": 520,
         "es": 388,
         "pt": 251
+      }
+    },
+    {
+      "id": "william-mikelbrencis-302632",
+      "name": "William Mikelbrencis",
+      "displayName": "William Mikelbrencis",
+      "nationality": "France",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2021–2021",
+          "club": "Metz II",
+          "league": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
+          "apps": 15,
+          "goals": 1
+        },
+        {
+          "years": "2021–2022",
+          "club": "Metz",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 14,
+          "goals": 1
+        },
+        {
+          "years": "2022–2026",
+          "club": "Hamburger SV",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 85,
+          "goals": 0
+        },
+        {
+          "years": "2026–2027",
+          "club": "SV Darmstadt 98",
+          "league": null,
+          "leagueRaw": null,
+          "country": null,
+          "apps": 0,
+          "goals": 0
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [],
+      "fame": 890,
+      "fameLang": {
+        "it": 48,
+        "fr": 482,
+        "de": 624,
+        "es": 144,
+        "pt": 0
       }
     },
     {

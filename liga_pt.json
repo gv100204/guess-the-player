@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T22:02:51.518Z",
+  "version": "2026-12-28T22:14:09.827Z",
   "players": [
     {
       "id": "bryan-cristante-778",
@@ -2192,6 +2192,15 @@
           "goals": 0
         },
         {
+          "years": "2013",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 30,
+          "goals": 1
+        },
+        {
           "years": "2013–2013",
           "club": "Parma",
           "league": "seriea",
@@ -3468,9 +3477,9 @@
         {
           "years": "2010–2013",
           "club": "Lens",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 51,
           "goals": 1
         },
@@ -3961,6 +3970,15 @@
           "goals": 0
         },
         {
+          "years": "2015",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 6,
+          "goals": 1
+        },
+        {
           "years": "2015–2016",
           "club": "Alcorcon",
           "league": null,
@@ -4372,6 +4390,15 @@
           "country": null,
           "apps": 52,
           "goals": 3
+        },
+        {
+          "years": "2021–2023",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 41,
+          "goals": 4
         }
       ],
       "careerComplete": true,
@@ -7793,6 +7820,15 @@
           "country": null,
           "apps": 49,
           "goals": 1
+        },
+        {
+          "years": "2015",
+          "club": "Toulouse B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 0
         },
         {
           "years": "2015",
@@ -11867,6 +11903,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 5,
+          "goals": 0
+        },
+        {
+          "years": "2019",
+          "club": "Braga B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
           "goals": 0
         },
         {
@@ -16347,6 +16392,15 @@
           "goals": 0
         },
         {
+          "years": "2023–2024",
+          "club": "Legia Warsaw II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 1
+        },
+        {
           "years": "2024–2026",
           "club": "Famalicao",
           "league": "liga_pt",
@@ -17677,6 +17731,15 @@
           "goals": 1
         },
         {
+          "years": "2012",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 32,
+          "goals": 3
+        },
+        {
           "years": "2013–2017",
           "club": "Legia Warszawa",
           "league": null,
@@ -18680,6 +18743,15 @@
           "goals": 3
         },
         {
+          "years": "2012",
+          "club": "Lorient II",
+          "league": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
+          "apps": 5,
+          "goals": 1
+        },
+        {
           "years": "2012–2013",
           "club": "Real Betis",
           "league": "laliga",
@@ -19048,9 +19120,9 @@
         {
           "years": "2011–2013",
           "club": "Auxerre",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 18,
           "goals": 1
         },
@@ -21114,6 +21186,15 @@
           "goals": 0
         },
         {
+          "years": "2020–2021",
+          "club": "Juventus U23",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 28,
+          "goals": 11
+        },
+        {
           "years": "2021–2022",
           "club": "Parma",
           "league": null,
@@ -22496,13 +22577,22 @@
       "isGK": true,
       "career": [
         {
-          "years": "2017–2021",
+          "years": "2017–2020",
           "club": "Benfica",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
           "apps": 6,
           "goals": 5
+        },
+        {
+          "years": "2020–2022",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 34,
+          "goals": 0
         },
         {
           "years": "2022–2026",
@@ -27867,6 +27957,15 @@
           "country": null,
           "apps": 3,
           "goals": 0
+        },
+        {
+          "years": "2022–2023",
+          "club": "Valencia B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 41,
+          "goals": 1
         },
         {
           "years": "2023–2025",
@@ -35019,6 +35118,15 @@
           "goals": 0
         },
         {
+          "years": "2020",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group H",
+          "country": "Portugal",
+          "apps": 7,
+          "goals": 1
+        },
+        {
           "years": "2021",
           "club": "Rio Ave",
           "league": "liga_pt",
@@ -38734,9 +38842,9 @@
         {
           "years": "2020–2022",
           "club": "Dijon",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 53,
           "goals": 9
         },
@@ -40227,6 +40335,15 @@
           "goals": 1
         },
         {
+          "years": "2020",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2020–2022",
           "club": "Wolves",
           "league": "pl",
@@ -40886,6 +41003,15 @@
           "country": null,
           "apps": 8,
           "goals": 0
+        },
+        {
+          "years": "2021",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 8,
+          "goals": 1
         },
         {
           "years": "2021–2022",
@@ -43185,6 +43311,15 @@
           "goals": 6
         },
         {
+          "years": "2017–2018",
+          "club": "Peralada-Girona B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 5,
+          "goals": 3
+        },
+        {
           "years": "2018–2019",
           "club": "Girona",
           "league": "laliga",
@@ -43731,6 +43866,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 22,
+          "goals": 0
+        },
+        {
+          "years": "2021",
+          "club": "Dijon II",
+          "league": null,
+          "leagueRaw": "National 3 - Group M",
+          "country": "France",
+          "apps": 4,
           "goals": 0
         },
         {
@@ -44307,6 +44451,15 @@
           "country": null,
           "apps": 1,
           "goals": 0
+        },
+        {
+          "years": "2022–2023",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 24,
+          "goals": 3
         },
         {
           "years": "2023",
@@ -45149,6 +45302,15 @@
           "country": null,
           "apps": 6,
           "goals": 0
+        },
+        {
+          "years": "2023",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Liga 3",
+          "country": "Portugal",
+          "apps": 13,
+          "goals": 2
         },
         {
           "years": "2023–2026",
@@ -46360,6 +46522,15 @@
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2005–2006",
+          "club": "Real Madrid B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 32,
+          "goals": 1
         },
         {
           "years": "2006–2007",
@@ -50112,13 +50283,22 @@
           "goals": 2
         },
         {
-          "years": "2012–2013",
+          "years": "2012–2012",
           "club": "Benfica",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
           "apps": 2,
           "goals": 1
+        },
+        {
+          "years": "2012–2014",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 27,
+          "goals": 4
         },
         {
           "years": "2014",
@@ -52033,6 +52213,15 @@
           "goals": 0
         },
         {
+          "years": "2017–2018",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 12,
+          "goals": 2
+        },
+        {
           "years": "2018–2020",
           "club": "Vitoria Setubal",
           "league": "liga_pt",
@@ -52787,6 +52976,15 @@
           "goals": 0
         },
         {
+          "years": "2014",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 5,
+          "goals": 0
+        },
+        {
           "years": "2013–2017",
           "club": "Rio Ave",
           "league": "liga_pt",
@@ -53489,6 +53687,24 @@
           "leagueRaw": "Primera División RFEF - Group 5",
           "country": "Spain",
           "apps": 15,
+          "goals": 0
+        },
+        {
+          "years": "2021",
+          "club": "Belenenses II",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group H",
+          "country": "Portugal",
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2020",
+          "club": "Belenenses SAD B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
           "goals": 0
         },
         {
@@ -54670,6 +54886,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 5,
+          "goals": 0
+        },
+        {
+          "years": "2013",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 2,
           "goals": 0
         },
         {
@@ -56673,6 +56898,15 @@
           "goals": 0
         },
         {
+          "years": "2013",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 9,
+          "goals": 2
+        },
+        {
           "years": "2013–2014",
           "club": "Vitória SC",
           "league": "liga_pt",
@@ -57326,6 +57560,15 @@
           "goals": 1
         },
         {
+          "years": "2013",
+          "club": "Porto B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2014–2015",
           "club": "Cordoba",
           "league": "laliga",
@@ -57714,6 +57957,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 19,
+          "goals": 0
+        },
+        {
+          "years": "2014",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 2,
           "goals": 0
         },
         {
@@ -58967,6 +59219,15 @@
           "goals": 1
         },
         {
+          "years": "2016–2017",
+          "club": "Levante II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 34,
+          "goals": 8
+        },
+        {
           "years": "2017–2018",
           "club": "Hércules",
           "league": null,
@@ -58974,6 +59235,15 @@
           "country": null,
           "apps": 30,
           "goals": 0
+        },
+        {
+          "years": "2018–2019",
+          "club": "Levante II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 36,
+          "goals": 12
         },
         {
           "years": "2019–2020",
@@ -59845,6 +60115,15 @@
           "goals": 0
         },
         {
+          "years": "2017–2018",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 1,
+          "goals": 1
+        },
+        {
           "years": "2018–2020",
           "club": "Vitória SC",
           "league": "liga_pt",
@@ -60583,6 +60862,15 @@
           "goals": 0
         },
         {
+          "years": "2018–2019",
+          "club": "Villarreal II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 29,
+          "goals": 15
+        },
+        {
           "years": "2019–2020",
           "club": "Clermont Foot",
           "league": null,
@@ -61027,6 +61315,15 @@
           "goals": 0
         },
         {
+          "years": "2019",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2019–2020",
           "club": "Espanyol",
           "league": "laliga",
@@ -61243,6 +61540,15 @@
           "country": "France",
           "apps": 14,
           "goals": 0
+        },
+        {
+          "years": "2012–2013",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 39,
+          "goals": 1
         },
         {
           "years": "2013–2015",
@@ -63471,6 +63777,15 @@
           "goals": 0
         },
         {
+          "years": "2022",
+          "club": "Real Sociedad II",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 19,
+          "goals": 0
+        },
+        {
           "years": "2022–2023",
           "club": "HNK Rijeka",
           "league": null,
@@ -65547,6 +65862,15 @@
           "goals": 0
         },
         {
+          "years": "2016–2017",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 7,
+          "goals": 0
+        },
+        {
           "years": "2017–2018",
           "club": "Nantes",
           "league": "ligue1",
@@ -65562,6 +65886,15 @@
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
           "apps": 16,
+          "goals": 0
+        },
+        {
+          "years": "2019",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 3,
           "goals": 0
         },
         {
@@ -65851,6 +66184,15 @@
           "country": null,
           "apps": 4,
           "goals": 0
+        },
+        {
+          "years": "2021–2022",
+          "club": "Levante II",
+          "league": null,
+          "leagueRaw": "Segunda División RFEF - Group 5",
+          "country": "Spain",
+          "apps": 3,
+          "goals": 2
         },
         {
           "years": "2022–2023",
@@ -67953,13 +68295,22 @@
           "goals": 4
         },
         {
-          "years": "2020–2021",
+          "years": "2020–2020",
           "club": "Celta Vigo",
           "league": "laliga",
           "leagueRaw": null,
           "country": null,
           "apps": 5,
           "goals": 0
+        },
+        {
+          "years": "2020–2022",
+          "club": "Celta de Vigo II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF - Group 2",
+          "country": "Spain",
+          "apps": 53,
+          "goals": 8
         },
         {
           "years": "2022–2023",
@@ -68277,6 +68628,15 @@
         },
         {
           "years": "2022",
+          "club": "Villarreal II",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 19,
+          "goals": 4
+        },
+        {
+          "years": "2022",
           "club": "Union SG",
           "league": null,
           "leagueRaw": "Storico",
@@ -68428,6 +68788,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 3,
+          "goals": 0
+        },
+        {
+          "years": "2021–2022",
+          "club": "Getafe II",
+          "league": null,
+          "leagueRaw": "Tercera División RFEF - Group 14",
+          "country": "Spain",
+          "apps": 5,
           "goals": 0
         },
         {
@@ -69847,6 +70216,15 @@
           "country": "Spain",
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2021–2022",
+          "club": "Espanyol II",
+          "league": null,
+          "leagueRaw": "Segunda División RFEF - Group 5",
+          "country": "Spain",
+          "apps": 10,
+          "goals": 9
         },
         {
           "years": "2022–2023",
@@ -71734,13 +72112,22 @@
       "isGK": false,
       "career": [
         {
-          "years": "2019–2021",
+          "years": "2019–2020",
           "club": "Girona",
           "league": null,
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 8,
           "goals": 0
+        },
+        {
+          "years": "2020–2022",
+          "club": "Girona II",
+          "league": null,
+          "leagueRaw": "Tercera División RFEF - Group 14",
+          "country": "Spain",
+          "apps": 48,
+          "goals": 14
         },
         {
           "years": "2022–2023",
@@ -72253,6 +72640,15 @@
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
+          "apps": 42,
+          "goals": 7
+        },
+        {
+          "years": "2013–2015",
+          "club": "Dynamo Kyiv II",
+          "league": null,
+          "leagueRaw": "Persha Liga",
+          "country": "Ukraine",
           "apps": 42,
           "goals": 7
         },
@@ -74249,6 +74645,15 @@
           "goals": 0
         },
         {
+          "years": "2022–2023",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 16,
+          "goals": 1
+        },
+        {
           "years": "2023–2024",
           "club": "GIL Vicente",
           "league": "liga_pt",
@@ -74477,6 +74882,15 @@
           "country": null,
           "apps": 1,
           "goals": 0
+        },
+        {
+          "years": "2005",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 3
         },
         {
           "years": "2006",
@@ -74918,6 +75332,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 4,
+          "goals": 0
+        },
+        {
+          "years": "2014",
+          "club": "Saint-Étienne II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 3,
           "goals": 0
         },
         {
@@ -75966,6 +76389,15 @@
           "goals": 1
         },
         {
+          "years": "2019",
+          "club": "Wolfsburg II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2020",
           "club": "Kayserispor",
           "league": null,
@@ -76054,6 +76486,15 @@
           "leagueRaw": "Ligue 2",
           "country": "France",
           "apps": 6,
+          "goals": 0
+        },
+        {
+          "years": "2020",
+          "club": "Köln II",
+          "league": null,
+          "leagueRaw": "Regionalliga - West",
+          "country": "Germany",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -76281,6 +76722,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2019",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 1,
           "goals": 0
         },
         {
@@ -76826,6 +77276,15 @@
           "country": "Netherlands",
           "apps": 9,
           "goals": 1
+        },
+        {
+          "years": "2020",
+          "club": "Jong Utrecht",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": "Netherlands",
+          "apps": 2,
+          "goals": 3
         },
         {
           "years": "2020",
@@ -77625,6 +78084,15 @@
           "country": "Poland",
           "apps": 8,
           "goals": 0
+        },
+        {
+          "years": "2020",
+          "club": "Korona Kielce II",
+          "league": null,
+          "leagueRaw": "III Liga - Group IV",
+          "country": null,
+          "apps": 2,
+          "goals": 3
         },
         {
           "years": "2020–2021",
@@ -79399,6 +79867,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 11,
+          "goals": 0
+        },
+        {
+          "years": "2013–2014",
+          "club": "Rennes B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
           "goals": 0
         },
         {
@@ -81902,6 +82379,15 @@
           "goals": 0
         },
         {
+          "years": "2013",
+          "club": "Toulouse B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 1
+        },
+        {
           "years": "2014–2014",
           "club": "San Jose Earthquakes",
           "league": null,
@@ -82082,6 +82568,15 @@
           "goals": 0
         },
         {
+          "years": "2017–2018",
+          "club": "FC Sion II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 35,
+          "goals": 14
+        },
+        {
           "years": "2018–2019",
           "club": "Stade Nyonnais",
           "league": null,
@@ -82224,6 +82719,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 13,
+          "goals": 1
+        },
+        {
+          "years": "2017",
+          "club": "Nantes II",
+          "league": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
+          "apps": 1,
           "goals": 1
         },
         {
@@ -82801,9 +83305,9 @@
         {
           "years": "2015–2017",
           "club": "Reims",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 26,
           "goals": 4
         },
@@ -83471,12 +83975,21 @@
           "goals": 0
         },
         {
-          "years": "2023–2024",
+          "years": "2023–2023",
           "club": "Aubagne",
           "league": null,
           "leagueRaw": "National 2 - Group D",
           "country": "France",
           "apps": 8,
+          "goals": 1
+        },
+        {
+          "years": "2023–2025",
+          "club": "Olympique Marseille II",
+          "league": null,
+          "leagueRaw": "National 3 - Group J",
+          "country": "France",
+          "apps": 15,
           "goals": 1
         }
       ],
@@ -84051,6 +84564,15 @@
           "goals": 0
         },
         {
+          "years": "2016–2017",
+          "club": "Guingamp II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 23,
+          "goals": 7
+        },
+        {
           "years": "2017–2018",
           "club": "Boulogne",
           "league": null,
@@ -84066,6 +84588,15 @@
           "leagueRaw": "Ligue 2",
           "country": "France",
           "apps": 28,
+          "goals": 1
+        },
+        {
+          "years": "2019",
+          "club": "Châteauroux II",
+          "league": null,
+          "leagueRaw": "National 3",
+          "country": null,
+          "apps": 3,
           "goals": 1
         },
         {
@@ -84324,6 +84855,15 @@
           "goals": 0
         },
         {
+          "years": "2022",
+          "club": "Créteil II",
+          "league": null,
+          "leagueRaw": "National 3 - Group M",
+          "country": "France",
+          "apps": 5,
+          "goals": 0
+        },
+        {
           "years": "2022–2023",
           "club": "Schiltigheim",
           "league": null,
@@ -84455,6 +84995,24 @@
           "club": "Vitoria Setubal",
           "league": "liga_pt",
           "leagueRaw": null,
+          "country": null,
+          "apps": 7,
+          "goals": 0
+        },
+        {
+          "years": "2018",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 7,
+          "goals": 0
+        },
+        {
+          "years": "2017",
+          "club": "Sporting B",
+          "league": null,
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 7,
           "goals": 0
@@ -84751,6 +85309,15 @@
           "country": "Bulgaria",
           "apps": 3,
           "goals": 1
+        },
+        {
+          "years": "2023",
+          "club": "Ludogorets II",
+          "league": null,
+          "leagueRaw": "Second League",
+          "country": "Bulgaria",
+          "apps": 9,
+          "goals": 0
         },
         {
           "years": "2023–2024",
@@ -85182,6 +85749,15 @@
           "leagueRaw": "Ligue 2",
           "country": "France",
           "apps": 3,
+          "goals": 0
+        },
+        {
+          "years": "2025",
+          "club": "Lorient II",
+          "league": null,
+          "leagueRaw": "National 3 - Group J",
+          "country": "France",
+          "apps": 4,
           "goals": 0
         },
         {
@@ -85956,12 +86532,30 @@
           "goals": 2
         },
         {
+          "years": "2016–2017",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 7,
+          "goals": 6
+        },
+        {
           "years": "2017–2018",
           "club": "Nantes",
           "league": "ligue1",
           "leagueRaw": null,
           "country": null,
           "apps": 3,
+          "goals": 0
+        },
+        {
+          "years": "2018–2019",
+          "club": "Nantes II",
+          "league": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
+          "apps": 5,
           "goals": 0
         },
         {
@@ -86518,6 +87112,15 @@
           "goals": 5
         },
         {
+          "years": "2022",
+          "club": "Troyes B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 4,
+          "goals": 1
+        },
+        {
           "years": "2025",
           "club": "Namyangju FC (draft)",
           "league": null,
@@ -86673,13 +87276,22 @@
           "goals": 0
         },
         {
-          "years": "2017–2018",
+          "years": "2017–2017",
           "club": "Lille",
           "league": "ligue1",
           "leagueRaw": null,
           "country": null,
           "apps": 4,
           "goals": 11
+        },
+        {
+          "years": "2017–2019",
+          "club": "Lille II",
+          "league": null,
+          "leagueRaw": "National 2 - Group A",
+          "country": "France",
+          "apps": 10,
+          "goals": 0
         },
         {
           "years": "2019–2020",
@@ -86716,6 +87328,15 @@
           "country": null,
           "apps": 5,
           "goals": 8
+        },
+        {
+          "years": "2025",
+          "club": "Lens II",
+          "league": null,
+          "leagueRaw": "National 3 - Group J",
+          "country": "France",
+          "apps": 2,
+          "goals": 0
         },
         {
           "years": "2025–2026",
@@ -87129,6 +87750,15 @@
           "goals": 0
         },
         {
+          "years": "2019",
+          "club": "Monaco II",
+          "league": null,
+          "leagueRaw": "National 2 - Group A",
+          "country": "France",
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2020",
           "club": "Nottingham Forest",
           "league": null,
@@ -87485,9 +88115,9 @@
         {
           "years": "2018–2020",
           "club": "Guingamp",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 20,
           "goals": 1
         },
@@ -87732,6 +88362,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2015",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 3,
           "goals": 0
         },
         {
@@ -89142,9 +89781,9 @@
         {
           "years": "2020–2023",
           "club": "Bordeaux",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 59,
           "goals": 0
         },
@@ -91311,9 +91950,9 @@
         {
           "years": "2021–2022",
           "club": "Toulouse",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 27,
           "goals": 0
         },
@@ -91494,9 +92133,9 @@
         {
           "years": "2022–2025",
           "club": "Ajaccio",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 49,
           "goals": 1
         },
@@ -95182,6 +95821,15 @@
           "goals": 0
         },
         {
+          "years": "2014",
+          "club": "Lechia Gdańsk II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 16,
+          "goals": 3
+        },
+        {
           "years": "2015",
           "club": "Penafiel",
           "league": "liga_pt",
@@ -96357,6 +97005,15 @@
           "country": null,
           "apps": 14,
           "goals": 3
+        },
+        {
+          "years": "2013",
+          "club": "Vitória Guimarães B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 0
         },
         {
           "years": "2013",
@@ -98822,6 +99479,15 @@
           "goals": 3
         },
         {
+          "years": "2013",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 8,
+          "goals": 0
+        },
+        {
           "years": "2013–2016",
           "club": "Boavista",
           "league": "liga_pt",
@@ -100166,6 +100832,15 @@
           "country": null,
           "apps": 39,
           "goals": 12
+        },
+        {
+          "years": "2012",
+          "club": "Braga B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 16,
+          "goals": 1
         },
         {
           "years": "2012",
@@ -102080,6 +102755,15 @@
           "goals": 2
         },
         {
+          "years": "2018–2019",
+          "club": "Rio Ave B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 32,
+          "goals": 1
+        },
+        {
           "years": "2019–2021",
           "club": "Berço",
           "league": null,
@@ -102732,6 +103416,15 @@
           "country": null,
           "apps": 4,
           "goals": 0
+        },
+        {
+          "years": "2009–2010",
+          "club": "Marítimo B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 33,
+          "goals": 3
         },
         {
           "years": "2010–2011",
@@ -105326,6 +106019,15 @@
           "goals": 2
         },
         {
+          "years": "2013–2014",
+          "club": "Porto B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 15,
+          "goals": 3
+        },
+        {
           "years": "2014–2015",
           "club": "Estoril",
           "league": "liga_pt",
@@ -105460,6 +106162,15 @@
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2014",
+          "club": "Dinamo Zagreb B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 6,
+          "goals": 1
         },
         {
           "years": "2015–2017",
@@ -106024,6 +106735,15 @@
           "country": null,
           "apps": 25,
           "goals": 4
+        },
+        {
+          "years": "2016",
+          "club": "Marítimo II",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 1,
+          "goals": 1
         },
         {
           "years": "2015–2017",
@@ -107817,6 +108537,15 @@
           "goals": 2
         },
         {
+          "years": "2014",
+          "club": "Vitória Guimarães B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2016",
           "club": "Toledo Work",
           "league": null,
@@ -108630,6 +109359,16 @@
           "country": null,
           "apps": 15,
           "goals": 1
+        },
+        {
+          "years": "2015",
+          "club": "Varzim B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 3,
+          "goals": 0,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -110074,6 +110813,15 @@
         },
         {
           "years": "2014",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 1,
+          "goals": 1
+        },
+        {
+          "years": "2014",
           "club": "Dinamo Zagreb",
           "league": null,
           "leagueRaw": "HNL",
@@ -111005,6 +111753,15 @@
         },
         {
           "years": "2012",
+          "club": "Braga B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 15,
+          "goals": 1
+        },
+        {
+          "years": "2012",
           "club": "Moreirense",
           "league": "liga_pt",
           "leagueRaw": null,
@@ -111547,6 +112304,15 @@
           "goals": 0
         },
         {
+          "years": "2016",
+          "club": "Litex Lovech II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 10,
+          "goals": 7
+        },
+        {
           "years": "2017",
           "club": "CSKA Sofia",
           "league": null,
@@ -112032,6 +112798,15 @@
           "goals": 1
         },
         {
+          "years": "2012–2013",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 46,
+          "goals": 7
+        },
+        {
           "years": "2013–2015",
           "club": "Vitória SC",
           "league": "liga_pt",
@@ -112417,6 +113192,15 @@
           "country": null,
           "apps": 20,
           "goals": 3
+        },
+        {
+          "years": "2015–2016",
+          "club": "Wisła Kraków II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 5,
+          "goals": 2
         },
         {
           "years": "2016–2017",
@@ -114306,6 +115090,15 @@
           "goals": 0
         },
         {
+          "years": "2015",
+          "club": "Rio Ave F.C.",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 6,
+          "goals": 0
+        },
+        {
           "years": "2016–2017",
           "club": "Inter Turku",
           "league": null,
@@ -115059,6 +115852,15 @@
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2012–2013",
+          "club": "Braga B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 32,
+          "goals": 2
         },
         {
           "years": "2013–2014",
@@ -116207,6 +117009,15 @@
           "goals": 2
         },
         {
+          "years": "2020",
+          "club": "Jong Ajax",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": "Netherlands",
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2020–2025",
           "club": "Vitória SC",
           "league": "liga_pt",
@@ -117225,6 +118036,15 @@
           "goals": 0
         },
         {
+          "years": "2014–2015",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 4,
+          "goals": 0
+        },
+        {
           "years": "2015–2016",
           "club": "Club Brugge KV",
           "league": null,
@@ -117942,6 +118762,15 @@
           "country": null,
           "apps": 14,
           "goals": 3
+        },
+        {
+          "years": "2014–2015",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 7,
+          "goals": 2
         },
         {
           "years": "2015–2016",
@@ -118749,6 +119578,15 @@
           "goals": 3
         },
         {
+          "years": "2014",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 9,
+          "goals": 1
+        },
+        {
           "years": "2015",
           "club": "Wisla Krakow",
           "league": null,
@@ -119453,6 +120291,15 @@
           "country": null,
           "apps": 13,
           "goals": 0
+        },
+        {
+          "years": "2014",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 5,
+          "goals": 1
         },
         {
           "years": "2014",
@@ -121317,6 +122164,15 @@
           "goals": 0
         },
         {
+          "years": "2013",
+          "club": "Braga B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2014",
           "club": "Torpedo Moskva",
           "league": null,
@@ -122860,6 +123716,15 @@
           "country": null,
           "apps": 8,
           "goals": 0
+        },
+        {
+          "years": "2013",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 24,
+          "goals": 2
         },
         {
           "years": "2013–2014",
@@ -125536,6 +126401,15 @@
           "country": null,
           "apps": 10,
           "goals": 1
+        },
+        {
+          "years": "2012–2014",
+          "club": "Porto B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 53,
+          "goals": 0
         },
         {
           "years": "2014–2015",
@@ -128692,6 +129566,15 @@
           "goals": 0
         },
         {
+          "years": "2013",
+          "club": "Marítimo II",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 4,
+          "goals": 0
+        },
+        {
           "years": "2013–2014",
           "club": "Portimonense",
           "league": null,
@@ -131262,6 +132145,15 @@
           "goals": 14
         },
         {
+          "years": "2020–2021",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group H",
+          "country": "Portugal",
+          "apps": 9,
+          "goals": 2
+        },
+        {
           "years": "2021–2021",
           "club": "Santa Clara",
           "league": "liga_pt",
@@ -132704,6 +133596,16 @@
           "country": "Portugal",
           "apps": 41,
           "goals": 1
+        },
+        {
+          "years": "2024",
+          "club": "Santa Clara B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 5,
+          "goals": 0,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -133493,13 +134395,22 @@
           "goals": 5
         },
         {
-          "years": "2013–2014",
+          "years": "2013–2013",
           "club": "SC Braga",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
           "apps": 1,
           "goals": 0
+        },
+        {
+          "years": "2013–2015",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 71,
+          "goals": 12
         },
         {
           "years": "2015–2018",
@@ -134665,6 +135576,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2014–2016",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 70,
           "goals": 0
         },
         {
@@ -137372,6 +138292,15 @@
           "goals": 3
         },
         {
+          "years": "2018–2018",
+          "club": "Independiente F.b.c.",
+          "league": null,
+          "leagueRaw": "Division Profesional - Clausura",
+          "country": "Paraguay",
+          "apps": 8,
+          "goals": 0
+        },
+        {
           "years": "2018",
           "club": "Independiente",
           "league": null,
@@ -137835,6 +138764,15 @@
           "country": null,
           "apps": 8,
           "goals": 0
+        },
+        {
+          "years": "2018–2019",
+          "club": "Gondomar B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 24,
+          "goals": 2
         },
         {
           "years": "2019",
@@ -138517,6 +139455,15 @@
           "country": "France",
           "apps": 6,
           "goals": 5
+        },
+        {
+          "years": "2013",
+          "club": "Le Poiré-sur-Vie II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 0
         },
         {
           "years": "2013",
@@ -141757,6 +142704,15 @@
           "goals": 0
         },
         {
+          "years": "2021–2022",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Liga 3",
+          "country": "Portugal",
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2023",
           "club": "União de Leiria",
           "league": null,
@@ -144888,6 +145844,15 @@
           "country": "Poland",
           "apps": 72,
           "goals": 4
+        },
+        {
+          "years": "2025–2026",
+          "club": "Portimonense B",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
+          "country": "Portugal",
+          "apps": 2,
+          "goals": 2
         }
       ],
       "careerComplete": true,
@@ -145380,6 +146345,15 @@
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2015–2016",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 40,
+          "goals": 5
         },
         {
           "years": "2016–2016",
@@ -151183,6 +152157,15 @@
           "goals": 0
         },
         {
+          "years": "2016–2017",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 9,
+          "goals": 1
+        },
+        {
           "years": "2017–2018",
           "club": "Vitória SC",
           "league": "liga_pt",
@@ -151255,6 +152238,89 @@
         "de": 0,
         "es": 0,
         "pt": 82
+      }
+    },
+    {
+      "id": "fabio-diogo-agrela-ferreira-41262",
+      "name": "Fábio Diogo Agrela Ferreira",
+      "displayName": "Fábio China",
+      "nationality": "Portugal",
+      "isGK": false,
+      "career": [
+        {
+          "years": "2010–2011",
+          "club": "Futsal",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 0,
+          "goals": 0
+        },
+        {
+          "years": "2011–2014",
+          "club": "Estrela Calheta",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 50,
+          "goals": 11
+        },
+        {
+          "years": "2014–2015",
+          "club": "Marítimo C",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 29,
+          "goals": 0
+        },
+        {
+          "years": "2015–2015",
+          "club": "Marítimo II",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio",
+          "country": null,
+          "apps": 29,
+          "goals": 2
+        },
+        {
+          "years": "2015–2025",
+          "club": "Maritimo",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 153,
+          "goals": 2
+        },
+        {
+          "years": "2025",
+          "club": "Camacha",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 12,
+          "goals": 0
+        },
+        {
+          "years": "2026–2027",
+          "club": "Camacha",
+          "league": null,
+          "leagueRaw": null,
+          "country": null,
+          "apps": 0,
+          "goals": 0,
+          "current": true
+        }
+      ],
+      "careerComplete": true,
+      "trophies": [],
+      "fame": 47,
+      "fameLang": {
+        "it": 12,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 0
       }
     },
     {
@@ -154144,13 +155210,22 @@
           "goals": 0
         },
         {
-          "years": "2015–2016",
+          "years": "2015–2015",
           "club": "Vitória SC",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
           "apps": 10,
           "goals": 0
+        },
+        {
+          "years": "2015–2019",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 59,
+          "goals": 4
         },
         {
           "years": "2019–2019",
@@ -155052,13 +156127,22 @@
           "goals": 4
         },
         {
-          "years": "2015–2016",
+          "years": "2015–2015",
           "club": "Vitória SC",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2015–2017",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 64,
+          "goals": 13
         },
         {
           "years": "2017–2018",
@@ -157583,6 +158667,15 @@
           "goals": 0
         },
         {
+          "years": "2017–2018",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2018–2019",
           "club": "Cruzeiro",
           "league": null,
@@ -157916,6 +159009,15 @@
           "country": "Greece",
           "apps": 13,
           "goals": 2
+        },
+        {
+          "years": "2022",
+          "club": "Olympiacos B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 1,
+          "goals": 0
         },
         {
           "years": "2022",
@@ -159311,6 +160413,24 @@
           "goals": 0
         },
         {
+          "years": "2020–2021",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group H",
+          "country": "Portugal",
+          "apps": 7,
+          "goals": 3
+        },
+        {
+          "years": "2021",
+          "club": "Vitória SC B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 7,
+          "goals": 3
+        },
+        {
           "years": "2022",
           "club": "Remo",
           "league": null,
@@ -160484,6 +161604,15 @@
           "country": null,
           "apps": 2,
           "goals": 0
+        },
+        {
+          "years": "2021",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 8,
+          "goals": 2
         },
         {
           "years": "2021",
@@ -163152,6 +164281,15 @@
           "goals": 0
         },
         {
+          "years": "2018–2019",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2019–2020",
           "club": "GIL Vicente",
           "league": "liga_pt",
@@ -163519,6 +164657,15 @@
           "goals": 1
         },
         {
+          "years": "2018",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 3,
+          "goals": 0
+        },
+        {
           "years": "2019",
           "club": "Varzim",
           "league": null,
@@ -163658,6 +164805,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2017–2019",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 44,
           "goals": 0
         },
         {
@@ -163840,6 +164996,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 14,
+          "goals": 0
+        },
+        {
+          "years": "2018–2019",
+          "club": "SC Braga B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 11,
           "goals": 0
         },
         {
@@ -166553,6 +167718,15 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 1,
+          "goals": 0
+        },
+        {
+          "years": "2020–2021",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group H",
+          "country": "Portugal",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -172585,6 +173759,15 @@
           "goals": 0
         },
         {
+          "years": "2023",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2023–2024",
           "club": "Casa Pia",
           "league": "liga_pt",
@@ -175807,6 +176990,15 @@
           "goals": 0
         },
         {
+          "years": "2019–2020",
+          "club": "Marítimo II",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group D",
+          "country": "Portugal",
+          "apps": 22,
+          "goals": 2
+        },
+        {
           "years": "2020–2021",
           "club": "Amora",
           "league": null,
@@ -175945,6 +177137,15 @@
           "country": null,
           "apps": 20,
           "goals": 0
+        },
+        {
+          "years": "2014–2015",
+          "club": "Hajduk Split B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 5,
+          "goals": 1
         },
         {
           "years": "2015–2016",
@@ -179973,6 +181174,15 @@
           "goals": 3
         },
         {
+          "years": "2016",
+          "club": "Orlando City II",
+          "league": null,
+          "leagueRaw": "USL Championship",
+          "country": "USA",
+          "apps": 10,
+          "goals": 2
+        },
+        {
           "years": "2017",
           "club": "Real Espana",
           "league": null,
@@ -180632,6 +181842,15 @@
           "country": null,
           "apps": 1,
           "goals": 0
+        },
+        {
+          "years": "2019",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 28,
+          "goals": 11
         },
         {
           "years": "2020–2021",
@@ -183140,6 +184359,15 @@
           "goals": 0
         },
         {
+          "years": "2020–2021",
+          "club": "Belenenses SAD B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
           "years": "2021",
           "club": "Botafogo SP",
           "league": null,
@@ -183755,6 +184983,15 @@
           "country": "Croatia",
           "apps": 15,
           "goals": 5
+        },
+        {
+          "years": "2019",
+          "club": "NK Osijek II",
+          "league": null,
+          "leagueRaw": "First NL",
+          "country": "Croatia",
+          "apps": 7,
+          "goals": 2
         },
         {
           "years": "2020",
@@ -190158,12 +191395,39 @@
           "goals": 0
         },
         {
+          "years": "2020–2021",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group H",
+          "country": "Portugal",
+          "apps": 11,
+          "goals": 1
+        },
+        {
           "years": "2021–2022",
           "club": "FC Basel 1893",
           "league": null,
           "leagueRaw": "Super League",
           "country": "Switzerland",
           "apps": 17,
+          "goals": 0
+        },
+        {
+          "years": "2022–2022",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Liga 3",
+          "country": "Portugal",
+          "apps": 12,
+          "goals": 1
+        },
+        {
+          "years": "2022",
+          "club": "Basel II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
           "goals": 0
         },
         {
@@ -193661,6 +194925,15 @@
           "goals": 0
         },
         {
+          "years": "2021–2022",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Liga 3",
+          "country": "Portugal",
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2022–2023",
           "club": "Portimonense",
           "league": "liga_pt",
@@ -196052,6 +197325,15 @@
           "goals": 1
         },
         {
+          "years": "2024–2025",
+          "club": "Jagiellonia Białystok II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 8,
+          "goals": 0
+        },
+        {
           "years": "2025–2026",
           "club": "Dobrudzha",
           "league": null,
@@ -196776,13 +198058,40 @@
           "goals": 0
         },
         {
-          "years": "2021–2024",
+          "years": "2021–2022",
           "club": "Arouca",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 44,
+          "apps": 19,
           "goals": 1
+        },
+        {
+          "years": "2022–2023",
+          "club": "KRC Genk II",
+          "league": null,
+          "leagueRaw": "Challenger Pro League",
+          "country": "Belgium",
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2023",
+          "club": "Jong Genk",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "years": "2023",
+          "club": "Arouca",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 25,
+          "goals": 0
         },
         {
           "years": "2024–2027",
@@ -202002,6 +203311,15 @@
           "goals": 1
         },
         {
+          "years": "2023",
+          "club": "Marítimo II",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
+          "country": "Portugal",
+          "apps": 1,
+          "goals": 1
+        },
+        {
           "years": "2023–2026",
           "club": "Sporting CP",
           "league": "liga_pt",
@@ -202320,6 +203638,15 @@
           "country": null,
           "apps": 24,
           "goals": 6
+        },
+        {
+          "years": "2025",
+          "club": "Benfica B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 3,
+          "goals": 1
         },
         {
           "years": "2026",
@@ -203136,6 +204463,15 @@
           "goals": 1
         },
         {
+          "years": "2024",
+          "club": "Marítimo II",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
+          "country": "Portugal",
+          "apps": 1,
+          "goals": 0
+        },
+        {
           "years": "2024–2025",
           "club": "Botafogo SP",
           "league": null,
@@ -203217,6 +204553,15 @@
           "country": null,
           "apps": 1,
           "goals": 0
+        },
+        {
+          "years": "2023–2025",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 5,
+          "goals": 2
         },
         {
           "years": "2025–2025",
@@ -207922,12 +209267,21 @@
           "goals": 12
         },
         {
-          "years": "2022–2023",
+          "years": "2022–2022",
           "club": "FC Porto",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
           "apps": 17,
+          "goals": 0
+        },
+        {
+          "years": "2022–2024",
+          "club": "FC Porto B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -209419,6 +210773,15 @@
           "goals": 0
         },
         {
+          "years": "2023–2024",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Liga 3",
+          "country": "Portugal",
+          "apps": 22,
+          "goals": 2
+        },
+        {
           "years": "2024–2025",
           "club": "Arouca",
           "league": "liga_pt",
@@ -209745,6 +211108,15 @@
           "country": "Cyprus",
           "apps": 12,
           "goals": 1
+        },
+        {
+          "years": "2025–2026",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 4,
+          "goals": 0
         },
         {
           "years": "2026–2027",
@@ -210471,6 +211843,15 @@
           "leagueRaw": null,
           "country": null,
           "apps": 22,
+          "goals": 0
+        },
+        {
+          "years": "2026",
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Liga 3",
+          "country": "Portugal",
+          "apps": 2,
           "goals": 0
         },
         {
@@ -213626,6 +215007,15 @@
           "goals": 0
         },
         {
+          "years": "2020–2022",
+          "club": "Jong PSV",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 62,
+          "goals": 5
+        },
+        {
           "years": "2022–2023",
           "club": "Emmen",
           "league": null,
@@ -215234,6 +216624,15 @@
           "goals": 0
         },
         {
+          "years": "2024–2025",
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Liga 3",
+          "country": "Portugal",
+          "apps": 5,
+          "goals": 0
+        },
+        {
           "years": "2025–2027",
           "club": "Estrela",
           "league": "liga_pt",
@@ -216304,6 +217703,15 @@
           "league": null,
           "leagueRaw": "2. Liga",
           "country": "Austria",
+          "apps": 20,
+          "goals": 0
+        },
+        {
+          "years": "2018–2019",
+          "club": "Wacker Innsbruck II",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
           "apps": 20,
           "goals": 0
         },
