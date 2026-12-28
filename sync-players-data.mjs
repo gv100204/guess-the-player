@@ -1275,6 +1275,27 @@ function fameLangOf(entry) {
   return any ? out : null;
 }
 
+// Altri nomi con cui un giocatore è conosciuto: i titoli della sua pagina
+// nelle altre lingue di Wikipedia ("Jonathan (football)", "Alisson",
+// "Chicharito"), senza la parentesi finale. Il gioco li accetta come risposta
+// intera, non li mostra. Si tolgono quelli uguali al nome già salvato.
+function otherNamesOf(rec, langEntry) {
+  if (!langEntry || typeof langEntry !== "object") return [];
+  const key = (s) => normClub(s).replace(/ /g, "");
+  const seen = new Set([rec.name, rec.displayName || rec.name].map(key));
+  const out = [];
+  for (const l of FAME_LANGS) {
+    const title = langEntry[l] && langEntry[l].title;
+    if (typeof title !== "string") continue;
+    const name = title.replace(/\s*\([^)]*\)\s*$/, "").trim();
+    const k = key(name);
+    if (k.length < 3 || seen.has(k)) continue;
+    seen.add(k);
+    out.push(name);
+  }
+  return out;
+}
+
 function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById) {
   const result = [];
   playersMap.forEach((rec) => {
@@ -1284,11 +1305,14 @@ function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, f
     // fetch-wikipedia-views.mjs). null = non la conosciamo: il gioco non
     // può assegnare a quel giocatore un livello di difficoltà.
     const fameRaw = fameById ? fameById.get(String(rec.id)) : null;
-    const fameLang = fameLangOf(fameLangById ? fameLangById.get(String(rec.id)) : null);
+    const langEntry = fameLangById ? fameLangById.get(String(rec.id)) : null;
+    const fameLang = fameLangOf(langEntry);
+    const otherNames = otherNamesOf(rec, langEntry);
     result.push({
       id: slugify(rec.name) + "-" + rec.id, // l'id numerico evita collisioni tra omonimi veri
       name: rec.name,
       displayName: rec.displayName || null,
+      ...(otherNames.length ? { otherNames } : {}),
       nationality: rec.nationality,
       isGK: rec.isGK,
       career: finalizeCareer(wikiEntriesById && wikiEntriesById.has(String(rec.id)) ? { ...rec, wikiEntries: wikiEntriesById.get(String(rec.id)) } : rec),
@@ -1630,6 +1654,7 @@ export {
   isLikelyDomesticLeague,
   mergePlayerEntry,
   finalizeCareer,
+  otherNamesOf,
   reserveParent,
   isParentClub,
   totalApps,

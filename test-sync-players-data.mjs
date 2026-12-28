@@ -26,6 +26,7 @@ import {
   isLikelyDomesticLeague,
   mergePlayerEntry,
   finalizeCareer,
+  otherNamesOf,
   reserveParent,
   isParentClub,
   totalApps,
@@ -927,6 +928,11 @@ async function main() {
   await test("riserva PRIMA della prima squadra, o di un club mai frequentato in prima squadra: resta", () => {
     assert.deepEqual(clubsOf([row(2010, "Le Havre II", 57), row(2011, "Le Havre", 9)]), ["2010–2011 Le Havre II 57", "2011–2012 Le Havre 9"]);
     assert.deepEqual(clubsOf([row(2010, "Lille", 9), row(2011, "Lens II", 20)]), ["2010–2011 Lille 9", "2011–2012 Lens II 20"]);
+  });
+  await test("altri nomi: dai titoli Wikipedia nelle altre lingue, senza parentesi, doppioni o nomi già noti", () => {
+    const rec = { name: "Jonathan Cícero Moreira", displayName: "Jonathan Moreira" };
+    assert.deepEqual(otherNamesOf(rec, { it: { title: "Jonathan Cícero Moreira" }, fr: { title: "Jonathan (football)" }, de: { title: "Jonathan" } }), ["Jonathan"]);
+    assert.deepEqual(otherNamesOf(rec, null), []);
   });
   await test("riconosce le riserve con nomi diversi e non confonde club diversi", () => {
     assert.equal(reserveParent("Willem II"), null);
