@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T21:50:25.855Z",
+  "version": "2026-12-28T22:00:23.185Z",
   "players": [
     {
       "id": "bryan-cristante-778",
@@ -606,13 +606,13 @@
           "goals": 0
         },
         {
-          "years": "2007–2011",
+          "years": "2006–2011",
           "club": "Lille",
-          "league": "ligue1",
-          "leagueRaw": null,
+          "league": null,
+          "leagueRaw": "Ligue 1",
           "country": null,
-          "apps": 127,
-          "goals": 8
+          "apps": 163,
+          "goals": 10
         },
         {
           "years": "2011–2013",
@@ -5244,13 +5244,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Atletico Paranaense",
           "league": null,
           "leagueRaw": "Serie A",
           "country": null,
-          "apps": 14,
-          "goals": 0
+          "apps": 25,
+          "goals": 1
         },
         {
           "years": "2010–2011",
@@ -9365,12 +9365,12 @@
       "isGK": false,
       "career": [
         {
-          "years": "2005–2006",
+          "years": "2004–2006",
           "club": "Freamunde",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": null,
-          "apps": 22,
+          "apps": 44,
           "goals": 0
         },
         {
@@ -9756,13 +9756,13 @@
           "goals": 1
         },
         {
-          "years": "2005–2008",
+          "years": "2004–2008",
           "club": "FC Porto",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 78,
-          "goals": 19
+          "apps": 114,
+          "goals": 24
         },
         {
           "years": "2008–2008",
@@ -10218,12 +10218,12 @@
           "goals": 0
         },
         {
-          "years": "2008–2009",
+          "years": "2007–2009",
           "club": "Veracruz",
           "league": null,
           "leagueRaw": "Liga de Expansión MX",
           "country": null,
-          "apps": 26,
+          "apps": 58,
           "goals": 1
         },
         {
@@ -12177,13 +12177,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2009–2011",
+          "years": "2008–2011",
           "club": "Malmo FF",
           "league": null,
           "leagueRaw": "Allsvenskan",
           "country": null,
-          "apps": 67,
-          "goals": 20
+          "apps": 88,
+          "goals": 23
         },
         {
           "years": "2011–2012",
@@ -12455,13 +12455,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2005–2008",
+          "years": "2004–2008",
           "club": "Belenenses",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 81,
-          "goals": 4
+          "apps": 97,
+          "goals": 7
         },
         {
           "years": "2008–2012",
@@ -19207,13 +19207,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2005–2008",
+          "years": "2004–2008",
           "club": "Lille",
           "league": null,
           "leagueRaw": "Ligue 1",
           "country": null,
-          "apps": 60,
-          "goals": 9
+          "apps": 76,
+          "goals": 10
         },
         {
           "years": "2008–2010",
@@ -30119,13 +30119,13 @@
           "goals": 1
         },
         {
-          "years": "2009–2011",
+          "years": "2008–2011",
           "club": "FK Partizan",
           "league": null,
           "leagueRaw": "Super Liga",
           "country": null,
-          "apps": 49,
-          "goals": 16
+          "apps": 70,
+          "goals": 17
         },
         {
           "years": "2011–2012",
@@ -30768,13 +30768,13 @@
           "goals": 1
         },
         {
-          "years": "2008–2011",
+          "years": "2007–2011",
           "club": "Sporting CP",
-          "league": "liga_pt",
-          "leagueRaw": null,
+          "league": null,
+          "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 51,
-          "goals": 7
+          "apps": 77,
+          "goals": 14
         },
         {
           "years": "2011–2012",
@@ -31064,13 +31064,13 @@
           "goals": 3
         },
         {
-          "years": "2008–2012",
+          "years": "2007–2012",
           "club": "Ajax",
           "league": null,
           "leagueRaw": "Eredivisie",
           "country": null,
-          "apps": 121,
-          "goals": 21
+          "apps": 155,
+          "goals": 23
         },
         {
           "years": "2012–2020",
@@ -32318,12 +32318,12 @@
           "goals": 0
         },
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Aris Thessalonikis",
           "league": null,
           "leagueRaw": "Super League",
           "country": null,
-          "apps": 1,
+          "apps": 25,
           "goals": 0
         },
         {
@@ -36738,13 +36738,13 @@
           "goals": 16
         },
         {
-          "years": "2010–2012",
+          "years": "2009–2012",
           "club": "Eendracht Aalst",
           "league": null,
           "leagueRaw": "Challenger Pro League",
           "country": null,
-          "apps": 47,
-          "goals": 16
+          "apps": 69,
+          "goals": 25
         },
         {
           "years": "2012–2014",
@@ -43492,13 +43492,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2020–2020",
+          "years": "2019–2020",
           "club": "River Plate",
           "league": null,
           "leagueRaw": "CONMEBOL Libertadores",
           "country": "World",
-          "apps": 1,
-          "goals": 0
+          "apps": 40,
+          "goals": 10
         },
         {
           "years": "2020–2021",
@@ -48621,13 +48621,13 @@
           "goals": 3
         },
         {
-          "years": "2005–2007",
+          "years": "2004–2007",
           "club": "FC Porto",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 49,
-          "goals": 5
+          "apps": 64,
+          "goals": 6
         },
         {
           "years": "2007–2017",
@@ -51370,13 +51370,13 @@
           "goals": 1
         },
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Olhanense",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 28,
-          "goals": 6
+          "apps": 56,
+          "goals": 8
         },
         {
           "years": "2010–2010",
@@ -52713,12 +52713,12 @@
           "goals": 17
         },
         {
-          "years": "2024–2026",
+          "years": "2023–2026",
           "club": "Belgrano Cordoba",
           "league": null,
           "leagueRaw": "CONMEBOL Sudamericana",
           "country": "World",
-          "apps": 59,
+          "apps": 77,
           "goals": 23
         },
         {
@@ -53697,12 +53697,12 @@
           "goals": 0
         },
         {
-          "years": "2020–2021",
+          "years": "2019–2021",
           "club": "Nacional",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 30,
+          "apps": 53,
           "goals": 1
         }
       ],
@@ -53768,12 +53768,12 @@
       "isGK": false,
       "career": [
         {
-          "years": "2008–2009",
+          "years": "2007–2009",
           "club": "Salamanca UDS",
           "league": null,
           "leagueRaw": "Segunda División",
           "country": null,
-          "apps": 28,
+          "apps": 36,
           "goals": 0
         },
         {
@@ -56082,13 +56082,13 @@
           "goals": 19
         },
         {
-          "years": "2023–2025",
+          "years": "2022–2025",
           "club": "Eldense",
           "league": null,
           "leagueRaw": "Segunda División",
           "country": "Spain",
-          "apps": 72,
-          "goals": 20
+          "apps": 105,
+          "goals": 27
         },
         {
           "years": "2025–2026",
@@ -57362,13 +57362,13 @@
           "goals": 8
         },
         {
-          "years": "2009–2009",
+          "years": "2008–2009",
           "club": "Academica",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 4,
-          "goals": 0
+          "apps": 16,
+          "goals": 1
         },
         {
           "years": "2009–2011",
@@ -66246,12 +66246,12 @@
           "goals": 2
         },
         {
-          "years": "2009–2011",
+          "years": "2008–2011",
           "club": "FK Partizan",
           "league": null,
           "leagueRaw": "Super Liga",
           "country": null,
-          "apps": 22,
+          "apps": 49,
           "goals": 2
         },
         {
@@ -66521,12 +66521,12 @@
       "isGK": false,
       "career": [
         {
-          "years": "2010–2013",
+          "years": "2009–2013",
           "club": "NAC Breda",
           "league": null,
           "leagueRaw": "Eredivisie",
           "country": "Netherlands",
-          "apps": 48,
+          "apps": 79,
           "goals": 8
         },
         {
@@ -67234,13 +67234,13 @@
           "goals": 0
         },
         {
-          "years": "2024–2025",
+          "years": "2023–2025",
           "club": "Deportivo La Coruna",
           "league": null,
           "leagueRaw": "Segunda División",
           "country": "Spain",
-          "apps": 36,
-          "goals": 7
+          "apps": 60,
+          "goals": 18
         },
         {
           "years": "2025–2027",
@@ -75427,12 +75427,12 @@
       "isGK": false,
       "career": [
         {
-          "years": "2018–2019",
+          "years": "2017–2019",
           "club": "Málaga II",
           "league": null,
-          "leagueRaw": "Tercera División RFEF - Group 18",
+          "leagueRaw": "Segunda División",
           "country": "Spain",
-          "apps": 27,
+          "apps": 54,
           "goals": 7
         },
         {
@@ -77171,12 +77171,12 @@
           "goals": 0
         },
         {
-          "years": "2008–2011",
+          "years": "2007–2011",
           "club": "Nacional",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 92,
+          "apps": 98,
           "goals": 4
         },
         {
@@ -84138,13 +84138,13 @@
           "goals": 0
         },
         {
-          "years": "2009–2011",
+          "years": "2008–2011",
           "club": "Deportivo Tachira FC",
           "league": null,
-          "leagueRaw": "Primera División",
+          "leagueRaw": "CONMEBOL Libertadores",
           "country": null,
-          "apps": 23,
-          "goals": 3
+          "apps": 47,
+          "goals": 5
         },
         {
           "years": "2011–2012",
@@ -85043,13 +85043,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2010–2012",
+          "years": "2009–2012",
           "club": "Caracas FC",
           "league": null,
           "leagueRaw": "Primera División",
           "country": "Venezuela",
-          "apps": 53,
-          "goals": 25
+          "apps": 71,
+          "goals": 31
         },
         {
           "years": "2012–2013",
@@ -98048,13 +98048,13 @@
           "goals": 25
         },
         {
-          "years": "2008–2015",
+          "years": "2007–2015",
           "club": "Benfica",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 189,
-          "goals": 11
+          "apps": 212,
+          "goals": 13
         },
         {
           "years": "2015–2019",
@@ -98413,13 +98413,13 @@
           "goals": 2
         },
         {
-          "years": "2022–2023",
+          "years": "2021–2023",
           "club": "Torreense",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
-          "apps": 8,
-          "goals": 0
+          "apps": 34,
+          "goals": 14
         },
         {
           "years": "2023",
@@ -98667,13 +98667,13 @@
           "goals": 10
         },
         {
-          "years": "2008–2011",
+          "years": "2007–2011",
           "club": "SC Braga",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 48,
-          "goals": 2
+          "apps": 79,
+          "goals": 3
         },
         {
           "years": "2011–2012",
@@ -98981,13 +98981,13 @@
           "goals": 1
         },
         {
-          "years": "2008–2009",
+          "years": "2007–2009",
           "club": "Vitoria Setubal",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 24,
-          "goals": 2
+          "apps": 54,
+          "goals": 6
         },
         {
           "years": "2009–2010",
@@ -99738,12 +99738,12 @@
           "goals": 0
         },
         {
-          "years": "2008–2009",
+          "years": "2007–2009",
           "club": "Vitoria Setubal",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 29,
+          "apps": 57,
           "goals": 2
         },
         {
@@ -100100,13 +100100,13 @@
           "goals": 1
         },
         {
-          "years": "2008–2011",
+          "years": "2007–2011",
           "club": "Academica",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 62,
-          "goals": 4
+          "apps": 71,
+          "goals": 5
         },
         {
           "years": "2011–2014",
@@ -100756,13 +100756,13 @@
           "goals": 1
         },
         {
-          "years": "2019–2022",
+          "years": "2018–2022",
           "club": "Rodange 91",
           "league": null,
           "leagueRaw": "National Division",
           "country": "Luxembourg",
-          "apps": 59,
-          "goals": 1
+          "apps": 85,
+          "goals": 7
         }
       ],
       "careerComplete": true,
@@ -100845,13 +100845,13 @@
           "goals": 1
         },
         {
-          "years": "2010–2013",
+          "years": "2009–2013",
           "club": "Beira-Mar",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 74,
-          "goals": 0
+          "apps": 102,
+          "goals": 1
         }
       ],
       "careerComplete": true,
@@ -101683,13 +101683,13 @@
           "goals": 11
         },
         {
-          "years": "2008–2010",
+          "years": "2007–2010",
           "club": "Academica",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 52,
-          "goals": 10
+          "apps": 80,
+          "goals": 20
         },
         {
           "years": "2010–2011",
@@ -103636,13 +103636,13 @@
           "goals": 2
         },
         {
-          "years": "2008–2010",
+          "years": "2007–2010",
           "club": "Academica",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 53,
-          "goals": 2
+          "apps": 77,
+          "goals": 5
         },
         {
           "years": "2010–2011",
@@ -108256,12 +108256,12 @@
           "goals": 0
         },
         {
-          "years": "2008–2009",
+          "years": "2007–2009",
           "club": "Vitória SC",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 13,
+          "apps": 25,
           "goals": 1
         },
         {
@@ -109747,13 +109747,13 @@
           "goals": 1
         },
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Olhanense",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 28,
-          "goals": 1
+          "apps": 58,
+          "goals": 7
         },
         {
           "years": "2010–2010",
@@ -109983,12 +109983,12 @@
           "goals": 0
         },
         {
-          "years": "2011–2012",
+          "years": "2010–2012",
           "club": "Marítimo II",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
-          "apps": 32,
+          "apps": 62,
           "goals": 0
         },
         {
@@ -110426,12 +110426,12 @@
           "goals": 0
         },
         {
-          "years": "2023–2024",
+          "years": "2022–2024",
           "club": "Florgrade",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
           "country": "Portugal",
-          "apps": 19,
+          "apps": 35,
           "goals": 1
         }
       ],
@@ -110491,12 +110491,12 @@
           "goals": 2
         },
         {
-          "years": "2008–2009",
+          "years": "2007–2009",
           "club": "CFR 1907 Cluj",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
-          "apps": 10,
+          "apps": 25,
           "goals": 0
         },
         {
@@ -111396,13 +111396,13 @@
           "goals": 4
         },
         {
-          "years": "2021–2022",
+          "years": "2020–2022",
           "club": "Palmas",
           "league": null,
           "leagueRaw": "Serie D",
           "country": "Brazil",
-          "apps": 13,
-          "goals": 4
+          "apps": 23,
+          "goals": 7
         },
         {
           "years": "2022",
@@ -113348,12 +113348,12 @@
           "goals": 4
         },
         {
-          "years": "2009–2012",
+          "years": "2008–2012",
           "club": "Olhanense",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 44,
+          "apps": 66,
           "goals": 1
         },
         {
@@ -113430,13 +113430,13 @@
           "goals": 1
         },
         {
-          "years": "2009–2011",
+          "years": "2008–2011",
           "club": "União de Leiria",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
-          "apps": 48,
-          "goals": 1
+          "apps": 75,
+          "goals": 2
         },
         {
           "years": "2011–2012",
@@ -114673,13 +114673,13 @@
           "goals": 0
         },
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Beira-Mar",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": null,
-          "apps": 44,
-          "goals": 5
+          "apps": 71,
+          "goals": 6
         },
         {
           "years": "2010–2014",
@@ -115123,13 +115123,13 @@
           "goals": 6
         },
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Aves",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": null,
-          "apps": 21,
-          "goals": 4
+          "apps": 42,
+          "goals": 6
         },
         {
           "years": "2010–2010",
@@ -117103,13 +117103,13 @@
           "goals": 4
         },
         {
-          "years": "2010–2011",
+          "years": "2009–2011",
           "club": "Portimonense",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 21,
-          "goals": 4
+          "apps": 50,
+          "goals": 10
         },
         {
           "years": "2011–2012",
@@ -118890,13 +118890,13 @@
           "goals": 0
         },
         {
-          "years": "2015–2016",
+          "years": "2014–2016",
           "club": "Tondela",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 25,
-          "goals": 0
+          "apps": 56,
+          "goals": 6
         },
         {
           "years": "2016–2017",
@@ -119692,13 +119692,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Maribor",
           "league": null,
           "leagueRaw": "1. SNL",
           "country": null,
-          "apps": 28,
-          "goals": 3
+          "apps": 72,
+          "goals": 6
         },
         {
           "years": "2010–2013",
@@ -119971,13 +119971,13 @@
           "goals": 0
         },
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Feirense",
           "league": null,
           "leagueRaw": "Liga de Honra",
           "country": null,
-          "apps": 23,
-          "goals": 6
+          "apps": 50,
+          "goals": 13
         },
         {
           "years": "2010–2010",
@@ -120590,13 +120590,13 @@
           "goals": 0
         },
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Bidvest Wits",
           "league": null,
           "leagueRaw": "PSL",
           "country": null,
-          "apps": 27,
-          "goals": 11
+          "apps": 42,
+          "goals": 15
         },
         {
           "years": "2010–2011",
@@ -126424,13 +126424,13 @@
           "goals": 1
         },
         {
-          "years": "2008–2009",
+          "years": "2007–2009",
           "club": "Randers FC",
           "league": null,
           "leagueRaw": "Superliga",
           "country": null,
-          "apps": 30,
-          "goals": 8
+          "apps": 57,
+          "goals": 15
         },
         {
           "years": "2009–2010",
@@ -127480,13 +127480,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2009–2010",
+          "years": "2008–2010",
           "club": "Chaves",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": null,
-          "apps": 28,
-          "goals": 2
+          "apps": 71,
+          "goals": 5
         },
         {
           "years": "2010–2012",
@@ -127725,12 +127725,12 @@
           "goals": 0
         },
         {
-          "years": "2024–2025",
+          "years": "2023–2025",
           "club": "Leça",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
           "country": "Portugal",
-          "apps": 2,
+          "apps": 22,
           "goals": 0
         }
       ],
@@ -127825,13 +127825,13 @@
           "goals": 0
         },
         {
-          "years": "2011–2013",
+          "years": "2010–2013",
           "club": "GIL Vicente",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 50,
-          "goals": 12
+          "apps": 73,
+          "goals": 13
         },
         {
           "years": "2013–2014",
@@ -128622,13 +128622,13 @@
           "goals": 3
         },
         {
-          "years": "2011–2013",
+          "years": "2010–2013",
           "club": "GIL Vicente",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 53,
-          "goals": 4
+          "apps": 93,
+          "goals": 6
         },
         {
           "years": "2013–2014",
@@ -128749,12 +128749,12 @@
           "goals": 0
         },
         {
-          "years": "2011–2013",
+          "years": "2010–2013",
           "club": "GIL Vicente",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 50,
+          "apps": 77,
           "goals": 0
         },
         {
@@ -137557,12 +137557,12 @@
           "goals": 0
         },
         {
-          "years": "2024–2025",
+          "years": "2023–2025",
           "club": "Malaga",
           "league": null,
           "leagueRaw": "Segunda División",
           "country": "Spain",
-          "apps": 33,
+          "apps": 65,
           "goals": 3
         },
         {
@@ -137785,13 +137785,13 @@
           "goals": 17
         },
         {
-          "years": "2013–2018",
+          "years": "2012–2018",
           "club": "Belenenses",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 93,
-          "goals": 15
+          "apps": 122,
+          "goals": 28
         },
         {
           "years": "2019–2020",
@@ -137904,13 +137904,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2011–2012",
+          "years": "2010–2012",
           "club": "Famalicao",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
-          "apps": 30,
-          "goals": 10
+          "apps": 62,
+          "goals": 24
         },
         {
           "years": "2012–2015",
@@ -141334,12 +141334,12 @@
       "isGK": false,
       "career": [
         {
-          "years": "2011–2013",
+          "years": "2010–2013",
           "club": "Vizela",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
-          "apps": 46,
+          "apps": 73,
           "goals": 12
         },
         {
@@ -142879,13 +142879,13 @@
           "goals": 0
         },
         {
-          "years": "2013–2015",
+          "years": "2012–2015",
           "club": "Arouca",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 25,
-          "goals": 0
+          "apps": 63,
+          "goals": 3
         },
         {
           "years": "2015–2016",
@@ -142971,13 +142971,13 @@
           "goals": 0
         },
         {
-          "years": "2008–2010",
+          "years": "2007–2010",
           "club": "CFR 1907 Cluj",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
-          "apps": 55,
-          "goals": 1
+          "apps": 94,
+          "goals": 2
         },
         {
           "years": "2010–2011",
@@ -143135,13 +143135,13 @@
           "goals": 5
         },
         {
-          "years": "2013–2016",
+          "years": "2012–2016",
           "club": "Belenenses",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 42,
-          "goals": 0
+          "apps": 58,
+          "goals": 2
         },
         {
           "years": "2016",
@@ -146004,13 +146004,13 @@
           "goals": 1
         },
         {
-          "years": "2012–2014",
+          "years": "2011–2014",
           "club": "CD Olimpia",
           "league": null,
           "leagueRaw": "Liga Nacional",
           "country": "Honduras",
-          "apps": 68,
-          "goals": 2
+          "apps": 103,
+          "goals": 5
         },
         {
           "years": "2014–2015",
@@ -149194,13 +149194,13 @@
           "goals": 0
         },
         {
-          "years": "2011–2011",
+          "years": "2010–2011",
           "club": "Mirandela",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
-          "apps": 14,
-          "goals": 7
+          "apps": 41,
+          "goals": 11
         },
         {
           "years": "2011–2014",
@@ -150585,13 +150585,13 @@
           "goals": 9
         },
         {
-          "years": "2014–2014",
+          "years": "2013–2014",
           "club": "Moreirense",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 1,
-          "goals": 0
+          "apps": 24,
+          "goals": 2
         },
         {
           "years": "2014–2016",
@@ -152106,13 +152106,13 @@
           "goals": 2
         },
         {
-          "years": "2014–2015",
+          "years": "2013–2015",
           "club": "Penafiel",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 26,
-          "goals": 0
+          "apps": 63,
+          "goals": 1
         },
         {
           "years": "2015–2016",
@@ -158201,12 +158201,12 @@
           "goals": 0
         },
         {
-          "years": "2010–2011",
+          "years": "2009–2011",
           "club": "Alaves",
           "league": null,
           "leagueRaw": "Primera División RFEF",
           "country": null,
-          "apps": 14,
+          "apps": 25,
           "goals": 0
         },
         {
@@ -159066,12 +159066,12 @@
           "goals": 0
         },
         {
-          "years": "2011–2012",
+          "years": "2010–2012",
           "club": "Camacha",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
-          "apps": 29,
+          "apps": 55,
           "goals": 1
         },
         {
@@ -161990,13 +161990,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2011–2014",
+          "years": "2010–2014",
           "club": "Os Limianos",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
-          "apps": 85,
-          "goals": 16
+          "apps": 118,
+          "goals": 21
         },
         {
           "years": "2014–2015",
@@ -199825,12 +199825,12 @@
           "goals": 3
         },
         {
-          "years": "2020–2021",
+          "years": "2019–2021",
           "club": "Nacional",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 25,
+          "apps": 40,
           "goals": 1
         },
         {
@@ -202655,12 +202655,12 @@
           "goals": 1
         },
         {
-          "years": "2019–2021",
+          "years": "2018–2021",
           "club": "Guimaraes B",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Group D",
           "country": "Portugal",
-          "apps": 44,
+          "apps": 62,
           "goals": 20
         },
         {
@@ -208398,12 +208398,12 @@
           "goals": 1
         },
         {
-          "years": "2021–2024",
+          "years": "2020–2024",
           "club": "Portimonense",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 90,
+          "apps": 106,
           "goals": 2
         },
         {
@@ -208721,12 +208721,12 @@
           "goals": 1
         },
         {
-          "years": "2020–2021",
+          "years": "2019–2021",
           "club": "Sporting CP B",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Group H",
           "country": "Portugal",
-          "apps": 19,
+          "apps": 30,
           "goals": 2
         },
         {
@@ -210966,12 +210966,12 @@
       "isGK": false,
       "career": [
         {
-          "years": "2018–2020",
+          "years": "2017–2020",
           "club": "Lokeren",
           "league": null,
           "leagueRaw": "Challenger Pro League",
           "country": "Belgium",
-          "apps": 15,
+          "apps": 22,
           "goals": 0
         },
         {
@@ -213813,13 +213813,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2020–2022",
+          "years": "2019–2022",
           "club": "Cruzeiro",
           "league": null,
           "leagueRaw": "Mineiro - 1",
           "country": "Brazil",
-          "apps": 86,
-          "goals": 2
+          "apps": 95,
+          "goals": 3
         },
         {
           "years": "2022–2026",
@@ -223003,13 +223003,13 @@
           "goals": 0
         },
         {
-          "years": "2022–2023",
+          "years": "2021–2023",
           "club": "Fabril Barreiro",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
           "country": "Portugal",
-          "apps": 20,
-          "goals": 4
+          "apps": 36,
+          "goals": 14
         },
         {
           "years": "2023–2025",
@@ -226548,13 +226548,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2021–2022",
+          "years": "2020–2022",
           "club": "Coruchense",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Group F",
           "country": "Portugal",
-          "apps": 9,
-          "goals": 1
+          "apps": 25,
+          "goals": 2
         },
         {
           "years": "2023",
