@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T22:14:09.827Z",
+  "version": "2026-12-28T22:19:36.578Z",
   "players": [
     {
       "id": "stefan-savic-39",
@@ -1474,6 +1474,9 @@
       "id": "jose-maria-callejon-bueno-330",
       "name": "José María Callejón Bueno",
       "displayName": "José Callejón",
+      "otherNames": [
+        "José María Callejón"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -2886,6 +2889,9 @@
       "id": "norberto-murara-neto-912",
       "name": "Norberto Murara Neto",
       "displayName": "Neto",
+      "otherNames": [
+        "Neto Murara"
+      ],
       "nationality": "Brazil",
       "isGK": true,
       "career": [
@@ -3502,6 +3508,9 @@
       "id": "joaquin-sanchez-rodriguez-1579",
       "name": "Joaquín Sánchez Rodríguez",
       "displayName": "Joaquín",
+      "otherNames": [
+        "Joaquín Sánchez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -3594,6 +3603,9 @@
       "id": "guilherme-dos-santos-torres-1607",
       "name": "Guilherme dos Santos Torres",
       "displayName": "Guilherme Torres",
+      "otherNames": [
+        "Guilherme"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -6673,6 +6685,9 @@
       "id": "nicolas-federico-lopez-alonso-10402",
       "name": "Nicolás Federico López Alonso",
       "displayName": "Nicolás López",
+      "otherNames": [
+        "Nicolás Federico López"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -7532,6 +7547,9 @@
       "id": "alejandro-dario-gomez-villaverde-30433",
       "name": "Alejandro Darío Gómez Villaverde",
       "displayName": "Papu Gómez",
+      "otherNames": [
+        "Alejandro Gómez"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -8205,6 +8223,9 @@
       "id": "khouma-el-hadji-babacar-30540",
       "name": "Khouma El Hadji Babacar",
       "displayName": "Khouma Babacar",
+      "otherNames": [
+        "Khouma El Babacar"
+      ],
       "nationality": "Senegal",
       "isGK": false,
       "career": [
@@ -10414,6 +10435,9 @@
       "id": "ruben-salvador-perez-del-marmol-47415",
       "name": "Rubén Salvador Pérez del Mármol",
       "displayName": "Rubén Pérez",
+      "otherNames": [
+        "Rubén Pérez del Mármol"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -10567,6 +10591,10 @@
       "id": "antonio-manuel-luna-rodriguez-47455",
       "name": "Antonio Manuel Luna Rodríguez",
       "displayName": "Antonio Luna",
+      "otherNames": [
+        "Antonio Luna Rodríguez",
+        "Antonio Manuel Luna"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -12002,6 +12030,9 @@
       "id": "panagiotis-giorgios-kone-91225",
       "name": "Panagiotis Giorgios Kone",
       "displayName": "Panagiotis Kone",
+      "otherNames": [
+        "Panayótis Koné"
+      ],
       "nationality": "Greece",
       "isGK": false,
       "career": [
@@ -13115,6 +13146,10 @@
       "id": "pablo-daniel-osvaldo-113953",
       "name": "Pablo Daniel Osvaldo",
       "displayName": "Dani Osvaldo",
+      "otherNames": [
+        "Daniel Osvaldo",
+        "Pablo Osvaldo"
+      ],
       "nationality": "Italy",
       "isGK": false,
       "career": [
@@ -14302,6 +14337,9 @@
       "id": "joao-miranda-de-souza-filho-195",
       "name": "João Miranda de Souza Filho",
       "displayName": "Miranda",
+      "otherNames": [
+        "João Miranda"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -17440,6 +17478,9 @@
       "id": "ionut-andrei-radu-30765",
       "name": "Ionuț Andrei Radu",
       "displayName": "Ionuț Radu",
+      "otherNames": [
+        "Andrei Radu"
+      ],
       "nationality": "Romania",
       "isGK": true,
       "career": [
@@ -17703,6 +17744,9 @@
       "id": "umar-sadiq-mesbah-31406",
       "name": "Umar Sadiq Mesbah",
       "displayName": "Umar Sadiq",
+      "otherNames": [
+        "Sadiq Umar"
+      ],
       "nationality": "Nigeria",
       "isGK": false,
       "career": [
@@ -19097,6 +19141,9 @@
       "id": "abel-enrique-aguilar-tapia-13807",
       "name": "Abel Enrique Aguilar Tapia",
       "displayName": "Abel Aguilar",
+      "otherNames": [
+        "Abel Enrique Aguilar"
+      ],
       "nationality": "Colombia",
       "isGK": false,
       "career": [
@@ -20602,6 +20649,10 @@
       "id": "pablo-sebastian-valeira-alvarez-6176",
       "name": "Pablo Sebastián Valeira Álvarez",
       "displayName": "Pablo Álvarez",
+      "otherNames": [
+        "Pablo Sebastián Álvarez",
+        "Pablo Álvarez Valeira"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -21516,6 +21567,9 @@
       "id": "tiago-cardoso-mendes-104839",
       "name": "Tiago Cardoso Mendes",
       "displayName": "Tiago Mendes",
+      "otherNames": [
+        "Tiago"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -22083,6 +22137,9 @@
       "id": "sokratis-papastathopoulos-1450",
       "name": "Sokratis Papastathopoulos",
       "displayName": "Sokratis Papastathopoulos",
+      "otherNames": [
+        "Sokratis"
+      ],
       "nationality": "Greece",
       "isGK": false,
       "career": [
@@ -23876,6 +23933,9 @@
       "id": "diego-ribas-da-cunha-10171",
       "name": "Diego Ribas da Cunha",
       "displayName": "Diego",
+      "otherNames": [
+        "Diego Ribas"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -24798,6 +24858,9 @@
       "id": "eliseu-pereira-dos-santos-104405",
       "name": "Eliseu Pereira dos Santos",
       "displayName": "Eliseu",
+      "otherNames": [
+        "Eliseu Pereira"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -25712,6 +25775,9 @@
       "id": "jonathas-cristian-de-jesus-25390",
       "name": "Jonathas Cristian de Jesus",
       "displayName": "Jonathas de Jesus",
+      "otherNames": [
+        "Jonathas"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -26539,6 +26605,9 @@
       "id": "javier-garrido-behovide-114785",
       "name": "Javier Garrido Behovide",
       "displayName": "Javier Garrido Behobide",
+      "otherNames": [
+        "Javier Garrido"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -26820,6 +26889,9 @@
       "id": "abdoul-wahid-sissoko-2149",
       "name": "Abdoul Wahid Sissoko",
       "displayName": "Abdoul Sissoko",
+      "otherNames": [
+        "Abdoulwhaid Sissoko"
+      ],
       "nationality": "Mali",
       "isGK": false,
       "career": [
@@ -27812,6 +27884,10 @@
       "id": "jose-angel-valdes-diaz-47384",
       "name": "José Ángel Valdés Díaz",
       "displayName": "José Ángel",
+      "otherNames": [
+        "José Ángel Valdés",
+        "Cote Valdés"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -27921,6 +27997,9 @@
       "id": "sergio-gontan-gallardo-47488",
       "name": "Sergio Gontán Gallardo",
       "displayName": "Keko",
+      "otherNames": [
+        "Keko Gontán"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -29451,6 +29530,9 @@
       "id": "pablo-domingo-caceres-rodriguez-76082",
       "name": "Pablo Domingo Cáceres Rodríguez",
       "displayName": "Pablo Cáceres",
+      "otherNames": [
+        "Pablo Cáceres Rodríguez"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -29579,6 +29661,9 @@
       "id": "nelson-augusto-tomar-marcos-105003",
       "name": "Nélson Augusto Tomar Marcos",
       "displayName": "Nélson Marcos",
+      "otherNames": [
+        "Nélson"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -30395,6 +30480,9 @@
       "id": "antonio-baltasar-doblas-santana-115251",
       "name": "Antonio Baltasar Doblas Santana",
       "displayName": "Antonio Doblas",
+      "otherNames": [
+        "Toni Doblas"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -30822,6 +30910,9 @@
       "id": "daniel-alves-da-silva-256",
       "name": "Daniel Alves da Silva",
       "displayName": "Dani Alves",
+      "otherNames": [
+        "Daniel Alves"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -32794,6 +32885,9 @@
       "id": "carlos-alberto-sanchez-moreno-18827",
       "name": "Carlos Alberto Sánchez Moreno",
       "displayName": "Carlos Sánchez",
+      "otherNames": [
+        "Carlos Alberto Sánchez"
+      ],
       "nationality": "Colombia",
       "isGK": false,
       "career": [
@@ -33529,6 +33623,10 @@
       "id": "rafael-alcantara-do-nascimento-142",
       "name": "Rafael Alcântara do Nascimento",
       "displayName": "Rafinha",
+      "otherNames": [
+        "Rafael Alcântara",
+        "Rafinha Alcántara"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -34175,6 +34273,9 @@
       "id": "ricardo-ivan-rodriguez-araya-1631",
       "name": "Ricardo Iván Rodríguez Araya",
       "displayName": "Ricardo Rodriguez",
+      "otherNames": [
+        "Ricardo Rodríguez Araya"
+      ],
       "nationality": "Switzerland",
       "isGK": false,
       "career": [
@@ -35282,6 +35383,9 @@
       "id": "lisandro-ezequiel-lopez-dessypris-5966",
       "name": "Lisandro Ezequiel López Dessypris",
       "displayName": "Lisandro Ezequiel Lopez",
+      "otherNames": [
+        "Lisandro López"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -35652,6 +35756,9 @@
       "id": "alejandro-berenguer-remiro-30510",
       "name": "Alejandro Berenguer Remiro",
       "displayName": "Álex Berenguer",
+      "otherNames": [
+        "Alejandro Berenguer"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -36818,6 +36925,9 @@
       "id": "fabian-ruiz-pena-328",
       "name": "Fabián Ruiz Peña",
       "displayName": "Fabián Ruiz",
+      "otherNames": [
+        "Fabián"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -37159,6 +37269,9 @@
       "id": "steven-n-kemboanza-mike-christ-nzonzi-780",
       "name": "Steven N'Kemboanza Mike Christ Nzonzi",
       "displayName": "Steven N'Kemboanza Mike Nzonzi",
+      "otherNames": [
+        "Steven Nzonzi"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -39049,6 +39162,9 @@
       "id": "marlon-santos-da-silva-barbosa-30529",
       "name": "Marlon Santos da Silva Barbosa",
       "displayName": "Marlon",
+      "otherNames": [
+        "Marlon Santos"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -41847,6 +41963,9 @@
       "id": "arthur-henrique-ramos-de-oliveira-melo-150",
       "name": "Arthur Henrique Ramos de Oliveira Melo",
       "displayName": "Arthur Melo",
+      "otherNames": [
+        "Arthur"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -42358,6 +42477,10 @@
       "id": "cristo-ramon-gonzalez-perez-761",
       "name": "Cristo Ramón González Pérez",
       "displayName": "Cristo González",
+      "otherNames": [
+        "Cristo",
+        "Cristo González Pérez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -42637,6 +42760,10 @@
       "id": "pedro-eliezer-rodriguez-ledesma-2299",
       "name": "Pedro Eliezer Rodríguez Ledesma",
       "displayName": "Pedro",
+      "otherNames": [
+        "Pedro Rodríguez Ledesma",
+        "Pedro Rodríguez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -44325,6 +44452,10 @@
       "id": "andre-frank-zambo-anguissa-3406",
       "name": "André-Frank Zambo Anguissa",
       "displayName": "Frank Anguissa",
+      "otherNames": [
+        "André-Frank Anguissa",
+        "André Zambo Anguissa"
+      ],
       "nationality": "Cameroon",
       "isGK": false,
       "career": [
@@ -44409,6 +44540,9 @@
       "id": "nicolas-ivan-gonzalez-26315",
       "name": "Nicolás Iván González",
       "displayName": "Nico González",
+      "otherNames": [
+        "Nicolás González"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -45572,6 +45706,9 @@
       "id": "jese-rodriguez-ruiz-1585",
       "name": "Jesé Rodríguez Ruiz",
       "displayName": "Jesé",
+      "otherNames": [
+        "Jesé Rodríguez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -46540,6 +46677,9 @@
       "id": "tonny-emilio-trindade-de-vilhena-37157",
       "name": "Tonny Emílio Trindade de Vilhena",
       "displayName": "Tonny Vilhena",
+      "otherNames": [
+        "Tonny Trindade de Vilhena"
+      ],
       "nationality": "Netherlands",
       "isGK": false,
       "career": [
@@ -47330,6 +47470,9 @@
       "id": "samuel-chimerenka-chukwueze-1696",
       "name": "Samuel Chimerenka Chukwueze",
       "displayName": "Samuel Chukwueze",
+      "otherNames": [
+        "Samu Chukwueze"
+      ],
       "nationality": "Nigeria",
       "isGK": false,
       "career": [
@@ -47795,6 +47938,9 @@
       "id": "reinier-jesus-carvalho-10166",
       "name": "Reinier Jesus Carvalho",
       "displayName": "Reinier Jesus",
+      "otherNames": [
+        "Reinier"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -48071,6 +48217,9 @@
       "id": "aaron-martin-caricol-25914",
       "name": "Aarón Martín Caricol",
       "displayName": "Aarón Martín",
+      "otherNames": [
+        "Aarón"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -48171,6 +48320,9 @@
       "id": "anastasios-douvikas-26845",
       "name": "Anastasios Douvikas",
       "displayName": "Anastasios Douvikas",
+      "otherNames": [
+        "Tasos Douvikas"
+      ],
       "nationality": "Greece",
       "isGK": false,
       "career": [
@@ -48465,6 +48617,10 @@
       "id": "valentin-mariano-jose-castellanos-gimenez-50856",
       "name": "Valentín Mariano José Castellanos Giménez",
       "displayName": "Taty Castellanos",
+      "otherNames": [
+        "Valentín Castellanos",
+        "Valentín Mariano Castellanos"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -50125,6 +50281,9 @@
       "id": "emerson-aparecido-leite-de-souza-junior-1566",
       "name": "Emerson Aparecido Leite de Souza Júnior",
       "displayName": "Emerson Royal",
+      "otherNames": [
+        "Emerson"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -50611,6 +50770,9 @@
       "id": "artem-dovbyk-15811",
       "name": "Artem Dovbyk",
       "displayName": "Artem Dovbyk",
+      "otherNames": [
+        "Artem Dowbyk"
+      ],
       "nationality": "Ukraine",
       "isGK": false,
       "career": [
@@ -53413,6 +53575,9 @@
       "id": "ruud-van-nistelrooy-115074",
       "name": "Ruud van Nistelrooy",
       "displayName": "Ruud van Nistelrooy",
+      "otherNames": [
+        "Ruud van Nistelrooij"
+      ],
       "nationality": "Netherlands",
       "isGK": false,
       "career": [
@@ -54270,6 +54435,9 @@
       "id": "lassana-diarra-8563",
       "name": "Lassana Diarra",
       "displayName": "Lassana Diarra",
+      "otherNames": [
+        "Lass Diarra"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -54469,6 +54637,9 @@
       "id": "alexandre-dimitri-song-billong-48528",
       "name": "Alexandre Dimitri Song-Billong",
       "displayName": "Alex Song",
+      "otherNames": [
+        "Alexandre Song"
+      ],
       "nationality": "Cameroon",
       "isGK": false,
       "career": [
@@ -55987,6 +56158,9 @@
       "id": "martin-petrov-114864",
       "name": "Martin Petrov",
       "displayName": "Martin Petrov",
+      "otherNames": [
+        "Martin Petrow"
+      ],
       "nationality": "Bulgaria",
       "isGK": false,
       "career": [
@@ -56967,6 +57141,9 @@
       "id": "alberto-mateus-contreiras-goncalves-104905",
       "name": "Alberto Mateus Contreiras Gonçalves",
       "displayName": "Manucho",
+      "otherNames": [
+        "Manucho Gonçalves"
+      ],
       "nationality": "Angola",
       "isGK": false,
       "career": [
@@ -57110,6 +57287,9 @@
       "id": "theofanis-gekas-105229",
       "name": "Theofanis Gekas",
       "displayName": "Theofanis Gekas",
+      "otherNames": [
+        "Theofanīs Gkekas"
+      ],
       "nationality": "Greece",
       "isGK": false,
       "career": [
@@ -57464,6 +57644,9 @@
       "id": "miguel-marcos-madera-1546",
       "name": "Miguel Marcos Madera",
       "displayName": "Míchel",
+      "otherNames": [
+        "Míchel Madera"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -57593,6 +57776,9 @@
       "id": "daniel-pacheco-lobato-46837",
       "name": "Daniel Pacheco Lobato",
       "displayName": "Dani Pacheco",
+      "otherNames": [
+        "Daniel Pacheco"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -58209,6 +58395,10 @@
       "id": "luis-alberto-suarez-diaz-157",
       "name": "Luis Alberto Suárez Díaz",
       "displayName": "Luis Suárez",
+      "otherNames": [
+        "Luis Suárez Díaz",
+        "Luis Alberto Suárez"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -58584,6 +58774,9 @@
       "id": "rodrigo-moreno-machado-935",
       "name": "Rodrigo Moreno Machado",
       "displayName": "Rodrigo",
+      "otherNames": [
+        "Rodrigo Moreno"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -58910,6 +59103,9 @@
       "id": "javier-hernandez-balcazar-2886",
       "name": "Javier Hernández Balcázar",
       "displayName": "Javier Hernández",
+      "otherNames": [
+        "Chicharito"
+      ],
       "nationality": "Mexico",
       "isGK": false,
       "career": [
@@ -60424,6 +60620,9 @@
       "id": "sergio-leonel-aguero-del-castillo-642",
       "name": "Sergio Leonel Agüero del Castillo",
       "displayName": "Sergio Agüero",
+      "otherNames": [
+        "Kun Agüero"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -61588,6 +61787,9 @@
       "id": "marcos-paulo-mesquita-lopes-111",
       "name": "Marcos Paulo Mesquita Lopes",
       "displayName": "Rony Lopes",
+      "otherNames": [
+        "Marcos Lopes"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -62135,6 +62337,9 @@
       "id": "francisco-javier-garcia-fernandez-1571",
       "name": "Francisco Javier García Fernández",
       "displayName": "Javi García",
+      "otherNames": [
+        "Francisco Javier García"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -63717,6 +63922,9 @@
       "id": "sung-yueng-ki-18900",
       "name": "Sung-Yueng Ki",
       "displayName": "Ki Sung-yueng",
+      "otherNames": [
+        "Ki Sung-yong"
+      ],
       "nationality": "Korea Republic",
       "isGK": false,
       "career": [
@@ -65922,6 +66130,10 @@
       "id": "jose-alberto-canas-ruiz-herrera-2369",
       "name": "José Alberto Cañas Ruiz Herrera",
       "displayName": "José Cañas",
+      "otherNames": [
+        "José Alberto Cañas",
+        "José Cañas Ruiz-Herrera"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -66331,6 +66543,9 @@
       "id": "juan-torres-ruiz-46998",
       "name": "Juan Torres Ruiz",
       "displayName": "Cala",
+      "otherNames": [
+        "Juan Cala"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -68542,6 +68757,9 @@
       "id": "radamel-falcao-garcia-zarate-119",
       "name": "Radamel Falcao García Zárate",
       "displayName": "Radamel Falcao",
+      "otherNames": [
+        "Falcao"
+      ],
       "nationality": "Colombia",
       "isGK": false,
       "career": [
@@ -68983,6 +69201,9 @@
       "id": "fernando-francisco-reges-452",
       "name": "Fernando Francisco Reges",
       "displayName": "Fernando",
+      "otherNames": [
+        "Fernando Reges"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -69665,6 +69886,9 @@
       "id": "gabriel-armando-de-abreu-915",
       "name": "Gabriel Armando de Abreu",
       "displayName": "Gabriel Paulista",
+      "otherNames": [
+        "Gabriel"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -69809,6 +70033,9 @@
       "id": "wilfredo-daniel-caballero-lazcano-2275",
       "name": "Wilfredo Daniel Caballero Lazcano",
       "displayName": "Willy Caballero",
+      "otherNames": [
+        "Wilfredo Caballero"
+      ],
       "nationality": "Argentina",
       "isGK": true,
       "career": [
@@ -70100,6 +70327,9 @@
       "id": "javier-manquillo-gaitan-18896",
       "name": "Javier Manquillo Gaitán",
       "displayName": "Javier Manquillo",
+      "otherNames": [
+        "Javi Manquillo"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -73788,6 +74018,9 @@
       "id": "abdul-rahman-baba-21996",
       "name": "Abdul Rahman Baba",
       "displayName": "Abdul Rahman Baba",
+      "otherNames": [
+        "Baba Rahman"
+      ],
       "nationality": "Ghana",
       "isGK": false,
       "career": [
@@ -73915,6 +74148,9 @@
       "id": "manuel-garcia-alonso-22146",
       "name": "Manuel García Alonso",
       "displayName": "Manu García",
+      "otherNames": [
+        "Manu García Alonso"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -74099,6 +74335,9 @@
       "id": "juan-miguel-jimenez-lopez-47320",
       "name": "Juan Miguel Jiménez López",
       "displayName": "Juanmi",
+      "otherNames": [
+        "Juanmi Jiménez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -76360,6 +76599,9 @@
       "id": "oliver-robert-mcburnie-19337",
       "name": "Oliver Robert McBurnie",
       "displayName": "Oli McBurnie",
+      "otherNames": [
+        "Oliver McBurnie"
+      ],
       "nationality": "Scotland",
       "isGK": false,
       "career": [
@@ -77593,6 +77835,9 @@
       "id": "aymeric-jean-louis-gerard-alph-laporte-622",
       "name": "Aymeric Jean Louis Gérard Alph Laporte",
       "displayName": "Aymeric Jean Louis Gerard Alphonse Laporte",
+      "otherNames": [
+        "Aymeric Laporte"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -78375,6 +78620,9 @@
       "id": "francisco-femenia-far-18794",
       "name": "Francisco Femenía Far",
       "displayName": "Kiko Femenía",
+      "otherNames": [
+        "Francisco Femenía"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -78945,6 +79193,9 @@
       "id": "charly-musonda-junior-37125",
       "name": "Charly Musonda Junior",
       "displayName": "Charly Musonda",
+      "otherNames": [
+        "Charly Musonda Jr."
+      ],
       "nationality": "Belgium",
       "isGK": false,
       "career": [
@@ -79661,6 +79912,9 @@
       "id": "fabio-henrique-tavares-299",
       "name": "Fábio Henrique Tavares",
       "displayName": "Fabinho",
+      "otherNames": [
+        "Fabinho Tavares"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -79897,6 +80151,9 @@
       "id": "kepa-arrizabalaga-revuelta-2273",
       "name": "Kepa Arrizabalaga Revuelta",
       "displayName": "Kepa Arrizabalaga",
+      "otherNames": [
+        "Kepa"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -80437,6 +80694,10 @@
       "id": "jonathan-castro-otto-18740",
       "name": "Jonathan Castro Otto",
       "displayName": "Jonny Otto",
+      "otherNames": [
+        "Jonny Castro",
+        "Jonny"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -80706,6 +80967,9 @@
       "id": "helder-wander-sousa-de-azevedo-e-costa-18752",
       "name": "Hélder Wander Sousa de Azevedo e Costa",
       "displayName": "Hélder Wander Sousa Azevedo Costa",
+      "otherNames": [
+        "Hélder Costa"
+      ],
       "nationality": "Angola",
       "isGK": false,
       "career": [
@@ -81670,6 +81934,10 @@
       "id": "fabricio-martin-agosto-ramirez-19011",
       "name": "Fabricio Martín Agosto Ramírez",
       "displayName": "Fabricio Agosto",
+      "otherNames": [
+        "Fabricio Agosto Ramírez",
+        "Fabri"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -82214,6 +82482,9 @@
       "id": "rodrigo-hernandez-cascante-44",
       "name": "Rodrigo Hernández Cascante",
       "displayName": "Rodri",
+      "otherNames": [
+        "Rodri Hernández"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -82374,6 +82645,9 @@
       "id": "arnaut-danjuma-adam-groeneveld-83",
       "name": "Arnaut Danjuma Adam Groeneveld",
       "displayName": "Arnaut Danjuma",
+      "otherNames": [
+        "Arnaut Groeneveld"
+      ],
       "nationality": "Netherlands",
       "isGK": false,
       "career": [
@@ -84303,6 +84577,9 @@
       "id": "jose-ignacio-peleteiro-ramallo-19533",
       "name": "José Ignacio Peleteiro Ramallo",
       "displayName": "Jota",
+      "otherNames": [
+        "Jota Peleteiro"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -85023,6 +85300,9 @@
       "id": "thiago-alcantara-do-nascimento-507",
       "name": "Thiago Alcântara do Nascimento",
       "displayName": "Thiago Alcântara",
+      "otherNames": [
+        "Thiago"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -87227,6 +87507,9 @@
       "id": "saul-niguez-esclapez-48",
       "name": "Saúl Ñíguez Esclapez",
       "displayName": "Saúl",
+      "otherNames": [
+        "Saúl Ñíguez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -87848,6 +88131,9 @@
       "id": "oghenekaro-peter-etebo-2774",
       "name": "Oghenekaro Peter Etebo",
       "displayName": "Peter Etebo",
+      "otherNames": [
+        "Oghenekaro Etebo"
+      ],
       "nationality": "Nigeria",
       "isGK": false,
       "career": [
@@ -89332,6 +89618,9 @@
       "id": "felipe-augusto-de-almeida-monteiro-371",
       "name": "Felipe Augusto de Almeida Monteiro",
       "displayName": "Felipe",
+      "otherNames": [
+        "Felipe Augusto"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -91229,6 +91518,9 @@
       "id": "antony-matheus-dos-santos-9971",
       "name": "Antony Matheus dos Santos",
       "displayName": "Antony",
+      "otherNames": [
+        "Antony dos Santos"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -91942,6 +92234,9 @@
       "id": "alexandre-moreno-lopera-47547",
       "name": "Alexandre Moreno Lopera",
       "displayName": "Àlex Moreno",
+      "otherNames": [
+        "Alexandre Moreno"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -92279,6 +92574,9 @@
       "id": "odysseas-vlachodimos-557",
       "name": "Odysseas Vlachodimos",
       "displayName": "Odysseas Vlachodimos",
+      "otherNames": [
+        "Odisseas Vlachodimos"
+      ],
       "nationality": "Greece",
       "isGK": true,
       "career": [
@@ -92758,6 +93056,9 @@
       "id": "benjamin-anthony-brereton-diaz-19485",
       "name": "Benjamin Anthony Brereton Díaz",
       "displayName": "Ben Brereton Díaz",
+      "otherNames": [
+        "Ben Brereton"
+      ],
       "nationality": "Chile",
       "isGK": false,
       "career": [
@@ -94530,6 +94831,10 @@
       "id": "nicolas-gonzalez-iglesias-161933",
       "name": "Nicolás González Iglesias",
       "displayName": "Nico González",
+      "otherNames": [
+        "Nicolás González",
+        "Nico"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -94638,6 +94943,9 @@
       "id": "savio-moreira-de-oliveira-266657",
       "name": "Sávio Moreira de Oliveira",
       "displayName": "Sávio",
+      "otherNames": [
+        "Savinho"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -95168,6 +95476,9 @@
       "id": "florentino-ibrain-morris-luis-575",
       "name": "Florentino Ibrain Morris Luís",
       "displayName": "Florentino Luís",
+      "otherNames": [
+        "Florentino"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -95630,6 +95941,9 @@
       "id": "giorgi-mamardashvili-24760",
       "name": "Giorgi Mamardashvili",
       "displayName": "Giorgi Mamardashvili",
+      "otherNames": [
+        "Giorgi Mamardaschwili"
+      ],
       "nationality": "Georgia",
       "isGK": true,
       "career": [
@@ -95967,6 +96281,9 @@
       "id": "yeremy-jesus-pino-santos-184226",
       "name": "Yeremy Jesús Pino Santos",
       "displayName": "Yéremy Pino",
+      "otherNames": [
+        "Yéremi Pino"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -96453,6 +96770,10 @@
       "id": "juan-francisco-torres-belen-41",
       "name": "Juan Francisco Torres Belén",
       "displayName": "Juanfran",
+      "otherNames": [
+        "Juan Francisco Torres",
+        "Juanfran Torres"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -97136,6 +97457,9 @@
       "id": "pedro-mario-alvarez-abrante-36033",
       "name": "Pedro Mario Álvarez Abrante",
       "displayName": "Mario Abrante",
+      "otherNames": [
+        "Pedro Mario Álvarez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -97297,6 +97621,9 @@
       "id": "gabriel-fernandez-arenas-42039",
       "name": "Gabriel Fernández Arenas",
       "displayName": "Gabi",
+      "otherNames": [
+        "Gabi Fernández"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -97453,6 +97780,9 @@
       "id": "alexis-ruano-delgado-44423",
       "name": "Alexis Ruano Delgado",
       "displayName": "Alexis",
+      "otherNames": [
+        "Alexis Ruano"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -97579,6 +97909,9 @@
       "id": "jose-verdu-nicolas-46869",
       "name": "José Verdú Nicolás",
       "displayName": "Toché",
+      "otherNames": [
+        "José Verdú"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -97894,6 +98227,9 @@
       "id": "rafael-lopez-gomez-47102",
       "name": "Rafael López Gómez",
       "displayName": "Rafa",
+      "otherNames": [
+        "Rafa López"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -98085,6 +98421,9 @@
       "id": "miguel-angel-moya-rumbo-47295",
       "name": "Miguel Ángel Moyà Rumbo",
       "displayName": "Miguel Ángel Moyá",
+      "otherNames": [
+        "Ángel Moyá"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -98798,6 +99137,9 @@
       "id": "ferran-corominas-telechea-59963",
       "name": "Ferrán Corominas Telechea",
       "displayName": "Coro",
+      "otherNames": [
+        "Ferran Corominas"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -99193,6 +99535,10 @@
       "id": "juan-antonio-rodriguez-villamuela-105032",
       "name": "Juan Antonio Rodríguez Villamuela",
       "displayName": "Juan Rodríguez",
+      "otherNames": [
+        "Juan Antonio Rodríguez",
+        "Juan Rodríguez Villamuela"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -99257,6 +99603,9 @@
       "id": "ruben-gracia-calmache-105045",
       "name": "Rubén Gracia Calmache",
       "displayName": "Cani",
+      "otherNames": [
+        "Rubén Gracia"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -99680,6 +100029,9 @@
       "id": "juan-francisco-garcia-garcia-116819",
       "name": "Juan Francisco García García",
       "displayName": "Juanfran",
+      "otherNames": [
+        "Juanfran García"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -99807,6 +100159,9 @@
       "id": "angel-domingo-lopez-ruano-116836",
       "name": "Ángel Domingo López Ruano",
       "displayName": "Ángel López",
+      "otherNames": [
+        "Ángel López Ruano"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -99962,6 +100317,9 @@
       "id": "jose-manuel-jimenez-ortiz-116847",
       "name": "José Manuel Jiménez Ortiz",
       "displayName": "Mané",
+      "otherNames": [
+        "Mané Jiménez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -100480,6 +100838,9 @@
       "id": "juan-manuel-ortiz-palazon-116928",
       "name": "Juan Manuel Ortiz Palazón",
       "displayName": "Juanma Ortiz",
+      "otherNames": [
+        "Juan Manuel Ortiz"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -100625,6 +100986,9 @@
       "id": "jose-javier-barkero-saludes-116930",
       "name": "José Javier Barkero Saludes",
       "displayName": "José Barkero",
+      "otherNames": [
+        "José Javier Barkero"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -100743,6 +101107,9 @@
       "id": "angel-javier-arizmendi-de-lucas-116935",
       "name": "Ángel Javier Arizmendi de Lucas",
       "displayName": "Javier Arizmendi",
+      "otherNames": [
+        "Ángel Arizmendi"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -101569,6 +101936,9 @@
       "id": "adriano-correia-claro-1977",
       "name": "Adriano Correia Claro",
       "displayName": "Adriano",
+      "otherNames": [
+        "Adriano Correia"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -102173,6 +102543,9 @@
       "id": "alberto-de-la-bella-madureno-46994",
       "name": "Alberto de la Bella Madureño",
       "displayName": "Alberto de la Bella Madueno",
+      "otherNames": [
+        "Alberto de la Bella"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -102344,6 +102717,9 @@
       "id": "casto-espinosa-barriga-47015",
       "name": "Casto Espinosa Barriga",
       "displayName": "Casto",
+      "otherNames": [
+        "Casto Espinosa"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -102872,6 +103248,9 @@
       "id": "antonio-rodriguez-martinez-105111",
       "name": "Antonio Rodríguez Martínez",
       "displayName": "Toño",
+      "otherNames": [
+        "Toño Martínez"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -103393,6 +103772,9 @@
       "id": "manuel-del-moral-fernandez-47115",
       "name": "Manuel del Moral Fernández",
       "displayName": "Manu del Moral",
+      "otherNames": [
+        "Manu"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -103647,6 +104029,10 @@
       "id": "angel-luis-rodriguez-diaz-47266",
       "name": "Ángel Luis Rodríguez Díaz",
       "displayName": "Ángel Rodríguez",
+      "otherNames": [
+        "Ángel Rodríguez Díaz",
+        "Ángel"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -104010,6 +104396,9 @@
       "id": "roberto-santamaria-cipriain-47559",
       "name": "Roberto Santamaría Cipriáin",
       "displayName": "Roberto Santamaría",
+      "otherNames": [
+        "Roberto Santamaría Ciprián"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -104765,6 +105154,9 @@
       "id": "enrique-sola-clemente-104825",
       "name": "Enrique Sola Clemente",
       "displayName": "Kike Sola",
+      "otherNames": [
+        "Enrique Sola"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -104976,6 +105368,10 @@
       "id": "manuel-jesus-ortiz-toribio-105101",
       "name": "Manuel Jesús Ortiz Toribio",
       "displayName": "Lolo",
+      "otherNames": [
+        "Manuel Ortiz Toribio",
+        "Lolo Ortiz"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -106455,6 +106851,9 @@
       "id": "juan-angel-albin-leites-51717",
       "name": "Juan Ángel Albín Leites",
       "displayName": "Juan Ángel Albín",
+      "otherNames": [
+        "Juan Albín"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -106600,6 +106999,9 @@
       "id": "aaron-niguez-esclapez-92252",
       "name": "Aarón Níguez Esclapez",
       "displayName": "Aarón Ñíguez",
+      "otherNames": [
+        "Aarón"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -106898,6 +107300,10 @@
       "id": "daniel-estrada-agirrezablaga-116856",
       "name": "Daniel Estrada Agirrezablaga",
       "displayName": "Daniel Estrada Agirrezabalaga",
+      "otherNames": [
+        "Dani Estrada",
+        "Daniel Estrada"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -106972,6 +107378,9 @@
       "id": "francisco-javier-chica-torres-116876",
       "name": "Francisco Javier Chica Torres",
       "displayName": "Javi Chica",
+      "otherNames": [
+        "Francisco Javier Chica"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -107526,6 +107935,10 @@
       "id": "andres-eduardo-fernandez-moreno-1684",
       "name": "Andrés Eduardo Fernández Moreno",
       "displayName": "Andrés Fernández",
+      "otherNames": [
+        "Andrés Eduardo Fernández",
+        "Andrés Fernández Moreno"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -109403,6 +109816,9 @@
       "id": "juan-francisco-moreno-fuertes-47405",
       "name": "Juan Francisco Moreno Fuertes",
       "displayName": "Juanfran",
+      "otherNames": [
+        "Juanfran Moreno"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -110652,6 +111068,9 @@
       "id": "simao-pedro-fonseca-sabrosa-116873",
       "name": "Simão Pedro Fonseca Sabrosa",
       "displayName": "Simão Sabrosa",
+      "otherNames": [
+        "Simão"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -110902,6 +111321,9 @@
       "id": "daniel-parejo-munoz-928",
       "name": "Daniel Parejo Muñoz",
       "displayName": "Dani Parejo",
+      "otherNames": [
+        "Daniel Parejo"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -111414,6 +111836,9 @@
       "id": "michel-macedo-rocha-machado-10236",
       "name": "Míchel Macedo Rocha Machado",
       "displayName": "Michel Macedo",
+      "otherNames": [
+        "Michel"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -112064,6 +112489,9 @@
       "id": "cristian-dario-alvarez-azad-47044",
       "name": "Cristian Darío Álvarez Azad",
       "displayName": "Cristian Álvarez",
+      "otherNames": [
+        "Cristian Darío Álvarez"
+      ],
       "nationality": "Argentina",
       "isGK": true,
       "career": [
@@ -112466,6 +112894,10 @@
       "id": "francisco-jose-olivas-alba-47483",
       "name": "Francisco José Olivas Alba",
       "displayName": "Kiko",
+      "otherNames": [
+        "Francisco José Olivas",
+        "Kiko Olivas"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -112585,6 +113017,10 @@
       "id": "miguel-alfonso-herrero-javaloyas-47489",
       "name": "Miguel Alfonso Herrero Javaloyas",
       "displayName": "Míchel",
+      "otherNames": [
+        "Miguel Alfonso Herrero",
+        "Míchel Herrero"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -114189,6 +114625,9 @@
       "id": "christian-koffi-romaric-n-dri-113635",
       "name": "Christian Koffi Romaric N'Dri",
       "displayName": "Romaric",
+      "otherNames": [
+        "Koffi Ndri Romaric"
+      ],
       "nationality": "Côte d'Ivoire",
       "isGK": false,
       "career": [
@@ -114616,6 +115055,9 @@
       "id": "jorge-resurreccion-merodio-50",
       "name": "Jorge Resurrección Merodio",
       "displayName": "Koke",
+      "otherNames": [
+        "Koke Resurrección"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -115817,6 +116259,9 @@
       "id": "hernan-arsenio-perez-gonzalez-2520",
       "name": "Hernán Arsenio Pérez González",
       "displayName": "Hernán Pérez",
+      "otherNames": [
+        "Hernán Arsenio Pérez"
+      ],
       "nationality": "Paraguay",
       "isGK": false,
       "career": [
@@ -116485,6 +116930,10 @@
       "id": "manuel-castellano-castro-46650",
       "name": "Manuel Castellano Castro",
       "displayName": "Lillo",
+      "otherNames": [
+        "Lillo Castellano",
+        "Manuel Castellano"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -116759,6 +117208,9 @@
       "id": "rodrigo-rios-lozano-46696",
       "name": "Rodrigo Ríos Lozano",
       "displayName": "Rodri",
+      "otherNames": [
+        "Rodri Ríos"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -118444,6 +118896,10 @@
       "id": "papakouli-diop-47387",
       "name": "Papakouli Diop",
       "displayName": "Papakouli Diop",
+      "otherNames": [
+        "Papa Diop",
+        "Pape Diop"
+      ],
       "nationality": "Senegal",
       "isGK": false,
       "career": [
@@ -118797,6 +119253,9 @@
       "id": "michael-pereira-49916",
       "name": "Michaël Pereira",
       "displayName": "Michaël Pereira",
+      "otherNames": [
+        "Mickaël Pereira"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -118943,6 +119402,9 @@
       "id": "nicolas-ladislao-fedor-flores-59937",
       "name": "Nicolás Ladislao Fedor Flores",
       "displayName": "Miku",
+      "otherNames": [
+        "Nicolás Fedor"
+      ],
       "nationality": "Venezuela",
       "isGK": false,
       "career": [
@@ -119478,6 +119940,10 @@
       "id": "cedric-mabwati-gerard-104081",
       "name": "Cedric Mabwati Gerard",
       "displayName": "Cedrick Mabwati",
+      "otherNames": [
+        "Cedric Mabwati",
+        "Cedrick Mabwati Gerard"
+      ],
       "nationality": "Congo DR",
       "isGK": false,
       "career": [
@@ -120074,6 +120540,9 @@
       "id": "henrique-sereno-fonseca-105076",
       "name": "Henrique Sereno Fonseca",
       "displayName": "Henrique Sereno",
+      "otherNames": [
+        "Sereno"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -121084,6 +121553,9 @@
       "id": "jose-ignacio-fernandez-iglesias-735",
       "name": "José Ignacio Fernández Iglesias",
       "displayName": "Nacho",
+      "otherNames": [
+        "Nacho Fernández Iglesias"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -121352,6 +121824,9 @@
       "id": "alvaro-gonzalez-soberon-1689",
       "name": "Álvaro González Soberón",
       "displayName": "Álvaro González",
+      "otherNames": [
+        "Álvaro"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -121627,6 +122102,9 @@
       "id": "mubarak-wakaso-3426",
       "name": "Mubarak Wakaso",
       "displayName": "Mubarak Wakaso",
+      "otherNames": [
+        "Wakaso Mubarak"
+      ],
       "nationality": "Ghana",
       "isGK": false,
       "career": [
@@ -123313,6 +123791,9 @@
       "id": "abdon-roger-prats-bastidas-46751",
       "name": "Abdón Roger Prats Bastidas",
       "displayName": "Abdón Prats",
+      "otherNames": [
+        "Abdón Prats Bastidas"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -123423,6 +123904,9 @@
       "id": "alejandro-fernandez-iglesias-46769",
       "name": "Alejandro Fernández Iglesias",
       "displayName": "Álex Fernández",
+      "otherNames": [
+        "Álex Fernández Iglesias"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -123738,6 +124222,9 @@
       "id": "juan-carlos-perez-lopez-46819",
       "name": "Juan Carlos Pérez López",
       "displayName": "Juan Carlos",
+      "otherNames": [
+        "Juankar"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -124249,6 +124736,9 @@
       "id": "alberto-alvaro-perea-correoso-47041",
       "name": "Alberto Álvaro Perea Correoso",
       "displayName": "Alberto Perea",
+      "otherNames": [
+        "Alberto Perea Correoso"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -124386,6 +124876,9 @@
       "id": "ismael-lopez-blanco-47076",
       "name": "Ismael López Blanco",
       "displayName": "Isma López",
+      "otherNames": [
+        "Ismael López"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -124909,6 +125402,9 @@
       "id": "joaquin-navarro-jimenez-47360",
       "name": "Joaquín Navarro Jiménez",
       "displayName": "Ximo Navarro",
+      "otherNames": [
+        "Ximo Navarro Jiménez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -125791,6 +126287,9 @@
       "id": "sebastian-bruno-fernandez-miglierina-51586",
       "name": "Sebastián Bruno Fernández Miglierina",
       "displayName": "Sebastián Fernández",
+      "otherNames": [
+        "Sebastián Fernández Miglierina"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -126615,6 +127114,9 @@
       "id": "kennedy-bakircioglu-105126",
       "name": "Kennedy Bakircioglu",
       "displayName": "Kennedy Bakircioglu",
+      "otherNames": [
+        "Kennedy Bakırcıoğlu"
+      ],
       "nationality": "Sweden",
       "isGK": false,
       "career": [
@@ -127717,6 +128219,9 @@
       "id": "luis-miguel-afonso-fernandes-572",
       "name": "Luís Miguel Afonso Fernandes",
       "displayName": "Pizzi",
+      "otherNames": [
+        "Pizzi Fernandes"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -128924,6 +129429,9 @@
       "id": "jairo-samperio-bustara-24886",
       "name": "Jairo Samperio Bustara",
       "displayName": "Jairo Samperio",
+      "otherNames": [
+        "Jairo"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -130119,6 +130627,9 @@
       "id": "silvio-manuel-de-azevedo-ferreira-sa-pereira-41381",
       "name": "Sílvio Manuel de Azevedo Ferreira Sá Pereira",
       "displayName": "Sílvio",
+      "otherNames": [
+        "Sílvio Manuel Pereira"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -130299,6 +130810,9 @@
       "id": "ruben-micael-freitas-da-ressurreicao-41392",
       "name": "Rúben Micael Freitas da Ressurreição",
       "displayName": "Rúben Micael Freitas da Ressureição",
+      "otherNames": [
+        "Rúben Micael"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -130790,6 +131304,9 @@
       "id": "roberto-antonio-correa-silva-46757",
       "name": "Roberto Antonio Correa Silva",
       "displayName": "Rober Correa",
+      "otherNames": [
+        "Roberto Correa"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -131136,6 +131653,9 @@
       "id": "david-omar-rodriguez-barrera-46997",
       "name": "David Omar Rodríguez Barrera",
       "displayName": "Deivid",
+      "otherNames": [
+        "Deivid Rodríguez Barrera"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -131400,6 +131920,9 @@
       "id": "jose-antonio-dorado-ramirez-47049",
       "name": "José Antonio Dorado Ramírez",
       "displayName": "Chechu Dorado",
+      "otherNames": [
+        "José Antonio Dorado"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -132749,6 +133272,9 @@
       "id": "jorge-andujar-moreno-47451",
       "name": "Jorge Andújar Moreno",
       "displayName": "Coke",
+      "otherNames": [
+        "Coke Andújar"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -132950,6 +133476,9 @@
       "id": "alejandro-galvez-jimena-47534",
       "name": "Alejandro Gálvez Jimena",
       "displayName": "Álex Gálvez",
+      "otherNames": [
+        "Alejandro Gálvez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -135473,6 +136002,9 @@
       "id": "jose-luis-gaya-pena-918",
       "name": "José Luis Gayà Peña",
       "displayName": "José Gayà",
+      "otherNames": [
+        "José Luis Gayà"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -136597,6 +137129,9 @@
       "id": "pedro-andres-morales-flores-12088",
       "name": "Pedro Andrés Morales Flores",
       "displayName": "Pedro Morales",
+      "otherNames": [
+        "Pedro Morales Flores"
+      ],
       "nationality": "Chile",
       "isGK": false,
       "career": [
@@ -136923,6 +137458,9 @@
       "id": "leonardo-micali-carrilho-baptistao-13062",
       "name": "Leonardo Micali Carrilho Baptistão",
       "displayName": "Leonardo Carrilho Baptistão",
+      "otherNames": [
+        "Léo Baptistão"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -138153,6 +138691,9 @@
       "id": "andre-filipe-bernardes-santos-41240",
       "name": "André Filipe Bernardes Santos",
       "displayName": "André Santos",
+      "otherNames": [
+        "André Bernardes Santos"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -138722,6 +139263,9 @@
       "id": "jose-maria-martin-bejarano-serrano-46772",
       "name": "José María Martín Bejarano-Serrano",
       "displayName": "José Mari",
+      "otherNames": [
+        "José Mari Martín-Bejarano"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -138921,6 +139465,9 @@
       "id": "enrique-gonzalez-casin-46809",
       "name": "Enrique González Casín",
       "displayName": "Quique González",
+      "otherNames": [
+        "Quique González Casín"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -139799,6 +140346,9 @@
       "id": "david-remeseiro-salgueiro-47473",
       "name": "David Remeseiro Salgueiro",
       "displayName": "Jason",
+      "otherNames": [
+        "Jason Remeseiro"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -140043,6 +140593,9 @@
       "id": "jose-ignacio-martinez-garcia-47481",
       "name": "José Ignacio Martínez García",
       "displayName": "Nacho",
+      "otherNames": [
+        "Nacho Martínez García"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -141272,6 +141825,10 @@
       "id": "nikolaos-karabelas-88774",
       "name": "Nikolaos Karabelas",
       "displayName": "Nikolaos Karabelas",
+      "otherNames": [
+        "Nikolaos Karampelas",
+        "Nikos Karabelas"
+      ],
       "nationality": "Greece",
       "isGK": false,
       "career": [
@@ -141689,6 +142246,9 @@
       "id": "jose-maria-gimenez-de-vargas-31",
       "name": "José María Giménez de Vargas",
       "displayName": "José María Giménez",
+      "otherNames": [
+        "José Giménez"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -141950,6 +142510,9 @@
       "id": "victor-machin-perez-46",
       "name": "Víctor Machín Pérez",
       "displayName": "Vitolo",
+      "otherNames": [
+        "Vitolo Machín"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -142319,6 +142882,9 @@
       "id": "daniel-carvajal-ramos-733",
       "name": "Daniel Carvajal Ramos",
       "displayName": "Dani Carvajal",
+      "otherNames": [
+        "Daniel Carvajal"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -142617,6 +143183,10 @@
       "id": "denis-cheryshev-923",
       "name": "Denis Cheryshev",
       "displayName": "Denis Cheryshev",
+      "otherNames": [
+        "Denis Čeryšev",
+        "Denis Dmitrijewitsch Tscheryschew"
+      ],
       "nationality": "Russia",
       "isGK": false,
       "career": [
@@ -143281,6 +143851,9 @@
       "id": "yassine-bounou-2701",
       "name": "Yassine Bounou",
       "displayName": "Yassine Bounou",
+      "otherNames": [
+        "Bono"
+      ],
       "nationality": "Morocco",
       "isGK": true,
       "career": [
@@ -144984,6 +145557,9 @@
       "id": "federico-nicolas-cartabia-46797",
       "name": "Federico Nicolás Cartabia",
       "displayName": "Federico Cartabia",
+      "otherNames": [
+        "Fede Cartabia"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -145128,6 +145704,10 @@
       "id": "matias-nahuel-leiva-esquivel-46802",
       "name": "Matías Nahuel Leiva Esquivel",
       "displayName": "Matías Nahuel",
+      "otherNames": [
+        "Matías Nahuel Leiva",
+        "Nahuel Leiva"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -145419,6 +145999,9 @@
       "id": "ivan-lopez-alvarez-46892",
       "name": "Iván López Álvarez",
       "displayName": "Ivi",
+      "otherNames": [
+        "Ivi López"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -146167,6 +146750,10 @@
       "id": "charles-dias-barbosa-de-oliveira-47394",
       "name": "Charles Días Barbosa de Oliveira",
       "displayName": "Charles",
+      "otherNames": [
+        "Charles Dias de Oliveira",
+        "Charles Dias"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -146999,6 +147586,9 @@
       "id": "adrian-embarba-blazquez-47554",
       "name": "Adrián Embarba Blázquez",
       "displayName": "Adri Embarba",
+      "otherNames": [
+        "Adrián Embarba"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -147269,6 +147859,9 @@
       "id": "juan-rafael-fuentes-hernandez-82030",
       "name": "Juan Rafael Fuentes Hernández",
       "displayName": "Juan Rafael Fuentes",
+      "otherNames": [
+        "Juan Fuentes"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -148074,6 +148667,9 @@
       "id": "pape-cheikh-diop-gueye-660",
       "name": "Pape Cheikh Diop Gueye",
       "displayName": "Pape Cheikh Diop",
+      "otherNames": [
+        "Pape Diop"
+      ],
       "nationality": "Senegal",
       "isGK": false,
       "career": [
@@ -148740,6 +149336,9 @@
       "id": "daniel-joao-santos-candeias-1763",
       "name": "Daniel João Santos Candeias",
       "displayName": "Daniel Candeias",
+      "otherNames": [
+        "Candeias"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -149524,6 +150123,10 @@
       "id": "juan-pablo-anor-acosta-2446",
       "name": "Juan Pablo Añor Acosta",
       "displayName": "Juanpi",
+      "otherNames": [
+        "Juan Pablo Añor",
+        "Juanpi Añor"
+      ],
       "nationality": "Venezuela",
       "isGK": false,
       "career": [
@@ -150821,6 +151424,9 @@
       "id": "fredy-hinestroza-arias-13583",
       "name": "Fredy Hinestroza Arias",
       "displayName": "Fredy Hinestroza",
+      "otherNames": [
+        "Freddy Hinestroza"
+      ],
       "nationality": "Colombia",
       "isGK": false,
       "career": [
@@ -152290,6 +152896,9 @@
       "id": "heldon-augusto-almeida-ramos-44406",
       "name": "Héldon Augusto Almeida Ramos",
       "displayName": "Héldon Ramos",
+      "otherNames": [
+        "Héldon"
+      ],
       "nationality": "Cape Verde Islands",
       "isGK": false,
       "career": [
@@ -152587,6 +153196,9 @@
       "id": "joaquin-jose-marin-ruiz-46679",
       "name": "Joaquín José Marín Ruiz",
       "displayName": "Quini",
+      "otherNames": [
+        "Quini Marín"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -152969,6 +153581,10 @@
       "id": "javier-munoz-jimenez-46860",
       "name": "Javier Muñoz Jiménez",
       "displayName": "Javier Muñoz",
+      "otherNames": [
+        "Javi Muñoz",
+        "Javi Muñoz Jiménez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -153223,6 +153839,9 @@
       "id": "hector-jose-hernandez-marrero-47116",
       "name": "Héctor José Hernández Marrero",
       "displayName": "Héctor Hernández",
+      "otherNames": [
+        "Héctor Hernández Marrero"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -155340,6 +155959,9 @@
       "id": "jozabed-sanchez-ruiz-47442",
       "name": "Jozabed Sánchez Ruiz",
       "displayName": "Jozabed",
+      "otherNames": [
+        "Jozabed Sánchez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -156022,6 +156644,9 @@
       "id": "uche-henry-agbo-47539",
       "name": "Uche Henry Agbo",
       "displayName": "Uche Henry Agbo",
+      "otherNames": [
+        "Uche Agbo"
+      ],
       "nationality": "Nigeria",
       "isGK": false,
       "career": [
@@ -156330,6 +156955,9 @@
       "id": "douglas-pereira-dos-santos-50085",
       "name": "Douglas Pereira dos Santos",
       "displayName": "Douglas",
+      "otherNames": [
+        "Douglas Pereira"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -157552,6 +158180,10 @@
       "id": "yevhen-konoplyanka-413",
       "name": "Yevhen Konoplyanka",
       "displayName": "Yevhen Konoplyanka",
+      "otherNames": [
+        "Jevhen Konopljanka",
+        "Jewhen Konopljanka"
+      ],
       "nationality": "Ukraine",
       "isGK": false,
       "career": [
@@ -158075,6 +158707,9 @@
       "id": "armindo-tue-na-bangna-1163",
       "name": "Armindo Tué Na Bangna",
       "displayName": "Bruma",
+      "otherNames": [
+        "Armindo Bruma"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -158966,6 +159601,10 @@
       "id": "wanderson-maciel-sousa-campos-2083",
       "name": "Wanderson Maciel Sousa Campos",
       "displayName": "Wanderson",
+      "otherNames": [
+        "Wanderson Sousa",
+        "Wanderson Maciel"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -159409,6 +160048,10 @@
       "id": "diego-antonio-reyes-rosales-2875",
       "name": "Diego Antonio Reyes Rosales",
       "displayName": "Diego Reyes",
+      "otherNames": [
+        "Diego Antonio Reyes",
+        "Diego Reyes Rosales"
+      ],
       "nationality": "Mexico",
       "isGK": false,
       "career": [
@@ -160137,6 +160780,9 @@
       "id": "marcelo-alfonso-diaz-rojas-5914",
       "name": "Marcelo Alfonso Díaz Rojas",
       "displayName": "Marcelo Díaz",
+      "otherNames": [
+        "Marcelo Alfonso Díaz"
+      ],
       "nationality": "Chile",
       "isGK": false,
       "career": [
@@ -161164,6 +161810,9 @@
       "id": "danilo-barbosa-da-silva-22167",
       "name": "Danilo Barbosa da Silva",
       "displayName": "Danilo Barbosa",
+      "otherNames": [
+        "Danilo"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -161440,6 +162089,9 @@
       "id": "matheus-doria-macedo-35777",
       "name": "Matheus Dória Macedo",
       "displayName": "Dória",
+      "otherNames": [
+        "Matheus Dória"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -161559,6 +162211,9 @@
       "id": "fabio-ricardo-gomes-fonseca-41307",
       "name": "Fábio Ricardo Gomes Fonseca",
       "displayName": "Fábio Espinho",
+      "otherNames": [
+        "Fábio Espinho Gomes Fonseca"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -163929,6 +164584,9 @@
       "id": "roberto-suarez-pier-47460",
       "name": "Roberto Suárez Pier",
       "displayName": "Róber Pier",
+      "otherNames": [
+        "Róber"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -164112,6 +164770,9 @@
       "id": "miguel-felipe-nunes-cardoso-53659",
       "name": "Miguel Felipe Nunes Cardoso",
       "displayName": "Miguel Cardoso",
+      "otherNames": [
+        "Miguel Filipe Nunes Cardoso"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -165290,6 +165951,9 @@
       "id": "mariano-diaz-mejia-760",
       "name": "Mariano Díaz Mejía",
       "displayName": "Mariano Díaz",
+      "otherNames": [
+        "Mariano"
+      ],
       "nationality": "Dominican Republic",
       "isGK": false,
       "career": [
@@ -166180,6 +166844,9 @@
       "id": "mehdi-francois-carcela-gonzalez-2112",
       "name": "Mehdi François Carcela-González",
       "displayName": "Mehdi Carcela",
+      "otherNames": [
+        "Mehdi Carcela-González"
+      ],
       "nationality": "Morocco",
       "isGK": false,
       "career": [
@@ -166313,6 +166980,9 @@
       "id": "oscar-david-romero-villamayor-2515",
       "name": "Óscar David Romero Villamayor",
       "displayName": "Óscar Romero",
+      "otherNames": [
+        "Óscar David Romero"
+      ],
       "nationality": "Paraguay",
       "isGK": false,
       "career": [
@@ -166583,6 +167253,9 @@
       "id": "rafael-santos-borre-maury-6011",
       "name": "Rafael Santos Borré Maury",
       "displayName": "Rafael Santos Borré",
+      "otherNames": [
+        "Rafael Borré"
+      ],
       "nationality": "Colombia",
       "isGK": false,
       "career": [
@@ -166733,6 +167406,9 @@
       "id": "paulo-henrique-chagas-de-lima-10311",
       "name": "Paulo Henrique Chagas de Lima",
       "displayName": "Paulo Henrique Ganso",
+      "otherNames": [
+        "Ganso"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -166976,6 +167652,10 @@
       "id": "rafael-jesus-navarro-mazuelos-20997",
       "name": "Rafael Jesús Navarro Mazuelos",
       "displayName": "Rafael Jesús Navarro Mazuecos",
+      "otherNames": [
+        "Rafa Navarro",
+        "Rafael Navarro Mazuecos"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -167823,6 +168503,9 @@
       "id": "ignacio-vidal-miralles-46657",
       "name": "Ignacio Vidal Miralles",
       "displayName": "Nacho Vidal",
+      "otherNames": [
+        "Nacho Vidal Miralles"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -167936,6 +168619,9 @@
       "id": "rui-tiago-dantas-da-silva-46672",
       "name": "Rui Tiago Dantas da Silva",
       "displayName": "Rui Silva",
+      "otherNames": [
+        "Rui Tiago Dantas Silva"
+      ],
       "nationality": "Portugal",
       "isGK": true,
       "career": [
@@ -168133,6 +168819,10 @@
       "id": "daniel-alejandro-torres-rojas-46720",
       "name": "Daniel Alejandro Torres Rojas",
       "displayName": "Dani Torres",
+      "otherNames": [
+        "Daniel Alejandro Torres",
+        "Daniel Torres"
+      ],
       "nationality": "Colombia",
       "isGK": false,
       "career": [
@@ -170081,6 +170771,9 @@
       "id": "enrique-garcia-martinez-47396",
       "name": "Enrique García Martínez",
       "displayName": "Kike García",
+      "otherNames": [
+        "Kike"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -170173,6 +170866,9 @@
       "id": "dimitrios-siovas-47409",
       "name": "Dimitrios Siovas",
       "displayName": "Dimitrios Siovas",
+      "otherNames": [
+        "Dimítris Sióvas"
+      ],
       "nationality": "Greece",
       "isGK": false,
       "career": [
@@ -171221,6 +171917,9 @@
       "id": "christian-rivera-hernandez-47578",
       "name": "Christian Rivera Hernández",
       "displayName": "Christian Rivera",
+      "otherNames": [
+        "Cristian Rivera Hernández"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -171374,6 +172073,10 @@
       "id": "artem-kravets-50131",
       "name": "Artem Kravets",
       "displayName": "Artem Kravets",
+      "otherNames": [
+        "Artem Kravec'",
+        "Artem Krawez"
+      ],
       "nationality": "Ukraine",
       "isGK": false,
       "career": [
@@ -173287,6 +173990,10 @@
       "id": "lorenzo-jesus-moron-garcia-1584",
       "name": "Lorenzo Jesús Morón García",
       "displayName": "Loren Morón",
+      "otherNames": [
+        "Lorenzo Morón García",
+        "Loren Morón García"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -173588,6 +174295,9 @@
       "id": "maximiliano-gomez-gonzalez-2615",
       "name": "Maximiliano Gómez González",
       "displayName": "Maxi Gómez",
+      "otherNames": [
+        "Maximiliano Gómez"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -175310,6 +176020,9 @@
       "id": "djene-dakonam-ortega-47250",
       "name": "Djené Dakonam Ortega",
       "displayName": "Djené",
+      "otherNames": [
+        "Djené Dakonam"
+      ],
       "nationality": "Togo",
       "isGK": false,
       "career": [
@@ -175606,6 +176319,9 @@
       "id": "daniel-vivian-moreno-47278",
       "name": "Daniel Vivian Moreno",
       "displayName": "Daniel Vivian",
+      "otherNames": [
+        "Dani Vivian"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -176189,6 +176905,9 @@
       "id": "oscar-rodriguez-arnaiz-47416",
       "name": "Óscar Rodríguez Arnaiz",
       "displayName": "Óscar Rodríguez",
+      "otherNames": [
+        "Óscar"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -176890,6 +177609,9 @@
       "id": "jose-manuel-rodriguez-benito-47459",
       "name": "José Manuel Rodríguez Benito",
       "displayName": "Chema",
+      "otherNames": [
+        "Chema Rodríguez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -177035,6 +177757,9 @@
       "id": "enis-bardhi-47461",
       "name": "Enis Bardhi",
       "displayName": "Enis Bardhi",
+      "otherNames": [
+        "Enis Bardi"
+      ],
       "nationality": "North Macedonia",
       "isGK": false,
       "career": [
@@ -177109,6 +177834,9 @@
       "id": "cheick-yuves-doukoure-47462",
       "name": "Cheick Yuves Doukouré",
       "displayName": "Cheick Yves Doukouré",
+      "otherNames": [
+        "Cheick Doukouré"
+      ],
       "nationality": "Côte d'Ivoire",
       "isGK": false,
       "career": [
@@ -179104,6 +179832,9 @@
       "id": "javier-sanchez-de-felipe-740",
       "name": "Javier Sánchez de Felipe",
       "displayName": "Javi Sánchez",
+      "otherNames": [
+        "Javier Sánchez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -183150,6 +183881,9 @@
       "id": "andriy-lunin-47400",
       "name": "Andriy Lunin",
       "displayName": "Andriy Lunin",
+      "otherNames": [
+        "Andrij Lunin"
+      ],
       "nationality": "Ukraine",
       "isGK": true,
       "career": [
@@ -184909,6 +185643,9 @@
       "id": "luis-ezequiel-avila-47579",
       "name": "Luis Ezequiel Ávila",
       "displayName": "Chimy Ávila",
+      "otherNames": [
+        "Ezequiel Ávila"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -185603,6 +186340,9 @@
       "id": "hernani-jorge-santos-fortes-395",
       "name": "Hernâni Jorge Santos Fortes",
       "displayName": "Hernâni Fortes",
+      "otherNames": [
+        "Hernâni"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -186513,6 +187253,9 @@
       "id": "moanes-dabbur-1097",
       "name": "Moanes Dabbur",
       "displayName": "Mu'nas Dabbur",
+      "otherNames": [
+        "Moanes Dabour"
+      ],
       "nationality": "Israel",
       "isGK": false,
       "career": [
@@ -187525,6 +188268,9 @@
       "id": "rodrygo-silva-de-goes-10009",
       "name": "Rodrygo Silva de Goes",
       "displayName": "Rodrygo",
+      "otherNames": [
+        "Rodrygo Goes"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -187956,6 +188702,9 @@
       "id": "takefusa-kubo-32862",
       "name": "Takefusa Kubo",
       "displayName": "Takefusa Kubo",
+      "otherNames": [
+        "Take Kubo"
+      ],
       "nationality": "Japan",
       "isGK": false,
       "career": [
@@ -189345,6 +190094,9 @@
       "id": "luis-jesus-rioja-gonzalez-46933",
       "name": "Luis Jesús Rioja González",
       "displayName": "Luis Rioja",
+      "otherNames": [
+        "Luis Rioja González"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -189724,6 +190476,9 @@
       "id": "gabriel-matias-fernandez-leites-51616",
       "name": "Gabriel Matías Fernández Leites",
       "displayName": "Gabriel Fernández",
+      "otherNames": [
+        "Gabriel Matías Fernández"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -190146,6 +190901,9 @@
       "id": "pablo-martinez-andres-104949",
       "name": "Pablo Martínez Andrés",
       "displayName": "Pablo Martínez Andrés",
+      "otherNames": [
+        "Pablo Martínez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -190365,6 +191123,9 @@
       "id": "giorgi-kochorashvili-119795",
       "name": "Giorgi Kochorashvili",
       "displayName": "Giorgi Kochorashvili",
+      "otherNames": [
+        "Giorgi Kotschoraschwili"
+      ],
       "nationality": "Georgia",
       "isGK": false,
       "career": [
@@ -191324,6 +192085,9 @@
       "id": "daniel-cardenas-lindez-156488",
       "name": "Daniel Cárdenas Lindez",
       "displayName": "Daniel Cárdenas",
+      "otherNames": [
+        "Dani Cárdenas"
+      ],
       "nationality": "Spain",
       "isGK": true,
       "career": [
@@ -192579,6 +193343,9 @@
       "id": "fernando-nino-rodriguez-184277",
       "name": "Fernando Niño Rodríguez",
       "displayName": "Fer Niño",
+      "otherNames": [
+        "Fernando Niño"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -192689,6 +193456,9 @@
       "id": "rodrigo-sanchez-rodriguez-185477",
       "name": "Rodrigo Sánchez Rodríguez",
       "displayName": "Rodri",
+      "otherNames": [
+        "Rodri Sánchez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -192745,6 +193515,9 @@
       "id": "joao-pedro-neves-filipe-581",
       "name": "João Pedro Neves Filipe",
       "displayName": "Jota",
+      "otherNames": [
+        "Jota Filipe"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -193334,6 +194107,9 @@
       "id": "abdoulay-diaby-1495",
       "name": "Abdoulay Diaby",
       "displayName": "Abdoulay Diaby",
+      "otherNames": [
+        "Abdoulaye Diaby"
+      ],
       "nationality": "Mali",
       "isGK": false,
       "career": [
@@ -194458,6 +195234,9 @@
       "id": "jeremias-conan-ledesma-6492",
       "name": "Jeremías Conan Ledesma",
       "displayName": "Conan Ledesma",
+      "otherNames": [
+        "Jeremías Ledesma"
+      ],
       "nationality": "Argentina",
       "isGK": true,
       "career": [
@@ -195767,6 +196546,9 @@
       "id": "luis-javier-suarez-charris-47237",
       "name": "Luis Javier Suárez Charris",
       "displayName": "Luis Suárez",
+      "otherNames": [
+        "Luis Javier Suárez"
+      ],
       "nationality": "Colombia",
       "isGK": false,
       "career": [
@@ -196149,6 +196931,9 @@
       "id": "alfonso-gonzalez-martinez-119213",
       "name": "Alfonso González Martínez",
       "displayName": "Alfon",
+      "otherNames": [
+        "Alfon González"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -197919,6 +198704,9 @@
       "id": "urko-gonzalez-de-zarate-quiros-183699",
       "name": "Urko González de Zárate Quirós",
       "displayName": "Urko González de Zárate",
+      "otherNames": [
+        "Urko González"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -198439,6 +199227,11 @@
       "id": "john-chetauya-nwankwo-donald-okeh-189866",
       "name": "John Chetauya Nwankwo Donald Okeh",
       "displayName": "John Chetauya",
+      "otherNames": [
+        "John Nwankwo",
+        "John Donald",
+        "John Chetauya Nwankwo Donald"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -198779,6 +199572,9 @@
       "id": "john-joe-patrick-finn-benoa-293297",
       "name": "John Joe Patrick Finn Benoa",
       "displayName": "John Patrick",
+      "otherNames": [
+        "John Joe Patrick Finn"
+      ],
       "nationality": "Republic of Ireland",
       "isGK": false,
       "career": [
@@ -198993,6 +199789,9 @@
       "id": "mamadou-loum-n-diaye-384",
       "name": "Mamadou Loum N'Diaye",
       "displayName": "Mamadou Loum",
+      "otherNames": [
+        "Loum N'Diaye"
+      ],
       "nationality": "Senegal",
       "isGK": false,
       "career": [
@@ -199127,6 +199926,9 @@
       "id": "jesus-manuel-corona-ruiz-389",
       "name": "Jesús Manuel Corona Ruíz",
       "displayName": "Jesús Manuel Corona",
+      "otherNames": [
+        "Jesús Corona"
+      ],
       "nationality": "Mexico",
       "isGK": false,
       "career": [
@@ -200188,6 +200990,9 @@
       "id": "giovanni-alessandro-gonzalez-apud-2610",
       "name": "Giovanni Alessandro González Apud",
       "displayName": "Giovanni González",
+      "otherNames": [
+        "Giovanni González Apud"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -202393,6 +203198,9 @@
       "id": "abdessamad-ezzalzouli-181421",
       "name": "Abdessamad Ezzalzouli",
       "displayName": "Abde Ezzalzouli",
+      "otherNames": [
+        "Ez Abde"
+      ],
       "nationality": "Morocco",
       "isGK": false,
       "career": [
@@ -202915,6 +203723,9 @@
       "id": "jose-angel-carmona-navarro-195923",
       "name": "José Ángel Carmona Navarro",
       "displayName": "José Ángel Carmona",
+      "otherNames": [
+        "José Ángel"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -203163,6 +203974,9 @@
       "id": "peter-federico-gonzalez-carmona-270516",
       "name": "Peter Federico González Carmona",
       "displayName": "Peter González",
+      "otherNames": [
+        "Peter Federico"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -204691,6 +205505,9 @@
       "id": "marcos-do-nascimento-teixeira-433",
       "name": "Marcos do Nascimento Teixeira",
       "displayName": "Marcão",
+      "otherNames": [
+        "Marcão do Nascimento"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -205632,6 +206449,10 @@
       "id": "viktor-tsygankov-2182",
       "name": "Viktor Tsygankov",
       "displayName": "Viktor Tsyhankov",
+      "otherNames": [
+        "Viktor Cyhankov",
+        "Wiktor Zyhankow"
+      ],
       "nationality": "Ukraine",
       "isGK": false,
       "career": [
@@ -206185,6 +207006,9 @@
       "id": "cesar-jasib-montes-castro-2873",
       "name": "César Jasib Montes Castro",
       "displayName": "César Montes",
+      "otherNames": [
+        "César Montes Castro"
+      ],
       "nationality": "Mexico",
       "isGK": false,
       "career": [
@@ -207578,6 +208402,9 @@
       "id": "tanguy-austin-nianzou-kouassi-133110",
       "name": "Tanguy-Austin Nianzou Kouassi",
       "displayName": "Tanguy Nianzou",
+      "otherNames": [
+        "Tanguy Kouassi"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -207808,6 +208635,9 @@
       "id": "nabili-zoubdi-touaizi-144734",
       "name": "Nabili Zoubdi Touaizi",
       "displayName": "Nabil Zoubdi Touaizi",
+      "otherNames": [
+        "Nabil Touaizi"
+      ],
       "nationality": "Morocco",
       "isGK": false,
       "career": [
@@ -208020,6 +208850,9 @@
       "id": "francisco-perez-martinez-162931",
       "name": "Francisco Pérez Martínez",
       "displayName": "Fran Pérez",
+      "otherNames": [
+        "Fran Pérez Martínez"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -208103,6 +208936,9 @@
       "id": "jose-manuel-arias-copete-181582",
       "name": "José Manuel Arias Copete",
       "displayName": "José Manuel Copete",
+      "otherNames": [
+        "José Copete"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -208573,6 +209409,9 @@
       "id": "samuel-de-almeida-costa-190485",
       "name": "Samuel de Almeida Costa",
       "displayName": "Samú Costa",
+      "otherNames": [
+        "Samú"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -208647,6 +209486,9 @@
       "id": "lazaro-vinicius-marques-237103",
       "name": "Lázaro Vinícius Marques",
       "displayName": "Lázaro",
+      "otherNames": [
+        "Lázaro Vinícius"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -209014,6 +209856,9 @@
       "id": "mohamed-ali-cho-274312",
       "name": "Mohamed-Ali Cho",
       "displayName": "Mohamed-Ali Cho",
+      "otherNames": [
+        "Momo Cho"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -209287,6 +210132,9 @@
       "id": "malcom-abdulai-ares-djalo-288525",
       "name": "Malcom Abdulai Ares Djaló",
       "displayName": "Malcom Adu Ares",
+      "otherNames": [
+        "Adu Ares"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -209885,6 +210733,9 @@
       "id": "rodrigo-mendoza-martinez-moya-341371",
       "name": "Rodrigo Mendoza Martinez Moya",
       "displayName": "Rodri Mendoza",
+      "otherNames": [
+        "Rodrigo Mendoza"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -209997,6 +210848,9 @@
       "id": "alvaro-daniel-rodriguez-munoz-343202",
       "name": "Álvaro Daniel Rodríguez Muñoz",
       "displayName": "Álvaro Rodríguez",
+      "otherNames": [
+        "Álvaro Rodríguez Muñoz"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -210223,6 +211077,9 @@
       "id": "karl-edouard-blaise-etta-eyong-378284",
       "name": "Karl Edouard Blaise Etta Eyong",
       "displayName": "Karl Etta Eyong",
+      "otherNames": [
+        "Etta Eyong"
+      ],
       "nationality": "Cameroon",
       "isGK": false,
       "career": [
@@ -211387,6 +212244,11 @@
       "id": "roman-yaremchuk-8493",
       "name": "Roman Yaremchuk",
       "displayName": "Roman Yaremchuk",
+      "otherNames": [
+        "Roman Jaremčuk",
+        "Roman Iaremtchouk",
+        "Roman Jaremtschuk"
+      ],
       "nationality": "Ukraine",
       "isGK": false,
       "career": [
@@ -213484,6 +214346,9 @@
       "id": "abderrahmane-rebbach-183751",
       "name": "Abderrahmane Rebbach",
       "displayName": "Abderrahman Rebbach",
+      "otherNames": [
+        "Abde Rebbach"
+      ],
       "nationality": "Algeria",
       "isGK": false,
       "career": [
@@ -213870,6 +214735,11 @@
       "id": "arsen-zakharyan-268960",
       "name": "Arsen Zakharyan",
       "displayName": "Arsen Zakharyan",
+      "otherNames": [
+        "Arsen Zacharjan",
+        "Arsen Norairowitsch Sacharjan",
+        "Arsen Zajarián"
+      ],
       "nationality": "Russia",
       "isGK": false,
       "career": [
@@ -214160,6 +215030,9 @@
       "id": "jhon-elmer-solis-romero-306727",
       "name": "Jhon Elmer Solis Romero",
       "displayName": "Jhon Solís",
+      "otherNames": [
+        "Jhon Elmer Solís"
+      ],
       "nationality": "Colombia",
       "isGK": false,
       "career": [
@@ -214929,6 +215802,9 @@
       "id": "samuel-omorodion-aghehowa-358628",
       "name": "Samuel Omorodion Aghehowa",
       "displayName": "Samu Aghehowa",
+      "otherNames": [
+        "Samu Omorodion"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -217008,6 +217884,9 @@
       "id": "ruben-estephan-vargas-martinez-48471",
       "name": "Rubén Estephan Vargas Martínez",
       "displayName": "Rubén Vargas",
+      "otherNames": [
+        "Rubén Vargas Martínez"
+      ],
       "nationality": "Switzerland",
       "isGK": false,
       "career": [
@@ -217312,6 +218191,9 @@
       "id": "bertug-ozgur-y-ld-r-m-68483",
       "name": "Bertuğ Özgür Yıldırım",
       "displayName": "Bertuğ Yıldırım",
+      "otherNames": [
+        "Bertuğ Yildirim"
+      ],
       "nationality": "Türkiye",
       "isGK": false,
       "career": [
@@ -217692,6 +218574,9 @@
       "id": "gerard-fernandez-castellano-162126",
       "name": "Gerard Fernández Castellano",
       "displayName": "Gerard Fernández",
+      "otherNames": [
+        "Peque Fernández"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -218318,6 +219203,10 @@
       "id": "flavien-enzo-thiedort-boyomo-279822",
       "name": "Flavien Enzo Thiedort Boyomo",
       "displayName": "Flavien Enzo Boyomo",
+      "otherNames": [
+        "Flavien Boyomo",
+        "Enzo Boyomo"
+      ],
       "nationality": "Cameroon",
       "isGK": false,
       "career": [
@@ -219330,6 +220219,9 @@
       "id": "youssef-enriquez-lekhedim-361384",
       "name": "Youssef Enríquez Lekhedim",
       "displayName": "Yusi",
+      "otherNames": [
+        "Youssef Lekhedim"
+      ],
       "nationality": "Morocco",
       "isGK": false,
       "career": [
@@ -219492,6 +220384,9 @@
       "id": "jose-maria-andres-baixauli-388871",
       "name": "José María Andrés Baixauli",
       "displayName": "Chema Andrés",
+      "otherNames": [
+        "Chema"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "career": [
@@ -221403,6 +222298,9 @@
       "id": "vladyslav-vanat-161670",
       "name": "Vladyslav Vanat",
       "displayName": "Vladyslav Vanat",
+      "otherNames": [
+        "Wladyslaw Wanat"
+      ],
       "nationality": "Ukraine",
       "isGK": false,
       "career": [
@@ -222529,6 +223427,9 @@
       "id": "justin-noel-kalumba-mwana-ngongo-405074",
       "name": "Justin-Noël Kalumba Mwana Ngongo",
       "displayName": "Justin Kalumba",
+      "otherNames": [
+        "Justin-Noël Kalumba"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [

@@ -1360,9 +1360,9 @@
   });
 
   // Segnalazione errori: il giocatore attualmente mostrato viene sempre
-  // incluso in automatico, l'invio passa da FormSubmit.co (nessun
-  // backend o chiave segreta - la prima volta serve confermare
-  // l'indirizzo email dal link che manda FormSubmit).
+  // incluso in automatico, l'invio passa da Web3Forms, che lo inoltra per
+  // email a REPORT_EMAIL. La chiave NON è segreta: è fatta per stare nel
+  // codice pubblico e serve solo a spedire a quell'indirizzo.
   // A round aperto il nome non si mostra: sarebbe la risposta.
   function refreshReportLabel(){
     el.reportPlayerLabel.textContent = state.current && !state.resolved
@@ -1370,6 +1370,8 @@
       : t("reportPlayerLabel")(state.current ? displayNameOf(state.current) : "—");
   }
   var REPORT_EMAIL = "manyshirts-segnalazioni@agentmail.to";
+  var REPORT_FORM_KEY = "1802fbd4-b347-4e02-88f2-19e1008453c9";
+  var REPORT_TIMEOUT_MS = 12000; // oltre, meglio l'email già scritta che "Invio in corso..." senza fine
   el.reportBtn.addEventListener("click", function(){
     var opening = el.reportPanel.style.display === "none";
     el.reportPanel.style.display = opening ? "block" : "none";
@@ -1411,27 +1413,35 @@
     el.reportStatus.style.display = "block";
     el.reportStatus.textContent = t("reportSending");
     el.reportSendBtn.disabled = true;
-    fetch("https://formsubmit.co/ajax/" + REPORT_EMAIL, {
+    var aborter = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function(){ if (aborter) aborter.abort(); }, REPORT_TIMEOUT_MS);
+    fetch("https://api.web3forms.com/submit", {
       method: "POST",
+      signal: aborter ? aborter.signal : undefined,
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify({
-        _subject: "Segnalazione Many Shirts: " + playerDisplay,
+        access_key: REPORT_FORM_KEY,
+        from_name: "Many Shirts",
+        subject: "Segnalazione Many Shirts: " + playerDisplay,
         giocatore_nome_legale: playerName,
         giocatore_nome_pubblico: playerDisplay,
         giocatore_id: playerId,
         messaggio: message || "(nessun testo scritto)"
       })
     }).then(function(res){
-      // Anche con risposta ricevuta, una risposta non positiva (es. email
-      // non ancora confermata su FormSubmit) va trattata come un
-      // fallimento - meglio il ripiego sicuro che un "inviato" falso.
+      // Anche con risposta ricevuta, una risposta non positiva (es. limite
+      // mensile raggiunto) va trattata come un fallimento - meglio il
+      // ripiego sicuro che un "inviato" falso.
       if (!res.ok) throw new Error("risposta non positiva: " + res.status);
       return res.json();
-    }).then(function(){
+    }).then(function(data){
+      if (!data || data.success !== true) throw new Error("segnalazione non accettata");
+      clearTimeout(timer);
       el.reportStatus.textContent = t("reportSent");
       el.reportSendBtn.disabled = false;
       el.reportText.value = "";
     }).catch(function(){
+      clearTimeout(timer);
       // L'invio automatico non è riuscito (rete, blocco privacy del
       // browser, email non confermata...) - invece di perdere la
       // segnalazione, apriamo l'app di posta con tutto già scritto.
@@ -1668,6 +1678,8 @@
   function guessMatches(p, guessNormalized){
     var guess = compact(guessNormalized);
     if (!guess) return false;
+    // Altri nomi noti ("Jonathan", "Alisson"): valgono solo scritti per intero.
+    if ((p.otherNames || []).some(function(n){ return compact(n) === guess; })) return true;
     var candidates = [p.name];
     if (p.displayName && p.displayName !== p.name) candidates.push(p.displayName);
     return candidates.some(function(full){
