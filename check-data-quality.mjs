@@ -51,10 +51,12 @@ const CASI_NOTI = [
   ["2495", "Zapata: ultima tappa al Torino e attuale", (p) => { const l = p.career[p.career.length - 1]; return /torino/i.test(l.club) && l.current === true ? null : `ultima tappa: ${l.years} ${l.club} current=${l.current}`; }],
   ["307", "Shaqiri: ultima tappa al Basilea e attuale", (p) => { const l = p.career[p.career.length - 1]; return /basel/i.test(l.club) && l.current === true ? null : `ultima tappa: ${l.years} ${l.club} current=${l.current}`; }],
   ["790", "Dzeko: ultima tappa allo Schalke e attuale", (p) => { const l = p.career[p.career.length - 1]; return /schalke/i.test(l.club) && l.current === true ? null : `ultima tappa: ${l.years} ${l.club} current=${l.current}`; }],
-  ["105", "Ballo-Toure: niente parentesi vuote, Milan Futuro nascosto (era già in prima squadra), Metz non attuale", (p) => {
+  ["105", "Ballo-Toure: niente parentesi vuote, Milan Futuro (se mostrato) prima di Le Havre, Metz non attuale", (p) => {
     const names = p.career.map((c) => c.club);
     if (names.some((n) => /\(\s*\)/.test(n))) return "parentesi vuote nel nome del club";
-    if (names.some((n) => /milan futuro/i.test(n)) || !names.some((n) => /le havre/i.test(n))) return `tappe: ${names.join(" > ")}`;
+    // Milan Futuro può restare: si nasconde solo se non lascia anni vuoti.
+    const iMilan = names.findIndex((n) => /milan futuro/i.test(n)), iHavre = names.findIndex((n) => /le havre/i.test(n));
+    if (iHavre < 0 || iMilan > iHavre) return `ordine: ${names.join(" > ")}`;
     const l = p.career[p.career.length - 1];
     return /metz/i.test(l.club) && !l.current ? null : `ultima tappa: ${l.years} ${l.club} current=${l.current}`;
   }],

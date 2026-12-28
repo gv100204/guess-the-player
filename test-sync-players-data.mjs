@@ -910,7 +910,19 @@ async function main() {
   const clubsOf = (seasonRecords) => finalizeCareer({ id: 6, name: "R", seasonRecords }).map((s) => `${s.years} ${s.club} ${s.apps}`);
   await test("riserva DOPO la prima squadra: sparisce, e le due parti di prima squadra tornano una sola", () => {
     assert.deepEqual(clubsOf([row(2022, "Barcelona", 4), row(2023, "Barcelona II", 1), row(2024, "Barcelona", 100)]), ["2022–2025 Barcelona 104"]);
-    assert.deepEqual(clubsOf([row(2018, "Monaco", 54), row(2019, "Monaco II", 1), row(2020, "Como", 17)]), ["2018–2019 Monaco 54", "2020–2021 Como 17"]);
+  });
+  await test("riserva DOPO la prima squadra: resta se toglierla lascerebbe anni vuoti, sparisce se quella stagione è già coperta", () => {
+    assert.deepEqual(clubsOf([row(2018, "Monaco", 54), row(2019, "Monaco II", 1), row(2020, "Como", 17)]), ["2018–2019 Monaco 54", "2019–2020 Monaco II 1", "2020–2021 Como 17"]);
+    assert.deepEqual(clubsOf([row(2018, "Monaco", 54), row(2019, "Como", 17), row(2020, "Monaco II", 1)]), ["2018–2019 Monaco 54", "2019–2020 Como 17", "2020–2021 Monaco II 1"]);
+    const c = finalizeCareer({ id: 7, name: "F", seasonRecords: [row(2020, "Monaco", 54), row(2021, "Monaco", 3), row(2021, "Monaco II", 1), row(2022, "Como", 17)], wikiEntries: [{ team: "Monaco", from: 2018, to: 2021 }, { team: "Monaco B", from: 2021, to: 2022 }, { team: "Como", from: 2022, to: 2023 }] });
+    assert.deepEqual(c.map((s) => `${s.years} ${s.club}`), ["2020–2022 Monaco", "2022–2023 Como"]);
+  });
+  await test("unendo due parti di prima squadra resta il campionato del gioco, anche se ha meno presenze (Heinz Müller, Naki)", () => {
+    const at = (season, club, apps, league, leagueRaw) => ({ season, club, apps, goals: 0, league, leagueRaw });
+    const muller = finalizeCareer({ id: 8, name: "M", seasonRecords: [at(2009, "FSV Mainz 05", 40, null, "Bundesliga"), at(2010, "FSV Mainz 05 II", 2, null, "Regionalliga"), at(2011, "FSV Mainz 05", 15, "bundesliga", null)] });
+    assert.deepEqual(muller.map((s) => [s.apps, s.league]), [[55, "bundesliga"]]);
+    const naki = finalizeCareer({ id: 9, name: "N", seasonRecords: [at(2009, "FC St. Pauli", 50, null, "2. Bundesliga"), at(2010, "St. Pauli II", 20, "bundesliga", null), at(2011, "FC St. Pauli", 21, null, "2. Bundesliga")] });
+    assert.deepEqual(naki.map((s) => [s.apps, s.league]), [[71, "bundesliga"]]);
   });
   await test("riserva PRIMA della prima squadra, o di un club mai frequentato in prima squadra: resta", () => {
     assert.deepEqual(clubsOf([row(2010, "Le Havre II", 57), row(2011, "Le Havre", 9)]), ["2010–2011 Le Havre II 57", "2011–2012 Le Havre 9"]);

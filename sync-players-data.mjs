@@ -704,36 +704,75 @@ function isParentClub(parent, club) {
 
 // Chi è già in prima squadra resta "della prima squadra": le tappe nella
 // riserva dello STESSO club che vengono DOPO la prima tappa in prima squadra
-// non si mostrano (richiesta dell'utente). Resta visibile la riserva giocata
-// PRIMA di arrivare in prima squadra, tagliata all'anno di arrivo, e quella di
-// un club in cui il giocatore non è mai stato in prima squadra. Lavora sulle
-// tappe, a ogni costruzione dei dati: raw-players.json non cambia.
+// non si mostrano, MA SOLO se non lasciano anni vuoti (richieste dell'utente):
+//   - prima squadra, riserva, prima squadra: la riserva sparisce e le due
+//     parti tornano una tappa sola (Yamal, Barcellona);
+//   - la riserva sparisce anche se in quelle stagioni il giocatore ha già
+//     un'altra squadra (Fàbregas, Monaco: 2021 in entrambe);
+//   - altrimenti resta (ritorno alla riserva dopo un'altra squadra).
+// Resta sempre la riserva giocata PRIMA di arrivare in prima squadra, tagliata
+// all'anno di arrivo (sempre senza lasciare vuoti), e quella di un club in cui il giocatore non è mai stato
+// in prima squadra. Lavora sulle tappe, a ogni costruzione dei dati:
+// raw-players.json non cambia.
 function hideReserveAfterFirstTeam(stints) {
-  const out = [];
-  let hiddenSinceLast = false;
-  for (const [i, s] of stints.entries()) {
+  // Ultima stagione occupata: il blocco ha l'anno finale mostrato.
+  const lastSeason = (s) => (s.isBlock ? Math.max(s.minYear, s.maxYear - 1) : s.maxYear);
+  const info = stints.map((s, i) => {
     const parent = reserveParent(s.club);
-    if (parent !== null) {
-      const firstIdx = stints.findIndex((f) => isParentClub(parent, f.club));
-      if (firstIdx >= 0 && firstIdx < i) { hiddenSinceLast = true; continue; }
-      const firstTeamFrom = firstIdx >= 0 ? stints[firstIdx].minYear : Infinity;
+    const firstIdx = parent === null ? -1 : stints.findIndex((f) => isParentClub(parent, f.club));
+    return { parent, firstIdx, late: firstIdx >= 0 && firstIdx < i };
+  });
+  // Una tappa in pareggio (ambiguousYear) o un blocco di un anno solo mostrano
+  // un anno secco, non una stagione: non coprono quella della riserva.
+  const isPoint = (s) => s.minYear === s.maxYear && (s.isBlock || s.ambiguousYear);
+  const isCoveredSeason = (y, self) => stints.some((o, k) => k !== self && !info[k].late && !isPoint(o) && y >= o.minYear && y <= lastSeason(o));
+  // Prima squadra dello stesso club sia prima sia dopo (con in mezzo solo
+  // riserve): le due parti si uniranno, quindi nessun anno resta vuoto.
+  const isBetweenFirstTeam = (i) => {
+    let a = i - 1, b = i + 1;
+    while (a >= 0 && info[a].late) a--;
+    while (b < stints.length && info[b].late) b++;
+    const prev = stints[a], next = stints[b];
+    return !!prev && !!next && !prev.isBlock && !next.isBlock && normClub(prev.club) === normClub(next.club)
+      && isParentClub(info[i].parent, prev.club) && next.minYear >= prev.maxYear;
+  };
+  const hide = stints.map((s, i) => {
+    if (!info[i].late) return false;
+    if (isBetweenFirstTeam(i)) return true;
+    for (let y = s.minYear; y <= lastSeason(s); y++) if (!isCoveredSeason(y, i)) return false;
+    return true;
+  });
+
+  const out = [];
+  let hidden = []; // riserve tolte dopo l'ultima tappa tenuta
+  stints.forEach((s, i) => {
+    if (hide[i]) { hidden.push(s); return; }
+    if (info[i].firstIdx > i) {
       // blocco: maxYear è già l'anno mostrato; tappa normale: si mostra maxYear + 1
-      const lastYear = Math.max(s.minYear, s.isBlock ? firstTeamFrom : firstTeamFrom - 1);
-      out.push(s.maxYear > lastYear ? { ...s, maxYear: lastYear } : s);
-      hiddenSinceLast = false;
-      continue;
+      const from = stints[info[i].firstIdx].minYear;
+      const lastYear = Math.max(s.minYear, s.isBlock ? from : from - 1);
+      let canTrim = s.maxYear > lastYear;
+      for (let y = Math.max(from, s.minYear + 1); canTrim && y <= lastSeason(s); y++) canTrim = isCoveredSeason(y, i);
+      out.push(canTrim ? { ...s, maxYear: lastYear } : s);
+      hidden = [];
+      return;
     }
     const last = out[out.length - 1];
-    // Tolta la riserva in mezzo, le due parti di prima squadra tornano una.
-    if (hiddenSinceLast && last && !last.isBlock && !s.isBlock && normClub(last.club) === normClub(s.club) && s.minYear >= last.maxYear) {
-      const main = s.apps > last.apps ? s : last;
+    if (hidden.length && last && !last.isBlock && !s.isBlock && normClub(last.club) === normClub(s.club) && s.minYear >= last.maxYear) {
+      // Il campionato è quello della parte con più presenze, ma uno dei
+      // campionati del gioco vince sempre: senza, il giocatore sparirebbe dal
+      // mazzo (Heinz Müller, Mainz). Vale anche se la fonte l'ha segnato
+      // sulla riserva (Naki, St. Pauli II in Bundesliga).
+      const byApps = [last, s].sort((a, b) => b.apps - a.apps);
+      const main = byApps.find((x) => x.league) || hidden.find((x) => x.league) || byApps[0];
       out[out.length - 1] = {
-        ...main, minYear: last.minYear, maxYear: s.maxYear,
+        ...byApps[0], league: main.league, leagueRaw: main.leagueRaw, country: main.country,
+        minYear: last.minYear, maxYear: s.maxYear,
         apps: last.apps + s.apps, goals: last.goals + s.goals, ambiguousYear: false
       };
     } else out.push(s);
-    hiddenSinceLast = false;
-  }
+    hidden = [];
+  });
   return out;
 }
 
