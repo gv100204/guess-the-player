@@ -133,6 +133,13 @@
       <button data-include="yes" class="active">Includi</button>
       <button data-include="no">Escludi</button>
     </div>
+    <div id="adFreeBlock" style="display:none;">
+      <div class="field-label" id="adFreeLabel"></div>
+      <p class="hint" id="adFreeHint"></p>
+      <button class="btn" id="adFreeBtn" type="button"></button>
+      <button class="link-btn" id="adFreeRestoreBtn" type="button"></button>
+      <p class="hint" id="adFreeStatus"></p>
+    </div>
     <button class="btn secondary" id="closeSettingsBtn">Chiudi</button>
   </div>
 
@@ -152,7 +159,7 @@
     </div>
 
     <div id="multiSetup" style="display:none;">
-      <p class="hint" id="multiSetupHint"></p>
+      <p class="hint" id="multiSetupHint" style="margin-top:10px;"></p>
       <div class="field-label" id="whoPlaysLabel"></div>
       <div id="playerInputs"></div>
       <button class="link-btn" id="addPlayerBtn"></button>
@@ -257,7 +264,7 @@
     </div>
 
     <div id="partyControls" style="display:none;">
-      <div class="field-label" id="partyWhoLabel" style="margin-top:0;"></div>
+      <div class="field-label" id="partyWhoLabel" style="margin-top:14px;"></div>
       <div class="chips" id="partyPickerChips"></div>
       <div class="guess-row" id="partyGuessRow" style="display:none; margin-top:12px;">
         <input type="text" id="partyGuessInput" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
@@ -309,6 +316,7 @@
       includeIncompleteLabel: "Carriere incomplete",
       includeIncompleteHint: "Alcuni giocatori hanno solo le tappe scoperte finora: il recupero della carriera intera è ancora in corso. Utile solo per testare i dati, non per giocare davvero.",
       includeYes: "Includi", includeNo: "Escludi",
+      adFreeLabel: "Senza pubblicità", adFreeHint: "Acquisto singolo: rimuove tutti gli annunci per sempre.", adFreeBtn: "Rimuovi la pubblicità", adFreeRestore: "Ripristina acquisto", adFreeOwned: "Pubblicità rimossa, grazie!", adFreeError: "Operazione non riuscita, riprova più tardi.",
       showTrophyYearsLabel: "Anni nel palmares",
       showTrophyYearsHint: "Mostra l'anno o l'edizione di ogni trofeo vinto. Disattiva per una sfida più difficile, senza quell'indizio.",
       showYes: "Mostra", showNo: "Nascondi",
@@ -329,7 +337,7 @@
       diffAny: "Qualsiasi", diffEasy: "Facile", diffMedium: "Media", diffHard: "Difficile",
       matchFilters: "Filtri partita", close2: "Fatto",
       filtersSummaryNone: "Nessun campionato selezionato",
-      reportBtn: "Segnala un errore", reportPlayerLabel: function(n){ return "Giocatore: " + n; },
+      reportBtn: "Segnala un errore", reportPlayerLabel: function(n){ return "Giocatore: " + n; }, reportPlayerHidden: "Il nome del giocatore viene allegato alla segnalazione, ma lo vedrai solo a round finito.",
       reportPlaceholder: "Cosa c'è che non va?", reportSend: "Invia", reportCancel: "Annulla",
       reportSending: "Invio in corso...", reportSent: "Segnalazione inviata, grazie!",
       reportError: "Invio non riuscito, riprova più tardi.",
@@ -380,6 +388,7 @@
       includeIncompleteLabel: "Incomplete careers",
       includeIncompleteHint: "Some players only have the stages discovered so far: their full career recovery is still in progress. Useful for testing the data only, not for real play.",
       includeYes: "Include", includeNo: "Exclude",
+      adFreeLabel: "Ad-free", adFreeHint: "One-time purchase: removes all ads for good.", adFreeBtn: "Remove ads", adFreeRestore: "Restore purchase", adFreeOwned: "Ads removed, thank you!", adFreeError: "Something went wrong, please try again later.",
       showTrophyYearsLabel: "Years in honours",
       showTrophyYearsHint: "Show the year or edition of each trophy won. Turn off for a harder challenge, without that clue.",
       showYes: "Show", showNo: "Hide",
@@ -400,7 +409,7 @@
       diffAny: "Any", diffEasy: "Easy", diffMedium: "Medium", diffHard: "Hard",
       matchFilters: "Match filters", close2: "Done",
       filtersSummaryNone: "No league selected",
-      reportBtn: "Report a mistake", reportPlayerLabel: function(n){ return "Player: " + n; },
+      reportBtn: "Report a mistake", reportPlayerLabel: function(n){ return "Player: " + n; }, reportPlayerHidden: "The player's name is attached to the report, but you'll only see it once the round is over.",
       reportPlaceholder: "What's wrong?", reportSend: "Send", reportCancel: "Cancel",
       reportSending: "Sending...", reportSent: "Report sent, thank you!",
       reportError: "Couldn't send, try again later.",
@@ -451,6 +460,7 @@
       includeIncompleteLabel: "Carrières incomplètes",
       includeIncompleteHint: "Certains joueurs n'ont que les étapes découvertes jusqu'ici : la récupération de la carrière complète est encore en cours. Utile seulement pour tester les données, pas pour jouer vraiment.",
       includeYes: "Inclure", includeNo: "Exclure",
+      adFreeLabel: "Sans publicité", adFreeHint: "Achat unique : supprime toutes les publicités pour toujours.", adFreeBtn: "Supprimer la publicité", adFreeRestore: "Restaurer l'achat", adFreeOwned: "Publicité supprimée, merci !", adFreeError: "Opération échouée, réessaie plus tard.",
       showTrophyYearsLabel: "Années dans le palmarès",
       showTrophyYearsHint: "Affiche l'année ou l'édition de chaque trophée gagné. Désactive pour un défi plus difficile, sans cet indice.",
       showYes: "Afficher", showNo: "Masquer",
@@ -471,7 +481,7 @@
       diffAny: "N'importe laquelle", diffEasy: "Facile", diffMedium: "Moyenne", diffHard: "Difficile",
       matchFilters: "Filtres de partie", close2: "Terminé",
       filtersSummaryNone: "Aucun championnat sélectionné",
-      reportBtn: "Signaler une erreur", reportPlayerLabel: function(n){ return "Joueur : " + n; },
+      reportBtn: "Signaler une erreur", reportPlayerLabel: function(n){ return "Joueur : " + n; }, reportPlayerHidden: "Le nom du joueur est joint au signalement, mais tu ne le verras qu'à la fin de la manche.",
       reportPlaceholder: "Qu'est-ce qui ne va pas ?", reportSend: "Envoyer", reportCancel: "Annuler",
       reportSending: "Envoi en cours...", reportSent: "Signalement envoyé, merci !",
       reportError: "Échec de l'envoi, réessaie plus tard.",
@@ -522,6 +532,7 @@
       includeIncompleteLabel: "Carreras incompletas",
       includeIncompleteHint: "Algunos jugadores solo tienen las etapas descubiertas hasta ahora: la recuperación de la carrera completa sigue en curso. Útil solo para probar los datos, no para jugar de verdad.",
       includeYes: "Incluir", includeNo: "Excluir",
+      adFreeLabel: "Sin publicidad", adFreeHint: "Compra única: elimina todos los anuncios para siempre.", adFreeBtn: "Quitar la publicidad", adFreeRestore: "Restaurar compra", adFreeOwned: "¡Publicidad eliminada, gracias!", adFreeError: "No se pudo completar, inténtalo más tarde.",
       showTrophyYearsLabel: "Años en el palmarés",
       showTrophyYearsHint: "Muestra el año o la edición de cada trofeo ganado. Desactívalo para un reto más difícil, sin esa pista.",
       showYes: "Mostrar", showNo: "Ocultar",
@@ -542,7 +553,7 @@
       diffAny: "Cualquiera", diffEasy: "Fácil", diffMedium: "Media", diffHard: "Difícil",
       matchFilters: "Filtros de la partida", close2: "Hecho",
       filtersSummaryNone: "Ninguna liga seleccionada",
-      reportBtn: "Reportar un error", reportPlayerLabel: function(n){ return "Jugador: " + n; },
+      reportBtn: "Reportar un error", reportPlayerLabel: function(n){ return "Jugador: " + n; }, reportPlayerHidden: "El nombre del jugador se adjunta al aviso, pero solo lo verás al terminar la ronda.",
       reportPlaceholder: "¿Qué está mal?", reportSend: "Enviar", reportCancel: "Cancelar",
       reportSending: "Enviando...", reportSent: "¡Reporte enviado, gracias!",
       reportError: "No se pudo enviar, inténtalo más tarde.",
@@ -593,6 +604,7 @@
       includeIncompleteLabel: "Unvollständige Karrieren",
       includeIncompleteHint: "Manche Spieler haben nur die bisher erfassten Stationen: die vollständige Karriere wird noch nachgetragen. Nur zum Testen der Daten nützlich, nicht zum richtigen Spielen.",
       includeYes: "Einschließen", includeNo: "Ausschließen",
+      adFreeLabel: "Ohne Werbung", adFreeHint: "Einmalkauf: entfernt alle Anzeigen dauerhaft.", adFreeBtn: "Werbung entfernen", adFreeRestore: "Kauf wiederherstellen", adFreeOwned: "Werbung entfernt, danke!", adFreeError: "Das hat nicht geklappt, versuche es später erneut.",
       showTrophyYearsLabel: "Jahre in der Titelliste",
       showTrophyYearsHint: "Zeigt das Jahr oder die Austragung jedes gewonnenen Titels. Deaktivieren für eine schwierigere Herausforderung, ohne diesen Hinweis.",
       showYes: "Anzeigen", showNo: "Ausblenden",
@@ -613,7 +625,7 @@
       diffAny: "Beliebig", diffEasy: "Einfach", diffMedium: "Mittel", diffHard: "Schwer",
       matchFilters: "Spielfilter", close2: "Fertig",
       filtersSummaryNone: "Keine Liga ausgewählt",
-      reportBtn: "Einen Fehler melden", reportPlayerLabel: function(n){ return "Spieler: " + n; },
+      reportBtn: "Einen Fehler melden", reportPlayerLabel: function(n){ return "Spieler: " + n; }, reportPlayerHidden: "Der Name des Spielers wird der Meldung beigefügt, ist aber erst nach der Runde zu sehen.",
       reportPlaceholder: "Was stimmt nicht?", reportSend: "Senden", reportCancel: "Abbrechen",
       reportSending: "Wird gesendet...", reportSent: "Meldung gesendet, danke!",
       reportError: "Senden fehlgeschlagen, später erneut versuchen.",
@@ -664,6 +676,7 @@
       includeIncompleteLabel: "Carreiras incompletas",
       includeIncompleteHint: "Alguns jogadores têm apenas as etapas descobertas até agora: a recuperação da carreira completa ainda está em curso. Útil só para testar os dados, não para jogar a sério.",
       includeYes: "Incluir", includeNo: "Excluir",
+      adFreeLabel: "Sem publicidade", adFreeHint: "Compra única: remove todos os anúncios para sempre.", adFreeBtn: "Remover a publicidade", adFreeRestore: "Restaurar compra", adFreeOwned: "Publicidade removida, obrigado!", adFreeError: "Não foi possível concluir, tenta mais tarde.",
       showTrophyYearsLabel: "Anos no palmarés",
       showTrophyYearsHint: "Mostra o ano ou a edição de cada troféu vencido. Desativa para um desafio mais difícil, sem essa pista.",
       showYes: "Mostrar", showNo: "Ocultar",
@@ -684,7 +697,7 @@
       diffAny: "Qualquer", diffEasy: "Fácil", diffMedium: "Média", diffHard: "Difícil",
       matchFilters: "Filtros da partida", close2: "Concluído",
       filtersSummaryNone: "Nenhuma liga selecionada",
-      reportBtn: "Reportar um erro", reportPlayerLabel: function(n){ return "Jogador: " + n; },
+      reportBtn: "Reportar um erro", reportPlayerLabel: function(n){ return "Jogador: " + n; }, reportPlayerHidden: "O nome do jogador é anexado ao aviso, mas só o verás no fim da ronda.",
       reportPlaceholder: "O que está errado?", reportSend: "Enviar", reportCancel: "Cancelar",
       reportSending: "A enviar...", reportSent: "Relato enviado, obrigado!",
       reportError: "Envio falhou, tenta mais tarde.",
@@ -948,7 +961,11 @@
   }
 
   function updateDataSourceLabel(){
+    // La nota "dati di esempio" vale solo finché non ci sono i dati veri;
+    // nell'app né la nota né la versione dei dati, salvo errore di caricamento.
+    el.footerNote.style.display = (IS_APP || realDataStatus.loaded) ? "none" : "";
     if (el.dataSourceLabel){
+      el.dataSourceLabel.style.display = (IS_APP && !realDataStatus.error) ? "none" : "";
       if (realDataStatus.loaded){
         el.dataSourceLabel.textContent = (lang === "it" ? "Dati reali" : "Real data") +
           " (" + realDataStatus.version + ") · " + realDataStatus.leaguesLoaded + "/" + realDataStatus.leaguesTotal;
@@ -985,6 +1002,7 @@
 
   // ---- settings state ----
   var lang = "it";
+  var IS_APP = !!window.MANYSHIRTS_APP; // true solo dentro l'app (iOS/Android): niente opzioni di test, con pubblicita'
   var includeIncomplete = true; // di test: include anche i giocatori con carriera non ancora arricchita del tutto
   var showTrophyYears = true; // mostra l'anno/edizione di ogni trofeo nel palmares - disattivabile per una sfida piu' difficile
   var contentMode = "career";
@@ -1019,10 +1037,61 @@
   if (savedLang && UI[savedLang]) lang = savedLang;
   var savedIncludeIncomplete = safeGet("indovina_calciatore_include_incomplete");
   if (savedIncludeIncomplete === true || savedIncludeIncomplete === false) includeIncomplete = savedIncludeIncomplete;
+  if (IS_APP) includeIncomplete = false; // nell'app solo carriere complete
   var savedShowTrophyYears = safeGet("indovina_calciatore_show_trophy_years");
   if (savedShowTrophyYears === true || savedShowTrophyYears === false) showTrophyYears = savedShowTrophyYears;
 
   function t(key){ return UI[lang][key]; }
+
+  // ---- pubblicita' e acquisto "senza pubblicita'" (solo nell'app) ----
+  // Il gioco non conosce i plugin di AdMob e degli acquisti: dentro l'app un
+  // file a parte (ads-adapter.js) definisce window.MANYSHIRTS_ADS con
+  //   init(), showBanner(), hideBanner(), showInterstitial(),
+  //   isAdFreeOwned(), buyAdFree(), restore()
+  // (le ultime tre ritornano una Promise<boolean>). Senza quel file, o nella
+  // versione web, non compare nessun annuncio e nessun pulsante di acquisto.
+  var AD_EVERY_N_ROUNDS = 4;
+  var Monet = (function(){
+    var adapter = window.MANYSHIRTS_ADS || null;
+    var adFree = IS_APP && safeGet("manyshirts_adfree") === true;
+    var rounds = 0, pending = false;
+    function available(){ return IS_APP && !!adapter; }
+    function active(){ return available() && !adFree; }
+    function run(name, arg){
+      try {
+        if (!adapter || typeof adapter[name] !== "function") return Promise.resolve(null);
+        return Promise.resolve(adapter[name](arg)).catch(function(){ return null; });
+      } catch(e){ return Promise.resolve(null); }
+    }
+    function markAdFree(){
+      adFree = true;
+      safeSet("manyshirts_adfree", true);
+      run("hideBanner");
+      refreshAdFreeUi();
+    }
+    return {
+      available: available,
+      isAdFree: function(){ return adFree; },
+      init: function(){
+        if (!available()) return;
+        run("init").then(function(){ return run("isAdFreeOwned"); }).then(function(owned){
+          if (owned === true) markAdFree();
+          else if (active()) run("showBanner");
+          refreshAdFreeUi();
+        });
+      },
+      roundEnded: function(){
+        if (!active()) return;
+        rounds += 1;
+        if (rounds % AD_EVERY_N_ROUNDS === 0) pending = true;
+      },
+      beforeRound: function(){
+        if (active() && pending){ pending = false; run("showInterstitial"); }
+      },
+      buy: function(){ return run("buyAdFree").then(function(ok){ if (ok === true) markAdFree(); return ok === true; }); },
+      restore: function(){ return run("restore").then(function(ok){ if (ok === true) markAdFree(); return ok === true; }); }
+    };
+  })();
 
   // ---- DOM refs ----
   var el = {};
@@ -1044,7 +1113,8 @@
    "guessRow","guessBtnRow","skipRow","guessInput","guessBtn","nextStepBtn","hintBtn","skipBtn",
    "partyControls","partyWhoLabel","partyPickerChips","partyGuessRow","partyGuessInput","partyGuessBtn","partySkipBtn",
    "newRoundBtn","feedback","soloStats","turnBanner","scoreStrip","sbScore","sbStreak","sbBest","footerNote","dataSourceLabel",
-   "reportBtn","reportPanel","reportPlayerLabel","reportText","reportSendBtn","reportCancelBtn","reportStatus"
+   "reportBtn","reportPanel","reportPlayerLabel","reportText","reportSendBtn","reportCancelBtn","reportStatus",
+   "adFreeBlock","adFreeLabel","adFreeHint","adFreeBtn","adFreeRestoreBtn","adFreeStatus"
   ].forEach(function(id){ el[id] = document.getElementById(id); });
 
   // ---- helpers ----
@@ -1140,6 +1210,20 @@
     return Array.prototype.map.call(el.playerInputs.querySelectorAll("input"), function(inp){ return inp.value; });
   }
 
+  function refreshAdFreeUi(){
+    var show = Monet.available();
+    el.adFreeBlock.style.display = show ? "block" : "none";
+    if (!show) return;
+    el.adFreeLabel.textContent = t("adFreeLabel");
+    el.adFreeHint.textContent = t("adFreeHint");
+    el.adFreeBtn.textContent = t("adFreeBtn");
+    el.adFreeRestoreBtn.textContent = t("adFreeRestore");
+    var owned = Monet.isAdFree();
+    el.adFreeBtn.style.display = owned ? "none" : "block";
+    el.adFreeRestoreBtn.style.display = owned ? "none" : "inline-block";
+    el.adFreeStatus.textContent = owned ? t("adFreeOwned") : "";
+  }
+
   function applyStaticLabels(){
     document.documentElement.lang = lang;
     el.settingsTitle.textContent = t("settingsTitle");
@@ -1214,6 +1298,12 @@
     el.partySkipBtn.textContent = t("nobodyGot");
 
     el.footerNote.textContent = t("footer");
+    refreshAdFreeUi();
+    if (IS_APP){
+      el.includeIncompleteLabel.style.display = "none";
+      el.includeIncompleteHint.style.display = "none";
+      el.includeIncompleteSegment.style.display = "none";
+    }
 
     updateFilterCopy();
     renderFilterChips();
@@ -1226,6 +1316,7 @@
     updateStartState();
     updateScoreboard();
     if (state.current && el.gamePanel.style.display !== "none") renderSteps();
+    refreshReportLabel();
     updateDataSourceLabel();
   }
 
@@ -1259,13 +1350,18 @@
   // incluso in automatico, l'invio passa da FormSubmit.co (nessun
   // backend o chiave segreta - la prima volta serve confermare
   // l'indirizzo email dal link che manda FormSubmit).
-  var REPORT_EMAIL = "guesstheplayer.carve774@passmail.net";
+  // A round aperto il nome non si mostra: sarebbe la risposta.
+  function refreshReportLabel(){
+    el.reportPlayerLabel.textContent = state.current && !state.resolved
+      ? t("reportPlayerHidden")
+      : t("reportPlayerLabel")(state.current ? displayNameOf(state.current) : "—");
+  }
+  var REPORT_EMAIL = "manyshirts-segnalazioni@agentmail.to";
   el.reportBtn.addEventListener("click", function(){
     var opening = el.reportPanel.style.display === "none";
     el.reportPanel.style.display = opening ? "block" : "none";
     if (opening) {
-      var name = state.current ? displayNameOf(state.current) : "(nessun giocatore attivo)";
-      el.reportPlayerLabel.textContent = t("reportPlayerLabel")(name);
+      refreshReportLabel();
       el.reportStatus.style.display = "none";
       el.reportText.value = "";
       el.reportSendBtn.disabled = false;
@@ -1281,12 +1377,17 @@
     var playerDisplay = state.current ? displayNameOf(state.current) : "(nessun giocatore attivo)";
     var playerId = state.current && state.current.id ? state.current.id : "(sconosciuto)";
 
+    var reportedPlayer = state.current;
     function openMailtoFallback(){
-      var subject = encodeURIComponent("Segnalazione Many Shirts: " + playerDisplay);
+      // L'email si apre davanti a chi gioca: a round aperto contiene solo il
+      // numero del giocatore, non il nome.
+      var hideName = !!reportedPlayer && reportedPlayer === state.current && !state.resolved;
+      var subject = encodeURIComponent("Segnalazione Many Shirts" + (hideName ? "" : ": " + playerDisplay));
       var body = encodeURIComponent(
-        "Giocatore (nome legale): " + playerName + "\n" +
-        "Giocatore (nome pubblico): " + playerDisplay + "\n" +
-        "ID: " + playerId + "\n\n" +
+        (hideName ? "" :
+          "Giocatore (nome legale): " + playerName + "\n" +
+          "Giocatore (nome pubblico): " + playerDisplay + "\n") +
+        "ID: " + (hideName ? String(playerId).replace(/^.*-(?=\d+$)/, "") : playerId) + "\n\n" +
         "Messaggio:\n" + (message || "(nessun testo scritto)")
       );
       window.location.href = "mailto:" + REPORT_EMAIL + "?subject=" + subject + "&body=" + body;
@@ -1512,8 +1613,11 @@
     return ranked.slice(cut2);
   }
 
+  // Lettere che la scomposizione Unicode non riduce a una lettera semplice:
+  // senza questa tabella "Odegaard" non valeva per "Ødegaard".
+  var PLAIN_LETTERS = { "ø": "o", "ł": "l", "đ": "d", "ð": "d", "ß": "ss", "ı": "i", "æ": "ae", "œ": "oe", "þ": "th", "ə": "e" };
   function normalize(s){
-    return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\s]/g, "").trim();
+    return s.toLowerCase().replace(/[øłđðßıæœþə]/g, function(c){ return PLAIN_LETTERS[c]; }).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\s]/g, "").trim();
   }
 
   // Intero casuale uniforme in [0, max) - usa crypto.getRandomValues
@@ -1544,13 +1648,18 @@
   // O col nome pubblico (quando sono diversi) - senza questo, scrivere il
   // nome con cui il giocatore è davvero conosciuto (es. "Lucas Leiva"
   // invece del nome legale "Lucas Pezzini Leiva") veniva rifiutato.
+  // Il confronto ignora spazi, trattini e apostrofi: "Alexander Arnold",
+  // "Alexander-Arnold" e "alexanderarnold" sono la stessa risposta.
+  function compact(s){ return normalize(s).replace(/\s+/g, ""); }
+
   function guessMatches(p, guessNormalized){
+    var guess = compact(guessNormalized);
+    if (!guess) return false;
     var candidates = [p.name];
     if (p.displayName && p.displayName !== p.name) candidates.push(p.displayName);
     return candidates.some(function(full){
-      var answer = normalize(full);
-      if (guessNormalized === answer) return true;
-      if (guessNormalized.length <= 2) return false;
+      if (guess === compact(full)) return true;
+      if (guess.length <= 2) return false;
       // Qualunque pezzo CONSECUTIVO del nome è accettato (non solo una
       // parola sola, non solo l'inizio) - tranne il nome intero (già
       // controllato sopra) e il solo primo nome da solo (troppo generico,
@@ -1564,7 +1673,7 @@
         for (var end = start + 1; end <= allWords.length; end++){
           if (start === 0 && end === allWords.length) continue; // nome intero, già gestito
           if (start === 0 && end === 1) continue; // solo primo nome da solo: troppo generico
-          if (normalize(allWords.slice(start, end).join(" ")) === guessNormalized) return true;
+          if (compact(allWords.slice(start, end).join(" ")) === guess) return true;
         }
       }
       return false;
@@ -1730,7 +1839,10 @@
   function setControlsForMode(){
     var isParty = matchType === "party";
     el.guessRow.style.display = isParty ? "none" : "flex";
-    el.guessBtnRow.style.display = isParty ? "none" : "flex";
+    // In "Tutti insieme" la riga resta solo per "Prossima tappa" (senza, si
+    // vedrebbe sempre e soltanto la prima tappa).
+    el.guessBtnRow.style.display = (isParty && revealMode !== "step") ? "none" : "flex";
+    el.guessBtn.style.display = isParty ? "none" : "";
     el.skipRow.style.display = isParty ? "none" : "flex";
     el.partyControls.style.display = isParty ? "block" : "none";
     if (isParty){
@@ -1750,12 +1862,14 @@
   }
 
   function startRound(){
+    Monet.beforeRound();
     state.pool = getPool();
     hideFeedback();
     el.guessInput.value = "";
     state.wrongGuesses = 0;
     state.hintUsed = false;
     state.resolved = false;
+    el.reportPanel.style.display = "none"; // riguardava il giocatore di prima
     el.extraHintText.style.display = "none";
     el.hintBtn.disabled = false;
     el.hintBtn.textContent = t("hintBtn");
@@ -1800,11 +1914,15 @@
   }
   function endRound(won, points){
     state.resolved = true;
+    refreshReportLabel();
+    Monet.roundEnded();
     el.guessInput.disabled = true; el.guessBtn.disabled = true; el.nextStepBtn.disabled = true; el.hintBtn.disabled = true; el.skipBtn.disabled = true;
     if (matchType === "turns"){
       if (won) matchPlayers[turnIndex].score += points;
       updateScoreboard();
-      window.setTimeout(advanceMatch, 550);
+      // Si va avanti col pulsante, non da soli: serve il tempo di leggere chi era.
+      el.newRoundBtn.style.display = "block";
+      el.newRoundBtn.textContent = matchShouldEnd(roundsDone + 1) ? t("finalLeaderboard") : t("nextPlayer");
     } else {
       if (won && state.score > state.best){
         state.best = state.score;
@@ -1856,12 +1974,13 @@
     el.hintBtn.disabled = true;
     el.hintBtn.textContent = t("hintUsed");
   }
-  function matchShouldEnd(){
+  function matchShouldEnd(done){
+    if (done === undefined) done = roundsDone;
     if (endCondition === "score"){
       var target = matchType === "party" ? targetScoreParty : targetScoreTurns;
-      return matchPlayers.some(function(p){ return p.score >= target; }) || roundsDone >= SAFETY_MAX_ROUNDS;
+      return matchPlayers.some(function(p){ return p.score >= target; }) || done >= SAFETY_MAX_ROUNDS;
     }
-    return roundsDone >= totalRounds;
+    return done >= totalRounds;
   }
   function roundLabel(){
     if (endCondition === "score"){
@@ -1872,6 +1991,7 @@
   }
 
   function advanceMatch(){
+    if (!matchPlayers) return;
     roundsDone += 1;
     if (matchShouldEnd()){ showLeaderboard(); return; }
     turnIndex = (turnIndex + 1) % matchPlayers.length;
@@ -1922,6 +2042,7 @@
   function resolvePartyRound(awardIdx){
     if (state.resolved) return;
     state.resolved = true;
+    refreshReportLabel();
     state.stepsShown = state.currentSteps.length;
     renderSteps();
     el.nextStepBtn.disabled = true; el.hintBtn.disabled = true;
@@ -1989,11 +2110,22 @@
   el.partySkipBtn.addEventListener("click", function(){ resolvePartyRound(-1); });
   el.newRoundBtn.addEventListener("click", function(){
     if (matchType === "party") advanceParty();
+    else if (matchType === "turns") advanceMatch();
     else startRound();
+  });
+
+  el.adFreeBtn.addEventListener("click", function(){
+    el.adFreeStatus.textContent = "";
+    Monet.buy().then(function(ok){ if (!ok) el.adFreeStatus.textContent = t("adFreeError"); });
+  });
+  el.adFreeRestoreBtn.addEventListener("click", function(){
+    el.adFreeStatus.textContent = "";
+    Monet.restore().then(function(ok){ if (!ok) el.adFreeStatus.textContent = t("adFreeError"); });
   });
 
   applyStaticLabels();
   updateDataSourceLabel();
+  Monet.init();
   loadRealData();
 })();
 </script>
