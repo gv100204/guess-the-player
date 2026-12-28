@@ -1,35 +1,35 @@
 {
-  "version": "2026-12-28T22:00:23.185Z",
+  "version": "2026-12-28T22:02:51.518Z",
   "leagues": {
     "pl": {
       "file": "pl.json",
-      "version": "2026-12-28T22:00:23.185Z",
+      "version": "2026-12-28T22:02:51.518Z",
       "count": 1653
     },
     "seriea": {
       "file": "seriea.json",
-      "version": "2026-12-28T22:00:23.185Z",
+      "version": "2026-12-28T22:02:51.518Z",
       "count": 1853
     },
     "laliga": {
       "file": "laliga.json",
-      "version": "2026-12-28T22:00:23.185Z",
-      "count": 1795
+      "version": "2026-12-28T22:02:51.518Z",
+      "count": 1791
     },
     "ligue1": {
       "file": "ligue1.json",
-      "version": "2026-12-28T22:00:23.185Z",
-      "count": 1964
+      "version": "2026-12-28T22:02:51.518Z",
+      "count": 1917
     },
     "bundesliga": {
       "file": "bundesliga.json",
-      "version": "2026-12-28T22:00:23.185Z",
-      "count": 1502
+      "version": "2026-12-28T22:02:51.518Z",
+      "count": 1470
     },
     "liga_pt": {
       "file": "liga_pt.json",
-      "version": "2026-12-28T22:00:23.185Z",
-      "count": 1839
+      "version": "2026-12-28T22:02:51.518Z",
+      "count": 1838
     }
   }
 }
