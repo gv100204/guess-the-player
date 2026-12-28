@@ -1296,6 +1296,72 @@ function otherNamesOf(rec, langEntry) {
   return out;
 }
 
+// Nomi di battesimo che da soli non bastano per indovinare. Il gioco rifiuta
+// già la prima parola del nome, ma accettava le altre: "Ciprian" valeva per
+// "Anton Ciprian Tătărușanu". Qui si segnano le parole che vengono prima del
+// cognome (quello del nome pubblico) o che nel mazzo sono soprattutto nomi di
+// battesimo. Non si toccano mai gli altri nomi noti (otherNames: "Jonathan"),
+// i nomi pubblici di una parola sola, né i cognomi.
+const NAME_LETTERS = { "ø": "o", "ł": "l", "đ": "d", "ð": "d", "ß": "ss", "ı": "i", "æ": "ae", "œ": "oe", "þ": "th", "ə": "e" };
+const NAME_PARTICLES = new Set(["dos", "das", "del", "della", "van", "von", "der", "den", "ter"]);
+// Stessa normalizzazione di compact() nella pagina del gioco.
+function nameKey(s) {
+  return s.toLowerCase().replace(/[øłđðßıæœþə]/g, (c) => NAME_LETTERS[c]).normalize("NFD").replace(/[^a-z0-9]/g, "");
+}
+const nameWords = (s) => s.split(" ").map(nameKey).filter(Boolean);
+// Un soprannome tra virgolette ("Moussé 'Thierry' Doubaï") vale come nome noto.
+const quotedNames = (s) => (s.match(/(?<=^|\s)['"‘“][^'"’”\s]+['"’”](?=\s|$)/g) || []).map(nameKey);
+
+function addGivenNames(players) {
+  const asFirst = new Map();
+  const asOther = new Map();
+  const count = (map, k) => map.set(k, (map.get(k) || 0) + 1);
+  for (const p of players) {
+    const words = nameWords(p.displayName || p.name);
+    if (words.length < 2) continue;
+    const legalFirst = nameWords(p.name)[0];
+    count(asFirst, words[0]);
+    if (legalFirst && legalFirst !== words[0]) count(asFirst, legalFirst);
+    words.slice(1).forEach((w) => count(asOther, w));
+  }
+  for (const p of players) {
+    const shown = nameWords(p.displayName || p.name);
+    const surname = shown.slice(1);
+    const known = new Set([...(p.otherNames || []).map(nameKey), ...quotedNames(p.name), ...quotedNames(p.displayName || "")]);
+    // Il cognome di un altro nome noto resta valido: Samu Aghehowa era "Samu Omorodion".
+    for (const n of p.otherNames || []) {
+      const words = nameWords(n);
+      if (words.length > 1 && !NAME_PARTICLES.has(words[words.length - 1])) known.add(words[words.length - 1]);
+    }
+    if (shown.length === 1) known.add(shown[0]);
+    const out = new Set();
+    const check = (words, isLegal) => {
+      const surnameAt = isLegal ? words.findIndex((w, i) => i > 0 && surname.includes(w)) : -1;
+      words.forEach((w, i) => {
+        // La prima parola è già rifiutata, l'ultima è un cognome.
+        if (i === 0 || i === words.length - 1 || w.length < 3 || known.has(w)) return;
+        if (NAME_PARTICLES.has(w)) { out.add(w); return; }
+        const first = asFirst.get(w) || 0;
+        const other = asOther.get(w) || 0;
+        if (isLegal && surname.includes(w)) return;
+        if (shown.length > 1 && w === shown[0] && isLegal) out.add(w);
+        else if (first > 0 && (surnameAt > i ? first >= other : first > other)) out.add(w); // mai visto come nome: non si tocca ("Zambo" Anguissa)
+      });
+    };
+    if (p.displayName) {
+      check(nameWords(p.name), true);
+      check(shown, false);
+    } else {
+      // Senza nome pubblico non sappiamo con quale è noto ("Walter Adrián
+      // Samuel Luján"): si guarda solo la seconda parola.
+      const w = nameWords(p.name)[1];
+      if (nameWords(p.name).length > 2 && w.length > 2 && !known.has(w) && (NAME_PARTICLES.has(w) || (asFirst.get(w) || 0) > (asOther.get(w) || 0))) out.add(w);
+    }
+    if (out.size) p.givenNames = [...out];
+  }
+  return players;
+}
+
 function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById) {
   const result = [];
   playersMap.forEach((rec) => {
@@ -1322,7 +1388,7 @@ function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, f
       ...(fameLang ? { fameLang } : {}) // visite mensili per lingua (0 = nessuna pagina in quella lingua)
     });
   });
-  return result;
+  return addGivenNames(result);
 }
 
 function slugify(name) {
@@ -1655,6 +1721,7 @@ export {
   mergePlayerEntry,
   finalizeCareer,
   otherNamesOf,
+  addGivenNames,
   reserveParent,
   isParentClub,
   totalApps,

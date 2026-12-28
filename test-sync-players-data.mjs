@@ -27,6 +27,7 @@ import {
   mergePlayerEntry,
   finalizeCareer,
   otherNamesOf,
+  addGivenNames,
   reserveParent,
   isParentClub,
   totalApps,
@@ -933,6 +934,29 @@ async function main() {
     const rec = { name: "Jonathan Cícero Moreira", displayName: "Jonathan Moreira" };
     assert.deepEqual(otherNamesOf(rec, { it: { title: "Jonathan Cícero Moreira" }, fr: { title: "Jonathan (football)" }, de: { title: "Jonathan" } }), ["Jonathan"]);
     assert.deepEqual(otherNamesOf(rec, null), []);
+  });
+  await test("nomi di battesimo: 'Ciprian' da solo non basta, cognomi e nomi d'arte sì", () => {
+    const of = (name, displayName, otherNames) => ({ name, displayName, otherNames });
+    const [tata, jonathan, sandro, samuel, vini, son, samu, zambo] = addGivenNames([
+      of("Anton Ciprian Tătărușanu", "Ciprian Tătărușanu"),
+      of("Moreira Jonathan Cícero", "Jonathan Moreira", ["Jonathan"]),
+      of("Alex Sandro Lobo Silva", "Alex Sandro"),
+      of("Walter Adrián Samuel Luján", null),
+      of("Vinícius José Oliveira Júnior", "Vinícius Júnior"),
+      of("Heung-Min Son", "Son Heung-min"),
+      of("Samuel Omorodion Aghehowa", "Samu Aghehowa", ["Samu Omorodion"]),
+      of("André-Frank Zambo Anguissa", "Frank Anguissa"),
+      of("Omorodion Rossi", null),
+      of("José Rossi", null), of("Adrián Bianchi", null), of("Adrián Neri", null), of("Samuel Verdi", null), of("Marco Oliveira", null)
+    ]);
+    assert.deepEqual(tata.givenNames, ["ciprian"]);
+    assert.equal(jonathan.givenNames, undefined);
+    assert.equal(sandro.givenNames, undefined);
+    assert.deepEqual(samuel.givenNames, ["adrian"]);
+    assert.deepEqual(vini.givenNames, ["jose"]);
+    assert.equal(son.givenNames, undefined);
+    assert.equal(samu.givenNames, undefined); // nel mazzo di prova c'è anche un Omorodion di nome
+    assert.equal(zambo.givenNames, undefined);
   });
   await test("riconosce le riserve con nomi diversi e non confonde club diversi", () => {
     assert.equal(reserveParent("Willem II"), null);
