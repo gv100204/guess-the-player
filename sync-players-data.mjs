@@ -657,9 +657,89 @@ function totalApps(rec) {
   return dedupedSeasonRecords(rec).reduce((sum, r) => sum + r.apps, 0);
 }
 
+// ---------------------------------------------------------------------------
+// Squadre riserve (B, C, II, III, U21/U23, Jong, Castilla, Next Gen...).
+// Restituisce il nome normalizzato della PRIMA squadra a cui appartiene la
+// riserva, oppure null se il club non è una riserva.
+// ---------------------------------------------------------------------------
+const NOT_A_RESERVE = new Set([
+  "willem ii",         // è il nome vero del club di Tilburg
+  "cska 1948 sofia ii" // il CSKA 1948 è un club diverso dal CSKA Sofia
+]);
+const RESERVE_PARENTS = new Map([ // riserve con un nome tutto loro
+  ["bilbao athletic", "athletic bilbao"],
+  ["fabril", "deportivo la coruna"],
+  ["valencia mestalla", "valencia"],
+  ["deportivo aragon", "real zaragoza"],
+  ["club nxt", "club brugge"],
+  // riserve il cui nome abbrevia o cambia quello della prima squadra
+  ["brest ii", "stade brestois 29"],
+  ["eintracht braunschw ii", "eintracht braunschweig"],
+  ["1860 munchen ii", "1860 munich"],
+  ["karlsruhe ii", "karlsruher"],
+  ["sporting kc ii", "sporting kansas city"],
+  ["new york rb ii", "new york red bulls"]
+]);
+const RESERVE_SUFFIX = / (ii|iii|b|c|2|u ?(?:1[5-9]|2[0-3])|reserves?|amateure?|castilla|futuro|next gen(?: .*)?)$/;
+function reserveParent(club) {
+  const n = normClub(cleanClubName(String(club || "").replace(/\{\{.*$/, "")));
+  if (NOT_A_RESERVE.has(n)) return null;
+  if (RESERVE_PARENTS.has(n)) return RESERVE_PARENTS.get(n);
+  const base = n.startsWith("jong ") ? n.slice(5) : n.replace(RESERVE_SUFFIX, "");
+  return base && base !== n ? normClub(base) : null;
+}
+// "angers sco" (da "Angers SCO II") e "angers" sono lo stesso club: tolte le
+// sigle generiche, le parole di un nome devono essere tutte nell'altro.
+function isParentClub(parent, club) {
+  if (reserveParent(club) !== null) return false;
+  const n = normClub(club);
+  if (n === parent) return true;
+  // Non clubCore(): toglierebbe "1860", e il Monaco 1860 diventerebbe il Bayern.
+  const words = (x) => x.split(" ").filter((t) => !CLUB_GENERIC_TOKENS.has(t) || x === t);
+  const a = words(parent), b = words(n);
+  if (!a.length || !b.length) return false;
+  const [small, big] = a.length <= b.length ? [a, b] : [b, a];
+  return small.every((t) => big.includes(t));
+}
+
+// Chi è già in prima squadra resta "della prima squadra": le tappe nella
+// riserva dello STESSO club che vengono DOPO la prima tappa in prima squadra
+// non si mostrano (richiesta dell'utente). Resta visibile la riserva giocata
+// PRIMA di arrivare in prima squadra, tagliata all'anno di arrivo, e quella di
+// un club in cui il giocatore non è mai stato in prima squadra. Lavora sulle
+// tappe, a ogni costruzione dei dati: raw-players.json non cambia.
+function hideReserveAfterFirstTeam(stints) {
+  const out = [];
+  let hiddenSinceLast = false;
+  for (const [i, s] of stints.entries()) {
+    const parent = reserveParent(s.club);
+    if (parent !== null) {
+      const firstIdx = stints.findIndex((f) => isParentClub(parent, f.club));
+      if (firstIdx >= 0 && firstIdx < i) { hiddenSinceLast = true; continue; }
+      const firstTeamFrom = firstIdx >= 0 ? stints[firstIdx].minYear : Infinity;
+      // blocco: maxYear è già l'anno mostrato; tappa normale: si mostra maxYear + 1
+      const lastYear = Math.max(s.minYear, s.isBlock ? firstTeamFrom : firstTeamFrom - 1);
+      out.push(s.maxYear > lastYear ? { ...s, maxYear: lastYear } : s);
+      hiddenSinceLast = false;
+      continue;
+    }
+    const last = out[out.length - 1];
+    // Tolta la riserva in mezzo, le due parti di prima squadra tornano una.
+    if (hiddenSinceLast && last && !last.isBlock && !s.isBlock && normClub(last.club) === normClub(s.club) && s.minYear >= last.maxYear) {
+      const main = s.apps > last.apps ? s : last;
+      out[out.length - 1] = {
+        ...main, minYear: last.minYear, maxYear: s.maxYear,
+        apps: last.apps + s.apps, goals: last.goals + s.goals, ambiguousYear: false
+      };
+    } else out.push(s);
+    hiddenSinceLast = false;
+  }
+  return out;
+}
+
 function finalizeCareer(rec) {
   const records = dedupedSeasonRecords(rec);
-  const stints = [];
+  let stints = [];
   const ambiguousSeenInSeason = new Map(); // quante tappe ambigue dello stesso anno abbiamo già aperto
 
   // Chi occupa ogni anno (qualunque club, blocchi storici compresi) - serve
@@ -744,6 +824,8 @@ function finalizeCareer(rec) {
       stints.push({ club: r.club, league: r.league, leagueRaw: r.leagueRaw, country: r.country, minYear: r.season, maxYear: r.season, apps: r.apps, goals: r.goals, repApps: r.apps, ambiguousYear: !!r.ambiguousYear, ambiguousIndex });
     }
   });
+
+  stints = hideReserveAfterFirstTeam(stints);
 
   // Due tappe CONSECUTIVE dello stesso club, di cui una è un blocco di
   // Wikipedia, sono la stessa permanenza vista da due fonti (caso Tomori:
@@ -1509,6 +1591,8 @@ export {
   isLikelyDomesticLeague,
   mergePlayerEntry,
   finalizeCareer,
+  reserveParent,
+  isParentClub,
   totalApps,
   sweepLeagueSeason,
   fetchFullCareer,

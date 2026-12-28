@@ -26,6 +26,8 @@ import {
   isLikelyDomesticLeague,
   mergePlayerEntry,
   finalizeCareer,
+  reserveParent,
+  isParentClub,
   totalApps,
   sweepLeagueSeason,
   fetchFullCareer,
@@ -900,9 +902,27 @@ async function main() {
   });
   await test("le squadre B restano distinte dalla prima squadra nel confronto con Wikipedia ('Nice II' non e' 'Nice')", () => {
     const c = finalizeCareer({ id: 5, name: "H", seasonRecords: [
-      { season: 2013, club: "Nice", apps: 8, goals: 0 }, { season: 2014, club: "Nice II", apps: 15, goals: 0 }
+      { season: 2013, club: "Nice II", apps: 15, goals: 0 }, { season: 2014, club: "Nice", apps: 8, goals: 0 }
     ], wikiEntries: [{ team: "Nice", from: 2013, to: 2014 }] });
     assert.equal(c.length, 2);
+  });
+  const row = (season, club, apps) => ({ season, club, apps, goals: 0 });
+  const clubsOf = (seasonRecords) => finalizeCareer({ id: 6, name: "R", seasonRecords }).map((s) => `${s.years} ${s.club} ${s.apps}`);
+  await test("riserva DOPO la prima squadra: sparisce, e le due parti di prima squadra tornano una sola", () => {
+    assert.deepEqual(clubsOf([row(2022, "Barcelona", 4), row(2023, "Barcelona II", 1), row(2024, "Barcelona", 100)]), ["2022–2025 Barcelona 104"]);
+    assert.deepEqual(clubsOf([row(2018, "Monaco", 54), row(2019, "Monaco II", 1), row(2020, "Como", 17)]), ["2018–2019 Monaco 54", "2020–2021 Como 17"]);
+  });
+  await test("riserva PRIMA della prima squadra, o di un club mai frequentato in prima squadra: resta", () => {
+    assert.deepEqual(clubsOf([row(2010, "Le Havre II", 57), row(2011, "Le Havre", 9)]), ["2010–2011 Le Havre II 57", "2011–2012 Le Havre 9"]);
+    assert.deepEqual(clubsOf([row(2010, "Lille", 9), row(2011, "Lens II", 20)]), ["2010–2011 Lille 9", "2011–2012 Lens II 20"]);
+  });
+  await test("riconosce le riserve con nomi diversi e non confonde club diversi", () => {
+    assert.equal(reserveParent("Willem II"), null);
+    assert.equal(reserveParent("Barcelona"), null);
+    for (const [r, first] of [["Jong Ajax", "Ajax"], ["Milan Futuro", "AC Milan"], ["Bilbao Athletic", "Athletic Club"], ["Brest II", "Stade Brestois 29"], ["1860 München II", "TSV 1860 München"], ["Juventus Next Gen", "Juventus"], ["Real Madrid Castilla", "Real Madrid"]])
+      assert.ok(isParentClub(reserveParent(r), first), `${r} -> ${first}`);
+    for (const [r, other] of [["1860 München II", "Bayern München"], ["Real Madrid II", "Atletico Madrid"], ["Sporting Gijón II", "Sporting CP"]])
+      assert.ok(!isParentClub(reserveParent(r), other), `${r} -/-> ${other}`);
   });
   await test("le parentesi vuote lasciate da Wikipedia non finiscono nel nome del club ('Milan Futuro ()')", () => {
     const career = finalizeCareer({ id: 3, name: "X", seasonRecords: [{ season: 2024, club: "Milan Futuro ()", apps: 3, goals: 0 }] });
