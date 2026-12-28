@@ -63,7 +63,7 @@
   .btn-row { display: flex; gap: 10px; margin-top: 14px; }
   .btn-row .btn { margin-top: 0; }
   .player-row { display: flex; gap: 8px; margin-bottom: 8px; }
-  .player-row input { flex: 1; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--panel-border); background: var(--panel); color: var(--fg); font-size: 0.9rem; font-family: inherit; }
+  .player-row input { flex: 1; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--panel-border); background: var(--panel); color: var(--fg); font-size: 16px; font-family: inherit; }
   .player-row button { background: transparent; border: 1px solid var(--panel-border); color: var(--red); border-radius: 8px; width: 38px; font-size: 1rem; cursor: pointer; }
   .dossier { background: var(--dossier-bg); color: var(--dossier-text); border-radius: 12px; padding: 16px; border: 1px solid rgba(0,0,0,0.06); }
   .dossier-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
@@ -77,7 +77,7 @@
   .step-list li .info span { font-size: 0.82rem; color: #6E7F73; }
   .extra-hint { font-size: 0.86rem; margin-top: 10px; color: var(--muted); }
   .guess-row { display: flex; gap: 8px; margin-top: 4px; }
-  .guess-row input { flex: 1; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--panel-border); background: var(--panel); color: var(--fg); font-size: 0.95rem; font-family: inherit; }
+  .guess-row input { flex: 1; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--panel-border); background: var(--panel); color: var(--fg); font-size: 16px; font-family: inherit; }
   .guess-row input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
   .feedback { margin-top: 12px; padding: 12px 14px; border-radius: 10px; font-size: 0.9rem; font-weight: 600; display: none; }
   .feedback.show { display: block; }
@@ -85,6 +85,10 @@
   .feedback.wrong { background: rgba(184,67,58,0.15); color: #F09A93; border: 1px solid rgba(240,154,147,0.3); }
   .feedback.reveal { background: rgba(201,162,39,0.15); color: var(--gold-bright); border: 1px solid rgba(201,162,39,0.3); }
   .empty-state { text-align: center; padding: 30px 10px; color: var(--muted); font-size: 0.9rem; }
+  /* 16px nei campi: sotto, l'iPhone ingrandisce la pagina al tocco. */
+  .confirm-back { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .confirm-box { max-width: 360px; width: 100%; max-height: 100%; overflow: auto; margin: 0; }
+  .confirm-box p { margin: 0; font-size: 1rem; line-height: 1.45; }
   .footer-note { text-align: center; font-size: 0.7rem; color: var(--muted); margin-top: 22px; }
   .handoff { text-align: center; padding: 26px 10px; }
   .handoff .who { font-family: 'Anton', sans-serif; font-size: 1.5rem; margin: 6px 0 4px; }
@@ -119,7 +123,7 @@
   <div class="panel" id="settingsPanel" style="display:none;">
     <h2 id="settingsTitle">Impostazioni</h2>
     <div class="field-label" id="langLabel">Lingua</div>
-    <select id="langSelect" style="width:100%; padding:10px; border-radius:10px; font-family:inherit; font-size:inherit; background:inherit; color:inherit;">
+    <select id="langSelect" style="width:100%; padding:10px; border-radius:10px; font-family:inherit; font-size:16px; background:inherit; color:inherit;">
       <option value="it">Italiano</option>
       <option value="en">English</option>
       <option value="fr">Français</option>
@@ -283,7 +287,7 @@
     <div id="reportPanel" style="display:none; margin-top:10px;">
       <div class="field-label" id="reportPlayerLabel" style="margin-top:0; opacity:0.75;"></div>
       <div class="guess-row" style="margin-top:8px;">
-        <textarea id="reportText" rows="3" style="width:100%; resize:vertical; font-family:inherit; font-size:inherit; background:inherit; color:inherit; border-radius:10px; padding:10px;"></textarea>
+        <textarea id="reportText" rows="3" style="width:100%; resize:vertical; font-family:inherit; font-size:16px; background:inherit; color:inherit; border-radius:10px; padding:10px;"></textarea>
       </div>
       <div class="btn-row" style="margin-top:8px;">
         <button class="btn" id="reportSendBtn" style="margin-top:0;"></button>
@@ -294,6 +298,14 @@
   </div>
 
   <p class="footer-note" id="footerNote"></p>
+
+  <div class="confirm-back" id="confirmBack" style="display:none;">
+    <div class="panel confirm-box" role="alertdialog" aria-modal="true" aria-labelledby="confirmText">
+      <p id="confirmText"></p>
+      <button class="btn" id="confirmStayBtn" type="button"></button>
+      <button class="btn secondary" id="confirmLeaveBtn" type="button"></button>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -320,11 +332,11 @@
       showTrophyYearsLabel: "Anni nel palmares",
       showTrophyYearsHint: "Mostra l'anno o l'edizione di ogni trofeo vinto. Disattiva per una sfida più difficile, senza quell'indizio.",
       showYes: "Mostra", showNo: "Nascondi",
-      backToMenu: "Torna al menu", confirmExit: "Vuoi tornare al menu? La partita in corso andrà persa.",
+      backToMenu: "Torna al menu", keepPlaying: "Continua a giocare", confirmExit: "Vuoi tornare al menu? La partita in corso andrà persa.",
       modeTitle: "Modalità", career: "Carriera", palmares: "Palmares",
       players: "Giocatori", solo: "Singolo", turns: "A turni", party: "Tutti insieme",
       multiHintTurns: "Si passa il telefono: ogni giocatore fa il suo turno e accumula punti.",
-      multiHintParty: "Tutti guardano lo stesso schermo: quando qualcuno indovina ad alta voce, premi \"Indovinato!\" e scegli chi.",
+      multiHintParty: "Tutti guardano lo stesso schermo: quando qualcuno indovina ad alta voce, tocca il suo nome e scrivi la risposta.",
       whoPlays: "Chi gioca", addPlayer: "+ Aggiungi giocatore",
       roundsPerPlayer: "Manche per giocatore", each: "a testa",
       totalRounds: "Numero di round totali", roundsWord: "round",
@@ -392,11 +404,11 @@
       showTrophyYearsLabel: "Years in honours",
       showTrophyYearsHint: "Show the year or edition of each trophy won. Turn off for a harder challenge, without that clue.",
       showYes: "Show", showNo: "Hide",
-      backToMenu: "Back to menu", confirmExit: "Go back to the menu? The current game will be lost.",
+      backToMenu: "Back to menu", keepPlaying: "Keep playing", confirmExit: "Go back to the menu? The current game will be lost.",
       modeTitle: "Mode", career: "Career", palmares: "Honours",
       players: "Players", solo: "Solo", turns: "Take turns", party: "All together",
       multiHintTurns: "Pass the phone: each player takes a turn and racks up points.",
-      multiHintParty: "Everyone watches the same screen: when someone shouts the answer, tap \"Got it!\" and pick who.",
+      multiHintParty: "Everyone watches the same screen: when someone shouts the answer, tap their name and type it in.",
       whoPlays: "Who's playing", addPlayer: "+ Add player",
       roundsPerPlayer: "Rounds per player", each: "each",
       totalRounds: "Total number of rounds", roundsWord: "rounds",
@@ -464,11 +476,11 @@
       showTrophyYearsLabel: "Années dans le palmarès",
       showTrophyYearsHint: "Affiche l'année ou l'édition de chaque trophée gagné. Désactive pour un défi plus difficile, sans cet indice.",
       showYes: "Afficher", showNo: "Masquer",
-      backToMenu: "Retour au menu", confirmExit: "Retourner au menu ? La partie en cours sera perdue.",
+      backToMenu: "Retour au menu", keepPlaying: "Continuer à jouer", confirmExit: "Retourner au menu ? La partie en cours sera perdue.",
       modeTitle: "Mode", career: "Carrière", palmares: "Palmarès",
       players: "Joueurs", solo: "Solo", turns: "À tour de rôle", party: "Tous ensemble",
       multiHintTurns: "On se passe le téléphone : chaque joueur fait son tour et cumule des points.",
-      multiHintParty: "Tout le monde regarde le même écran : quand quelqu'un devine à voix haute, appuie sur \"Deviné !\" et choisis qui.",
+      multiHintParty: "Tout le monde regarde le même écran : quand quelqu'un devine à voix haute, touche son nom et écris la réponse.",
       whoPlays: "Qui joue", addPlayer: "+ Ajouter un joueur",
       roundsPerPlayer: "Manches par joueur", each: "chacun",
       totalRounds: "Nombre total de manches", roundsWord: "manches",
@@ -536,11 +548,11 @@
       showTrophyYearsLabel: "Años en el palmarés",
       showTrophyYearsHint: "Muestra el año o la edición de cada trofeo ganado. Desactívalo para un reto más difícil, sin esa pista.",
       showYes: "Mostrar", showNo: "Ocultar",
-      backToMenu: "Volver al menú", confirmExit: "¿Quieres volver al menú? La partida en curso se perderá.",
+      backToMenu: "Volver al menú", keepPlaying: "Seguir jugando", confirmExit: "¿Quieres volver al menú? La partida en curso se perderá.",
       modeTitle: "Modo", career: "Carrera", palmares: "Palmarés",
       players: "Jugadores", solo: "Individual", turns: "Por turnos", party: "Todos juntos",
       multiHintTurns: "Se pasa el teléfono: cada jugador hace su turno y acumula puntos.",
-      multiHintParty: "Todos miran la misma pantalla: cuando alguien acierta en voz alta, pulsa \"¡Acertado!\" y elige quién.",
+      multiHintParty: "Todos miran la misma pantalla: cuando alguien acierta en voz alta, toca su nombre y escribe la respuesta.",
       whoPlays: "Quién juega", addPlayer: "+ Añadir jugador",
       roundsPerPlayer: "Rondas por jugador", each: "cada uno",
       totalRounds: "Número total de rondas", roundsWord: "rondas",
@@ -608,11 +620,11 @@
       showTrophyYearsLabel: "Jahre in der Titelliste",
       showTrophyYearsHint: "Zeigt das Jahr oder die Austragung jedes gewonnenen Titels. Deaktivieren für eine schwierigere Herausforderung, ohne diesen Hinweis.",
       showYes: "Anzeigen", showNo: "Ausblenden",
-      backToMenu: "Zurück zum Menü", confirmExit: "Zurück zum Menü? Das laufende Spiel geht verloren.",
+      backToMenu: "Zurück zum Menü", keepPlaying: "Weiterspielen", confirmExit: "Zurück zum Menü? Das laufende Spiel geht verloren.",
       modeTitle: "Modus", career: "Karriere", palmares: "Titelliste",
       players: "Spieler", solo: "Einzeln", turns: "Abwechselnd", party: "Alle zusammen",
       multiHintTurns: "Das Telefon wird weitergereicht: jeder Spieler ist an der Reihe und sammelt Punkte.",
-      multiHintParty: "Alle schauen auf denselben Bildschirm: wenn jemand laut errät, auf \"Erraten!\" drücken und auswählen wer.",
+      multiHintParty: "Alle schauen auf denselben Bildschirm: wenn jemand die Antwort ruft, auf den Namen tippen und die Antwort eingeben.",
       whoPlays: "Wer spielt", addPlayer: "+ Spieler hinzufügen",
       roundsPerPlayer: "Runden pro Spieler", each: "je",
       totalRounds: "Gesamtzahl der Runden", roundsWord: "Runden",
@@ -680,11 +692,11 @@
       showTrophyYearsLabel: "Anos no palmarés",
       showTrophyYearsHint: "Mostra o ano ou a edição de cada troféu vencido. Desativa para um desafio mais difícil, sem essa pista.",
       showYes: "Mostrar", showNo: "Ocultar",
-      backToMenu: "Voltar ao menu", confirmExit: "Queres voltar ao menu? O jogo em curso será perdido.",
+      backToMenu: "Voltar ao menu", keepPlaying: "Continuar a jogar", confirmExit: "Queres voltar ao menu? O jogo em curso será perdido.",
       modeTitle: "Modo", career: "Carreira", palmares: "Palmarés",
       players: "Jogadores", solo: "Individual", turns: "Por turnos", party: "Todos juntos",
       multiHintTurns: "Passa-se o telemóvel: cada jogador faz a sua vez e acumula pontos.",
-      multiHintParty: "Todos olham para o mesmo ecrã: quando alguém adivinha em voz alta, carrega em \"Adivinhado!\" e escolhe quem.",
+      multiHintParty: "Todos olham para o mesmo ecrã: quando alguém adivinha em voz alta, toca no nome dessa pessoa e escreve a resposta.",
       whoPlays: "Quem joga", addPlayer: "+ Adicionar jogador",
       roundsPerPlayer: "Rondas por jogador", each: "cada um",
       totalRounds: "Número total de rondas", roundsWord: "rondas",
@@ -1114,6 +1126,7 @@
    "partyControls","partyWhoLabel","partyPickerChips","partyGuessRow","partyGuessInput","partyGuessBtn","partySkipBtn",
    "newRoundBtn","feedback","soloStats","turnBanner","scoreStrip","sbScore","sbStreak","sbBest","footerNote","dataSourceLabel",
    "reportBtn","reportPanel","reportPlayerLabel","reportText","reportSendBtn","reportCancelBtn","reportStatus",
+   "confirmBack","confirmText","confirmStayBtn","confirmLeaveBtn",
    "adFreeBlock","adFreeLabel","adFreeHint","adFreeBtn","adFreeRestoreBtn","adFreeStatus"
   ].forEach(function(id){ el[id] = document.getElementById(id); });
 
@@ -1812,7 +1825,26 @@
       el.sbBest.textContent = state.best;
     }
   }
-  function showFeedback(type, text){ el.feedback.className = "feedback show " + type; el.feedback.textContent = text; }
+  function showFeedback(type, text){
+    el.feedback.className = "feedback show " + type;
+    el.feedback.textContent = text;
+    window.requestAnimationFrame(function(){ keepInView(el.feedback); });
+  }
+  // Scorre quanto basta perché l'elemento si veda, tenendo conto della
+  // tastiera (visualViewport è la parte di schermo che resta libera).
+  function keepInView(node){
+    var vv = window.visualViewport;
+    var top = vv ? vv.offsetTop : 0;
+    var bottom = top + (vv ? vv.height : window.innerHeight);
+    var box = node.getBoundingClientRect();
+    if (box.bottom > bottom - 12) window.scrollBy(0, box.bottom - (bottom - 12));
+    else if (box.top < top + 12) window.scrollBy(0, box.top - (top + 12));
+  }
+  // Tastiera che si apre o telefono girato mentre si scrive.
+  if (window.visualViewport) window.visualViewport.addEventListener("resize", function(){
+    var a = document.activeElement;
+    if (a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA")) keepInView(a);
+  });
   function hideFeedback(){ el.feedback.className = "feedback"; el.feedback.textContent = ""; }
 
   function showPanel(which){
@@ -1825,7 +1857,21 @@
 
   function exitToMenu(){
     var roundInProgress = state.current && !state.resolved && el.gamePanel.style.display !== "none";
-    if (roundInProgress && !window.confirm(t("confirmExit"))) return;
+    if (roundInProgress) { openExitConfirm(); return; }
+    leaveMatch();
+  }
+  // Conferma dentro la pagina: quella di sistema ha i pulsanti in inglese
+  // nell'app iPhone.
+  function openExitConfirm(){
+    el.confirmText.textContent = t("confirmExit");
+    el.confirmStayBtn.textContent = t("keepPlaying");
+    el.confirmLeaveBtn.textContent = t("backToMenu");
+    el.confirmBack.style.display = "flex";
+    el.confirmStayBtn.focus();
+  }
+  function closeExitConfirm(){ el.confirmBack.style.display = "none"; }
+  function leaveMatch(){
+    closeExitConfirm();
     matchPlayers = null;
     state.current = null;
     state.score = 0;
@@ -1835,6 +1881,10 @@
     updateScoreboard();
   }
   el.backBtn.addEventListener("click", exitToMenu);
+  el.confirmStayBtn.addEventListener("click", closeExitConfirm);
+  el.confirmLeaveBtn.addEventListener("click", leaveMatch);
+  el.confirmBack.addEventListener("click", function(e){ if (e.target === el.confirmBack) closeExitConfirm(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeExitConfirm(); });
 
   function setControlsForMode(){
     var isParty = matchType === "party";
@@ -1882,6 +1932,7 @@
     el.newRoundBtn.style.display = "none";
     setControlsForMode();
     showPanel("game");
+    window.scrollTo(0, 0); // il round nuovo si legge dall'inizio
     updateScoreboard();
 
     if (state.pool.length === 0){
