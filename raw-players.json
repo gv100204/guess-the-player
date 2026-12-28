@@ -6689,6 +6689,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Metz II",
+          "league": null,
+          "leagueRaw": "National 2",
+          "country": null,
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Metz II",
           "league": null,
@@ -13087,6 +13097,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Palermo",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 37,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Palermo",
           "league": null,
@@ -14812,6 +14832,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Independiente Medellin",
+          "league": null,
+          "leagueRaw": "Primera A",
+          "country": null,
+          "apps": 19,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Udinese",
           "league": null,
@@ -15779,6 +15809,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "AZ Alkmaar",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 12,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2006,
           "club": "Racing Club",
@@ -19007,6 +19047,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Panathinaikos",
+          "league": null,
+          "leagueRaw": "Super League 1",
+          "country": null,
+          "apps": 19,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "PAOK",
           "league": null,
@@ -20216,6 +20266,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "HNK Hajduk Split",
+          "league": null,
+          "leagueRaw": "1. HNL",
+          "country": null,
+          "apps": 17,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "HNK Hajduk Split",
@@ -23887,6 +23947,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Dinamo Zagreb",
+          "league": null,
+          "leagueRaw": "HNL",
+          "country": null,
+          "apps": 31,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Dinamo Zagreb",
           "league": null,
@@ -25121,6 +25191,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2006,
+          "club": "Lille",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 36,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2007,
           "club": "Lille",
           "league": null,
@@ -26162,6 +26242,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "FK Partizan",
+          "league": null,
+          "leagueRaw": "Super Liga",
+          "country": null,
+          "apps": 24,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "FK Partizan",
@@ -27211,6 +27301,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "Incheon United",
+          "league": null,
+          "leagueRaw": "K League 1",
+          "country": "South-Korea",
+          "apps": 30,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Leyton Orient",
@@ -30673,6 +30773,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "America de Cali",
+          "league": null,
+          "leagueRaw": "Primera A",
+          "country": null,
+          "apps": 14,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "America de Cali",
@@ -35731,6 +35841,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Monaco",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 30,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Monaco",
@@ -42540,6 +42660,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Colo Colo",
+          "league": null,
+          "leagueRaw": "Primera División",
+          "country": null,
+          "apps": 25,
+          "goals": 8,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Colo Colo",
           "league": null,
@@ -44901,6 +45031,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2023,
+          "club": "Estudiantes L.P.",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": "Argentina",
+          "apps": 5,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Estudiantes L.P.",
           "league": null,
@@ -45575,6 +45715,26 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2024,
+          "club": "NEOM",
+          "league": null,
+          "leagueRaw": "Pro League",
+          "country": "Saudi-Arabia",
+          "apps": 23,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2009,
+          "club": "Ismaily SC",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 12,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Ismaily SC",
@@ -49804,6 +49964,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Tirana",
+          "league": null,
+          "leagueRaw": "Superliga",
+          "country": null,
+          "apps": 28,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Tirana",
           "league": null,
@@ -52532,6 +52702,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "NEC Nijmegen",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 39,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "NEC Nijmegen",
@@ -66958,6 +67138,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Lazio",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 25,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Lazio",
           "league": null,
@@ -72949,6 +73139,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Albinoleffe",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 18,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Prato",
           "league": null,
@@ -75198,6 +75398,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2019,
+          "club": "Vicenza Virtus",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": "Italy",
+          "apps": 19,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Piacenza",
@@ -79864,6 +80074,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Empoli",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 40,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Empoli",
           "league": null,
@@ -81474,6 +81694,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2016,
+          "club": "Venezia",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": "Italy",
+          "apps": 33,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Ascoli",
           "league": null,
@@ -81799,6 +82029,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2016,
+          "club": "Venezia",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": "Italy",
+          "apps": 28,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Mantova",
@@ -82444,6 +82684,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "AS Roma",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 38,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "AS Roma",
@@ -83568,6 +83818,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2017,
+          "club": "Padova",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": "Italy",
+          "apps": 27,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Hellas Verona",
@@ -86800,6 +87060,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "AS Roma",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 36,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "AS Roma",
           "league": null,
@@ -88544,6 +88814,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2018,
+          "club": "Juve Stabia",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": "Italy",
+          "apps": 30,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Rimini",
           "league": null,
@@ -90183,6 +90463,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Atletico Nacional",
+          "league": null,
+          "leagueRaw": "Primera A",
+          "country": null,
+          "apps": 10,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Atletico Nacional",
           "league": null,
@@ -91245,6 +91535,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Sochaux",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 24,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Sochaux",
@@ -98634,6 +98934,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "AS Roma",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 12,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "AS Roma",
           "league": null,
@@ -99347,6 +99657,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Grasshoppers",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": null,
+          "apps": 12,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Grasshoppers",
@@ -101379,6 +101699,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Palermo",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 33,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Palermo",
@@ -103422,6 +103752,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Boca Juniors",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": null,
+          "apps": 22,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Defensor Sporting",
           "league": null,
@@ -104649,6 +104989,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Lausanne",
+          "league": null,
+          "leagueRaw": "Challenge League",
+          "country": null,
+          "apps": 22,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Lausanne",
           "league": null,
@@ -104921,6 +105271,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Cagliari",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 14,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Cagliari",
@@ -110469,6 +110829,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Inter",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 35,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Inter",
           "league": null,
@@ -112193,6 +112563,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2017,
+          "club": "Padova",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": "Italy",
+          "apps": 29,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Udinese",
           "league": null,
@@ -112488,6 +112868,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Juve Stabia",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 34,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Atalanta",
@@ -113547,6 +113937,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Crotone",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 33,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Crotone",
@@ -116560,6 +116960,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2016,
+          "club": "Venezia",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": "Italy",
+          "apps": 34,
+          "goals": 12,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Malaga",
@@ -119906,6 +120316,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "PSV Eindhoven",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 27,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "PSV Eindhoven",
           "league": null,
@@ -120734,6 +121154,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Werder Bremen",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 32,
+          "goals": 15,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Werder Bremen",
@@ -123510,6 +123940,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Triestina",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 24,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Triestina",
           "league": null,
@@ -123775,6 +124215,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Catania",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 37,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Catania",
@@ -124205,6 +124655,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Hellas Verona",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 15,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Hellas Verona",
@@ -125493,6 +125953,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Goias",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 42,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Goias",
@@ -130382,6 +130852,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Atletico Paranaense",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 11,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Atletico Paranaense",
           "league": null,
@@ -130725,6 +131205,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 5,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Stuttgart II",
@@ -131960,6 +132450,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2002,
+          "club": "Villarreal",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 33,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Villarreal",
@@ -136989,6 +137489,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Velez Sarsfield",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": null,
+          "apps": 10,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Velez Sarsfield",
@@ -144343,6 +144853,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2012,
+          "club": "Trapani",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 29,
+          "goals": 19,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "Vigor Lamezia",
           "league": null,
@@ -145390,6 +145910,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Cesena",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 29,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Squadra sconosciuta",
@@ -147741,6 +148271,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2010,
+          "club": "Carpi",
+          "league": null,
+          "leagueRaw": "Serie C",
+          "country": null,
+          "apps": 17,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "Carpi",
           "league": null,
@@ -149805,6 +150345,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Hellas Verona",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 19,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Frosinone",
@@ -154248,6 +154798,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Spezia",
+          "league": null,
+          "leagueRaw": "Serie C",
+          "country": null,
+          "apps": 11,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Spezia",
           "league": null,
@@ -155872,6 +156432,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2013,
+          "club": "Frosinone",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 23,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Sampdoria",
@@ -159925,6 +160495,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2013,
+          "club": "Frosinone",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 31,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Perugia",
@@ -165625,6 +166205,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Empoli",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 8,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Empoli",
           "league": null,
@@ -165979,6 +166569,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Palermo",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 22,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Palermo",
@@ -168245,6 +168845,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Lecce",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 38,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Lecce",
@@ -171078,6 +171688,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Juventus",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 35,
+          "goals": 16,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Juventus",
           "league": null,
@@ -172548,6 +173168,26 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Inter",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 30,
+          "goals": 11,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2002,
+          "club": "Real Madrid",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 24,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Real Madrid",
           "league": null,
@@ -172878,6 +173518,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Parma",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 29,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Parma",
@@ -173352,6 +174002,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Messina",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 34,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Messina",
@@ -174889,6 +175549,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Juventus",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 24,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Juventus",
@@ -176949,6 +177619,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Robur Siena",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 26,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Robur Siena",
@@ -179602,6 +180282,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Juventus",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 27,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Juventus",
           "league": null,
@@ -179801,6 +180491,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Lazio",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 36,
+          "goals": 13,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Lazio",
@@ -180301,6 +181001,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "AS Roma",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 30,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "AS Roma",
@@ -181020,6 +181730,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Inter",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 45,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Inter",
           "league": null,
@@ -181440,6 +182160,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Parma",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 34,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Parma",
@@ -182321,6 +183051,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2013,
+          "club": "Perugia",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 27,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Ascoli",
           "league": null,
@@ -183101,6 +183841,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Chievo",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 35,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Chievo",
@@ -184233,6 +184983,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Brescia",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 31,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Brescia",
           "league": null,
@@ -185341,6 +186101,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Fiorentina",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 28,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Fiorentina",
@@ -189429,6 +190199,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Tokyo Verdy",
+          "league": null,
+          "leagueRaw": "J2 League",
+          "country": null,
+          "apps": 40,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Tokyo Verdy",
           "league": null,
@@ -189626,6 +190406,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Charlton",
+          "league": null,
+          "leagueRaw": "Championship",
+          "country": null,
+          "apps": 35,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Feirense",
@@ -192138,6 +192928,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Bologna",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 19,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Bologna",
           "league": null,
@@ -193283,6 +194083,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Catania",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 25,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Catania",
@@ -194560,6 +195370,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Wanderers",
+          "league": null,
+          "leagueRaw": "Liga AUF",
+          "country": null,
+          "apps": 11,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Wanderers",
@@ -198254,6 +199074,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Freamunde",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 22,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Freamunde",
           "league": null,
@@ -198501,6 +199331,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2005,
+          "club": "Napoli",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 34,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2006,
           "club": "Napoli",
           "league": null,
@@ -198691,6 +199531,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Brescia",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 30,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Brescia",
@@ -201616,6 +202466,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2005,
+          "club": "Napoli",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 40,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2006,
           "club": "Napoli",
           "league": null,
@@ -202722,6 +203582,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Rosenborg",
+          "league": null,
+          "leagueRaw": "Eliteserien",
+          "country": null,
+          "apps": 15,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2007,
           "club": "Reggina",
@@ -203900,6 +204770,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "FC Porto",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 36,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Barcelona",
           "league": null,
@@ -204437,6 +205317,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Banfield",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": null,
+          "apps": 14,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Banfield",
@@ -211813,6 +212703,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Veracruz",
+          "league": null,
+          "leagueRaw": "Liga de Expansión MX",
+          "country": null,
+          "apps": 32,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Veracruz",
           "league": null,
@@ -212698,6 +213598,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "FC Porto",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 29,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "FC Porto",
           "league": null,
@@ -213135,6 +214045,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Twente",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Twente",
@@ -223155,6 +224075,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Penarol",
+          "league": null,
+          "leagueRaw": "Liga AUF",
+          "country": null,
+          "apps": 19,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Penarol",
           "league": null,
@@ -227010,6 +227940,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2006,
+          "club": "Arsenal",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 10,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2007,
           "club": "Arsenal",
@@ -238273,6 +239213,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Malmo FF",
+          "league": null,
+          "leagueRaw": "Allsvenskan",
+          "country": null,
+          "apps": 21,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Malmo FF",
           "league": null,
@@ -240024,6 +240974,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Novara",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 26,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Novara",
           "league": null,
@@ -240898,6 +241858,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2002,
+          "club": "Manchester United",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 38,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Manchester United",
@@ -243524,6 +244494,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Belenenses",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 16,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Belenenses",
@@ -252348,6 +253328,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2006,
+          "club": "MSV Duisburg",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 11,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2007,
           "club": "MSV Duisburg",
           "league": null,
@@ -258254,6 +259244,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Ascoli",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 22,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Ascoli",
           "league": null,
@@ -260225,6 +261225,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Olimpija Ljubljana",
+          "league": null,
+          "leagueRaw": "1. SNL",
+          "country": null,
+          "apps": 19,
+          "goals": 11,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Olimpija Ljubljana",
@@ -265262,6 +266272,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2005,
+          "club": "Ferro Carril Oeste",
+          "league": null,
+          "leagueRaw": "Primera Nacional",
+          "country": null,
+          "apps": 31,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2006,
           "club": "Sevilla Atletico",
@@ -270757,6 +271777,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Iraty",
+          "league": null,
+          "leagueRaw": "Serie D",
+          "country": null,
+          "apps": 19,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Iraty",
           "league": null,
@@ -275797,6 +276827,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2011,
+          "club": "Ternana",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 32,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Squadra sconosciuta",
@@ -288259,6 +289299,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Estac Troyes",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 19,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Estac Troyes",
           "league": null,
@@ -290526,6 +291576,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2005,
+          "club": "Gremio",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 31,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2006,
           "club": "Gremio",
@@ -304920,6 +305980,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Auxerre",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 44,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Auxerre",
           "league": null,
@@ -307242,6 +308312,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2005,
+          "club": "Atletico Nacional",
+          "league": null,
+          "leagueRaw": "Primera A",
+          "country": null,
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2006,
           "club": "Atletico Nacional",
@@ -315480,6 +316560,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Lille",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 16,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Lille",
           "league": null,
@@ -322388,6 +323478,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2023,
+          "club": "Huracan",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": "Argentina",
+          "apps": 12,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2013,
           "club": "Atletico DE Rafaela",
@@ -331199,6 +332299,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Crystal Palace",
+          "league": null,
+          "leagueRaw": "Championship",
+          "country": null,
+          "apps": 13,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Crystal Palace",
           "league": null,
@@ -331461,6 +332571,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Zenit",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 7,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2002,
           "club": "AS Trencin",
@@ -357951,6 +359071,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2017,
+          "club": "Gozzano",
+          "league": null,
+          "leagueRaw": "Serie C - Girone C",
+          "country": "Italy",
+          "apps": 18,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2018,
           "club": "Gozzano",
           "league": null,
@@ -369818,6 +370948,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2015,
+          "club": "Manchester United",
+          "league": "pl",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 14,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2016,
           "club": "Manchester United",
           "league": "pl",
@@ -381647,6 +382787,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Feyenoord",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 11,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Feyenoord",
@@ -414474,6 +415624,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2017,
+          "club": "Basconia",
+          "league": null,
+          "leagueRaw": "Tercera División RFEF",
+          "country": null,
+          "apps": 28,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2018,
           "club": "Athletic Club II",
@@ -453432,6 +454592,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2023,
+          "club": "Velez Sarsfield",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": "Argentina",
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2024,
           "club": "Velez Sarsfield",
           "league": null,
@@ -461391,6 +462561,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2001,
+          "club": "Chelsea",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 23,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2002,
           "club": "Chelsea",
           "league": null,
@@ -465426,6 +466606,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2002,
+          "club": "Aston Villa",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 36,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Aston Villa",
@@ -470461,6 +471651,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2002,
+          "club": "Manchester City",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 7,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Manchester City",
           "league": null,
@@ -471253,6 +472453,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2002,
+          "club": "Arsenal",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 26,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Arsenal",
@@ -476249,6 +477459,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Hamburger SV",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 34,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Manchester City",
           "league": null,
@@ -476893,6 +478113,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Werder Bremen",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 23,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Portsmouth",
@@ -477640,6 +478870,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Leeds",
+          "league": null,
+          "leagueRaw": "Championship",
+          "country": null,
+          "apps": 7,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Southampton",
           "league": null,
@@ -477927,6 +479167,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2002,
+          "club": "Newcastle",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 23,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Newcastle",
@@ -485020,6 +486270,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2006,
+          "club": "Sedan",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 12,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Saint Etienne",
           "league": null,
@@ -489750,6 +491010,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Manchester United",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 9,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Manchester United",
           "league": null,
@@ -492081,6 +493351,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Sunderland",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 14,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Sunderland",
@@ -498136,6 +499416,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Auxerre",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 5,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Arsenal",
           "league": null,
@@ -498493,6 +499783,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2002,
+          "club": "Racing Santander",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 31,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Racing Santander",
           "league": null,
@@ -498690,6 +499990,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Brondby",
+          "league": null,
+          "leagueRaw": "Superliga",
+          "country": null,
+          "apps": 26,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Liverpool",
@@ -506951,6 +508261,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Lens",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 33,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Lens",
           "league": null,
@@ -510548,6 +511868,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Saint Etienne",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 35,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Saint Etienne",
@@ -516913,6 +518243,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Rosenborg",
+          "league": null,
+          "leagueRaw": "Eliteserien",
+          "country": null,
+          "apps": 5,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Rosenborg",
           "league": null,
@@ -517669,6 +519009,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Cardiff",
+          "league": null,
+          "leagueRaw": "Championship",
+          "country": null,
+          "apps": 29,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Cardiff",
@@ -518887,6 +520237,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Auxerre",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 29,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Auxerre",
@@ -520766,6 +522126,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "BSC Young Boys",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": null,
+          "apps": 14,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "AZ Alkmaar",
@@ -525243,6 +526613,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "PSV Eindhoven",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 30,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "PSV Eindhoven",
           "league": null,
@@ -525611,6 +526991,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Marseille",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 42,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Marseille",
@@ -535251,6 +536641,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "FC Copenhagen",
+          "league": null,
+          "leagueRaw": "Superliga",
+          "country": null,
+          "apps": 40,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "FC Copenhagen",
           "league": null,
@@ -538340,6 +539740,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2002,
+          "club": "Espanyol",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 37,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Espanyol",
@@ -551541,6 +552951,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Lokomotiv",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 44,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Lokomotiv",
           "league": null,
@@ -552100,6 +553520,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Sochaux",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 27,
+          "goals": 12,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Sochaux",
           "league": null,
@@ -552235,6 +553665,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2006,
+          "club": "Vitória SC",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 29,
+          "goals": 12,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2007,
           "club": "Vitória SC",
@@ -552819,6 +554259,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2000,
+          "club": "Yverdon Sport",
+          "league": null,
+          "leagueRaw": "Challenge League",
+          "country": null,
+          "apps": 34,
+          "goals": 9,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2001,
           "club": "Yverdon Sport",
           "league": null,
@@ -553315,6 +554765,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Saint Etienne",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 37,
+          "goals": 11,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Saint Etienne",
@@ -553976,6 +555436,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Ajax",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 33,
+          "goals": 17,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Club Nacional",
@@ -555013,6 +556483,26 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Tours",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 33,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2004,
+          "club": "Guingamp",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 11,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Guingamp",
           "league": null,
@@ -555352,6 +556842,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Lyon",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 15,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Lyon",
@@ -557384,6 +558884,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Creteil",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 35,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Creteil",
@@ -561052,6 +562562,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Wycombe",
+          "league": null,
+          "leagueRaw": "League One",
+          "country": null,
+          "apps": 39,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Wycombe",
@@ -566897,6 +568417,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Club Brugge KV",
+          "league": null,
+          "leagueRaw": "First Division A",
+          "country": null,
+          "apps": 10,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Beira-Mar",
@@ -573691,6 +575221,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "FK Partizan",
+          "league": null,
+          "leagueRaw": "Super Liga",
+          "country": null,
+          "apps": 21,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "FK Partizan",
           "league": null,
@@ -573905,6 +575445,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Lincoln",
+          "league": null,
+          "leagueRaw": "League Two",
+          "country": null,
+          "apps": 35,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Lincoln",
@@ -586967,6 +588517,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Lille",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 13,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Lille",
           "league": null,
@@ -587583,6 +589143,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Sporting CP",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 26,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Sporting CP",
@@ -589585,6 +591155,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Ajax",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 34,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Ajax",
@@ -596692,6 +598272,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Rennes",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 14,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Rennes",
           "league": null,
@@ -600097,6 +601687,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Sheffield Utd",
+          "league": null,
+          "leagueRaw": "Championship",
+          "country": null,
+          "apps": 29,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Scunthorpe",
@@ -607613,6 +609213,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "PEC Zwolle",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": null,
+          "apps": 14,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "PEC Zwolle",
           "league": null,
@@ -608681,6 +610291,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "FC Basel 1893",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": null,
+          "apps": 16,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2001,
           "club": "Grasshoppers",
@@ -609758,6 +611378,26 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Dinamo Zagreb",
+          "league": null,
+          "leagueRaw": "HNL",
+          "country": null,
+          "apps": 23,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2006,
+          "club": "Inter Zapresic",
+          "league": null,
+          "leagueRaw": "HNL",
+          "country": null,
+          "apps": 21,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Dinamo Zagreb",
@@ -612794,6 +614434,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Aris Thessalonikis",
+          "league": null,
+          "leagueRaw": "Super League",
+          "country": null,
+          "apps": 24,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Aris Thessalonikis",
@@ -620226,6 +621876,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Feyenoord",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 11,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Feyenoord",
           "league": null,
@@ -623643,6 +625303,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Sparta Praha",
+          "league": null,
+          "leagueRaw": "Czech Liga",
+          "country": null,
+          "apps": 16,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Sparta Praha",
           "league": null,
@@ -626415,6 +628085,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Olimpia",
+          "league": null,
+          "leagueRaw": "Division Profesional",
+          "country": null,
+          "apps": 12,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Olimpia",
           "league": null,
@@ -627793,6 +629473,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Cardiff",
+          "league": null,
+          "leagueRaw": "Championship",
+          "country": null,
+          "apps": 28,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Cardiff",
@@ -636618,6 +638308,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Ajax",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 22,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Ajax",
           "league": null,
@@ -645163,6 +646863,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Jeonnam Dragons",
+          "league": null,
+          "leagueRaw": "K League 1",
+          "country": null,
+          "apps": 20,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Jeonnam Dragons",
           "league": null,
@@ -646027,6 +647737,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2000,
+          "club": "Slask Wroclaw",
+          "league": null,
+          "leagueRaw": "Ekstraklasa",
+          "country": null,
+          "apps": 25,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2001,
           "club": "Slask Wroclaw",
@@ -652729,6 +654449,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2023,
+          "club": "River Plate",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": "Argentina",
+          "apps": 11,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "River Plate",
           "league": null,
@@ -657722,6 +659452,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Standard Liege",
+          "league": null,
+          "leagueRaw": "First Division A",
+          "country": null,
+          "apps": 32,
+          "goals": 15,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2006,
           "club": "Anderlecht",
           "league": null,
@@ -659471,6 +661211,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Walsall",
+          "league": null,
+          "leagueRaw": "League One",
+          "country": null,
+          "apps": 36,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Walsall",
@@ -668364,6 +670114,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Granada CF",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 26,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Granada CF",
           "league": null,
@@ -669440,6 +671200,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "PSV Eindhoven",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 9,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "PSV Eindhoven",
@@ -671607,6 +673377,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Grenoble",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 29,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Grenoble",
@@ -685821,6 +687601,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Real Madrid II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 25,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Real Madrid II",
           "league": null,
@@ -686992,6 +688782,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "hodd",
+          "league": null,
+          "leagueRaw": "1. Division",
+          "country": null,
+          "apps": 10,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Lyn",
@@ -694137,6 +695937,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "FC Copenhagen",
+          "league": null,
+          "leagueRaw": "Superliga",
+          "country": null,
+          "apps": 13,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "FC Copenhagen",
           "league": null,
@@ -700760,6 +702570,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Eendracht Aalst",
+          "league": null,
+          "leagueRaw": "Second Amateur Division",
+          "country": null,
+          "apps": 22,
+          "goals": 9,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Eendracht Aalst",
@@ -746112,6 +747932,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Cadiz",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 35,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2007,
           "club": "Espanyol",
           "league": null,
@@ -760847,6 +762677,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Nancy II",
+          "league": null,
+          "leagueRaw": "National 2",
+          "country": null,
+          "apps": 7,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Nancy II",
           "league": null,
@@ -775363,6 +777203,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2019,
+          "club": "River Plate",
+          "league": null,
+          "leagueRaw": "CONMEBOL Libertadores",
+          "country": "World",
+          "apps": 39,
+          "goals": 10,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2020,
           "club": "Defensa Y Justicia",
@@ -836921,6 +838771,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2002,
+          "club": "Zaragoza",
+          "league": null,
+          "leagueRaw": "Primera División",
+          "country": null,
+          "apps": 25,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Zaragoza",
           "league": null,
@@ -839535,6 +841395,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2006,
+          "club": "Almeria",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 35,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Squadra sconosciuta",
@@ -843502,6 +845372,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2002,
+          "club": "Osasuna",
+          "league": null,
+          "leagueRaw": "Primera División",
+          "country": null,
+          "apps": 36,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Osasuna",
           "league": null,
@@ -845169,6 +847049,36 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2018,
+          "club": "Intercity",
+          "league": null,
+          "leagueRaw": "Tercera División RFEF - Group 18",
+          "country": "Spain",
+          "apps": 41,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2006,
+          "club": "Real Murcia",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 36,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2002,
+          "club": "Albacete",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 24,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Albacete",
           "league": null,
@@ -845347,6 +847257,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2002,
+          "club": "Real Madrid",
+          "league": null,
+          "leagueRaw": "Primera División",
+          "country": null,
+          "apps": 10,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2003,
           "club": "Real Madrid",
@@ -847320,6 +849240,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Valencia",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 8,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Valencia",
@@ -856044,6 +857974,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Valladolid",
+          "league": null,
+          "leagueRaw": "La Liga",
+          "country": null,
+          "apps": 32,
+          "goals": 14,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Athletic Club",
           "league": null,
@@ -858094,6 +860034,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Real Madrid II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 44,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Real Madrid II",
@@ -860471,6 +862421,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Castellón",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 29,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Mallorca",
           "league": null,
@@ -861061,6 +863021,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "SC Braga",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 32,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Mallorca",
@@ -865636,6 +867606,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Real Sociedad",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 15,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Real Sociedad",
           "league": null,
@@ -866919,6 +868899,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Club Nacional",
+          "league": null,
+          "leagueRaw": "Liga AUF",
+          "country": null,
+          "apps": 44,
+          "goals": 15,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Club Nacional",
@@ -869691,6 +871681,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "FC Porto",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 15,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "FC Porto",
           "league": null,
@@ -870909,6 +872909,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Rosario Central",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": null,
+          "apps": 32,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Rosario Central",
           "league": null,
@@ -871270,6 +873280,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Atletico-MG",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Atletico-MG",
@@ -873834,6 +875854,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Las Palmas",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 23,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Las Palmas",
@@ -879129,6 +881159,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Almeria",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 25,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Almeria",
           "league": null,
@@ -883418,6 +885458,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2013,
+          "club": "Eldense",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 46,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Ceuta",
           "league": null,
@@ -885676,6 +887726,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2022,
+          "club": "Amorebieta",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 27,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Athletic Club",
           "league": null,
@@ -885897,6 +887957,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "AZ Alkmaar",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 19,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "AZ Alkmaar",
@@ -887462,6 +889532,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Villarreal II",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 32,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Villarreal II",
@@ -895493,6 +897573,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2016,
+          "club": "Albacete",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 34,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "Getafe",
           "league": "laliga",
@@ -895680,6 +897770,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "Alcorcon",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 36,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Real Madrid",
@@ -901655,6 +903755,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Barcelona B",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 29,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Barcelona B",
@@ -908298,6 +910408,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Coritiba",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 10,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2006,
           "club": "Nueva Chicago",
           "league": null,
@@ -910757,6 +912877,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Atlético Madrid II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 25,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Atlético Madrid II",
           "league": null,
@@ -911277,6 +913407,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2012,
+          "club": "Alaves",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 33,
+          "goals": 13,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Real Sociedad",
@@ -912040,6 +914180,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Mallorca II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 30,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Mallorca II",
@@ -913248,6 +915398,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Olhanense",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 28,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Olhanense",
@@ -916374,6 +918534,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Palmeiras",
+          "league": null,
+          "leagueRaw": "Paulista A1",
+          "country": null,
+          "apps": 12,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Palmeiras",
           "league": null,
@@ -919334,6 +921504,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Real Sociedad II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 24,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Real Sociedad II",
           "league": null,
@@ -920386,6 +922566,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Granada CF",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 26,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Elche",
           "league": null,
@@ -920541,6 +922731,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Ceuta",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 35,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Ceuta",
@@ -921608,6 +923808,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2023,
+          "club": "Belgrano Cordoba",
+          "league": null,
+          "leagueRaw": "CONMEBOL Sudamericana",
+          "country": "World",
+          "apps": 18,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Arsenal Sarandi",
@@ -923237,6 +925447,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2019,
+          "club": "Nacional",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 23,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Nacional",
           "league": null,
@@ -923808,6 +926028,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "Eldense",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 31,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Real Betis",
@@ -925379,6 +927609,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2011,
+          "club": "Espanyol II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 21,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2012,
           "club": "Espanyol II",
           "league": null,
@@ -925940,6 +928180,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Huesca",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 36,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Huesca",
@@ -927032,6 +929282,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Defensor Sporting",
+          "league": null,
+          "leagueRaw": "CONMEBOL Sudamericana",
+          "country": null,
+          "apps": 11,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Defensor Sporting",
@@ -930952,6 +933212,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Salamanca UDS",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 8,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Salamanca UDS",
           "league": null,
@@ -933234,6 +935504,26 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Granada CF",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 38,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2007,
+          "club": "Albacete",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 31,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Albacete",
           "league": null,
@@ -933341,6 +935631,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2016,
+          "club": "Lorca",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 27,
+          "goals": 8,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Osasuna",
@@ -937951,6 +940251,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Dinamo Zagreb",
+          "league": null,
+          "leagueRaw": "1. HNL",
+          "country": null,
+          "apps": 21,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Dinamo Zagreb",
           "league": null,
@@ -939812,6 +942122,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Hertha BSC II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 6,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Hertha BSC II",
@@ -942291,6 +944611,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2012,
+          "club": "Granada II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 37,
+          "goals": 14,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "CP Ejido",
           "league": null,
@@ -942720,6 +945050,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Waalwijk",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 31,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Waalwijk",
@@ -943616,6 +945956,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Real Zaragoza II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 22,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Real Zaragoza II",
@@ -945303,6 +947653,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Osasuna II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 28,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Osasuna II",
           "league": null,
@@ -946899,6 +949259,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Badalona",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 18,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Badalona",
@@ -961598,6 +963968,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2022,
+          "club": "Eldense",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 33,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "Villarreal II",
           "league": null,
@@ -962716,6 +965096,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Shakhtar Donetsk",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 30,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2003,
           "club": "Dinamo Bucuresti",
           "league": null,
@@ -962966,6 +965356,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Salamanca UDS",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 35,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Salamanca UDS",
@@ -966061,6 +968461,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Gent",
+          "league": null,
+          "leagueRaw": "First Division A",
+          "country": null,
+          "apps": 15,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2006,
           "club": "Caracas FC",
@@ -970810,6 +973220,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Academica",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 12,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Trofense",
           "league": null,
@@ -972321,6 +974741,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2020,
+          "club": "Burgos",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 22,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Las Palmas",
@@ -974214,6 +976644,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Treviso",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": null,
+          "apps": 22,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Treviso",
@@ -977759,6 +980199,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2011,
+          "club": "Levante II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 39,
+          "goals": 14,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2012,
           "club": "Levante II",
           "league": null,
@@ -980097,6 +982547,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2021,
+          "club": "Al Wehda Club",
+          "league": null,
+          "leagueRaw": "Pro League",
+          "country": "Saudi-Arabia",
+          "apps": 17,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2006,
           "club": "Servette FC",
           "league": null,
@@ -980383,6 +982843,26 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2019,
+          "club": "UD Logroñés",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 19,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2012,
+          "club": "Eibar",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 34,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2013,
           "club": "Eibar",
@@ -981291,6 +983771,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Strasbourg",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 39,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Strasbourg",
@@ -995427,6 +997917,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Athletic Club II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 23,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Athletic Club II",
           "league": null,
@@ -997897,6 +1000397,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2016,
+          "club": "Atlético Madrid II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 29,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2017,
           "club": "Atlético Madrid II",
@@ -1002822,6 +1005332,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2016,
+          "club": "Atlético Madrid II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 15,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2017,
           "club": "Atlético Madrid II",
           "league": null,
@@ -1004055,6 +1006575,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Oita Trinita",
+          "league": null,
+          "leagueRaw": "J1 League",
+          "country": null,
+          "apps": 8,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Oita Trinita",
@@ -1025714,6 +1028244,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Alcorcon",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": null,
+          "apps": 32,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Alcorcon",
           "league": null,
@@ -1035889,6 +1038429,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2023,
+          "club": "Malaga",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 16,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2014,
           "club": "Real Sociedad II",
           "league": null,
@@ -1037252,6 +1039802,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2023,
+          "club": "Gimnasia L.P.",
+          "league": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": "Argentina",
+          "apps": 14,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Ferro Carril Oeste",
@@ -1040720,6 +1043280,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2015,
+          "club": "Córdoba II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 34,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2016,
           "club": "Córdoba II",
           "league": null,
@@ -1041108,6 +1043678,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Zamora",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 36,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Zamora",
@@ -1043716,6 +1046296,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "FK Partizan",
+          "league": null,
+          "leagueRaw": "Super Liga",
+          "country": null,
+          "apps": 27,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "FK Partizan",
           "league": null,
@@ -1045342,6 +1047932,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "NAC Breda",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": "Netherlands",
+          "apps": 31,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "NAC Breda",
@@ -1048045,6 +1050645,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2023,
+          "club": "Deportivo La Coruna",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 24,
+          "goals": 11,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2017,
           "club": "Osasuna II",
           "league": null,
@@ -1049800,6 +1052410,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "Alcorcon",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 36,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2018,
           "club": "Deportivo La Coruña II",
@@ -1062212,6 +1064832,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2017,
+          "club": "Málaga II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 12,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2018,
           "club": "Málaga II",
           "league": null,
@@ -1064268,6 +1066898,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2011,
+          "club": "Levante II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 10,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2012,
           "club": "Levante II",
@@ -1091328,6 +1093968,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2017,
+          "club": "San Juan",
+          "league": null,
+          "leagueRaw": "Tercera División RFEF",
+          "country": null,
+          "apps": 36,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2018,
           "club": "San Juan",
           "league": null,
@@ -1102531,6 +1105181,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2016,
+          "club": "Las Palmas II",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 32,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2017,
           "club": "Las Palmas II",
           "league": null,
@@ -1103812,6 +1106472,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "Racing Ferrol",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 38,
+          "goals": 8,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2017,
           "club": "Real Zaragoza II",
@@ -1111190,6 +1113860,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2017,
+          "club": "Málaga II",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 27,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2018,
           "club": "Squadra sconosciuta",
           "league": null,
@@ -1113122,6 +1115802,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2015,
+          "club": "SS Reyes",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 30,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2016,
           "club": "SS Reyes",
@@ -1115793,6 +1118483,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2025,
+          "club": "Osasuna II",
+          "league": null,
+          "leagueRaw": null,
+          "country": null,
+          "apps": 30,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2021,
           "club": "Athletic Club II",
@@ -1119678,6 +1122378,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "Amorebieta",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 33,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2017,
           "club": "FC Urartu",
@@ -1127930,6 +1130640,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Juventude",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 24,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Werder Bremen",
           "league": null,
@@ -1129715,6 +1132435,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Eintracht Frankfurt",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 34,
+          "goals": 9,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Eintracht Frankfurt",
           "league": null,
@@ -1129920,6 +1132650,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "FC Schalke 04",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 19,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2006,
           "club": "FC Schalke 04",
@@ -1137830,6 +1140570,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "VfB Stuttgart",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 29,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "VfB Stuttgart",
           "league": null,
@@ -1138119,6 +1140869,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "FSV Mainz 05",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 27,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "FSV Mainz 05",
           "league": null,
@@ -1138287,6 +1141047,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Borussia Mönchengladbach",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 18,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Borussia Mönchengladbach",
@@ -1142938,6 +1145708,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2016,
+          "club": "KFC Uerdingen 05",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 7,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Hamburger SV",
           "league": null,
@@ -1146948,6 +1149728,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "SV Darmstadt 98",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 14,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "SV Darmstadt 98",
           "league": null,
@@ -1148499,6 +1151289,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "SpVgg Greuther Fürth",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 26,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "SpVgg Greuther Fürth",
           "league": null,
@@ -1149208,6 +1152008,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Strasbourg",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 20,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Strasbourg",
@@ -1153456,6 +1156266,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "VfB Oldenburg",
+          "league": null,
+          "leagueRaw": "Regionalliga - Relegation Round",
+          "country": "Germany",
+          "apps": 20,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Werder Bremen II",
@@ -1159350,6 +1162170,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Dinamo Minsk",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 35,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Dinamo Minsk",
           "league": null,
@@ -1159767,6 +1162597,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Sao Paulo",
+          "league": null,
+          "leagueRaw": "Serie A",
+          "country": null,
+          "apps": 10,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Le Mans",
@@ -1163878,6 +1166718,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "PSV Eindhoven",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 28,
+          "goals": 8,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "PSV Eindhoven",
           "league": null,
@@ -1166265,6 +1169115,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Lille",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 11,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Charleroi",
@@ -1169355,6 +1172215,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "SC Freiburg",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 15,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "SC Freiburg",
           "league": null,
@@ -1169587,6 +1172457,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Bayern München II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": null,
+          "apps": 24,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Bayern München II",
@@ -1176280,6 +1179160,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Rot Weiss Ahlen",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 16,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Rot Weiss Ahlen",
           "league": null,
@@ -1179003,6 +1181893,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Groningen",
+          "league": null,
+          "leagueRaw": "Eredivisie",
+          "country": null,
+          "apps": 21,
+          "goals": 10,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "IFK Goteborg",
           "league": null,
@@ -1180022,6 +1182922,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Bochum II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 11,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Bochum II",
@@ -1186266,6 +1189176,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Rennes",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 20,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Rennes",
           "league": null,
@@ -1187163,6 +1190083,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Teplice",
+          "league": null,
+          "leagueRaw": "Czech Liga",
+          "country": null,
+          "apps": 37,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Teplice",
@@ -1192940,6 +1195870,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Stuttgart II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": null,
+          "apps": 43,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Stuttgart II",
           "league": null,
@@ -1197311,6 +1200251,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Panionios",
+          "league": null,
+          "leagueRaw": "Super League 1",
+          "country": null,
+          "apps": 22,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2006,
           "club": "AOK Kerkyra",
           "league": null,
@@ -1197930,6 +1200880,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Valerenga",
+          "league": null,
+          "leagueRaw": "Eliteserien",
+          "country": null,
+          "apps": 23,
+          "goals": 9,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Valerenga",
           "league": null,
@@ -1198480,6 +1201440,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Alemannia Aachen",
+          "league": null,
+          "leagueRaw": "2. Bundesliga",
+          "country": null,
+          "apps": 13,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Alemannia Aachen",
@@ -1210321,6 +1213291,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Nacional",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 6,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Nacional",
           "league": null,
@@ -1214218,6 +1217198,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Helmond Sport",
+          "league": null,
+          "leagueRaw": "Eerste Divisie",
+          "country": null,
+          "apps": 14,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Helmond Sport",
           "league": null,
@@ -1215230,6 +1218220,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2013,
+          "club": "Henan Jianye",
+          "league": null,
+          "leagueRaw": "CSL",
+          "country": null,
+          "apps": 29,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2004,
           "club": "Groningen",
@@ -1218955,6 +1221955,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "NK Zagreb",
+          "league": null,
+          "leagueRaw": "HNL",
+          "country": null,
+          "apps": 8,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "NK Zagreb",
           "league": null,
@@ -1221418,6 +1224428,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "SpVgg Unterhaching",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": null,
+          "apps": 33,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "SpVgg Unterhaching",
           "league": null,
@@ -1223867,6 +1226887,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Hamburger SV II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 7,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Hamburger SV II",
@@ -1229136,6 +1232166,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Eintracht Braunschweig",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": null,
+          "apps": 7,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Eintracht Braunschweig",
           "league": null,
@@ -1232979,6 +1236019,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "FSV Mainz 05 II",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 8,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "FSV Mainz 05 II",
           "league": null,
@@ -1235722,6 +1238772,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Sparta Praha",
+          "league": null,
+          "leagueRaw": "Czech Liga",
+          "country": null,
+          "apps": 12,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Sparta Praha",
@@ -1246034,6 +1249094,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2003,
+          "club": "Ružomberok",
+          "league": null,
+          "leagueRaw": "Super Liga",
+          "country": null,
+          "apps": 14,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2004,
           "club": "Ružomberok",
           "league": null,
@@ -1251470,6 +1254540,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Werder Bremen II",
+          "league": null,
+          "leagueRaw": "3. Liga",
+          "country": null,
+          "apps": 12,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Werder Bremen II",
@@ -1258579,6 +1261659,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "SC Wiener Neustadt",
+          "league": null,
+          "leagueRaw": "Bundesliga",
+          "country": null,
+          "apps": 26,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "SC Wiener Neustadt",
@@ -1272951,6 +1276041,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2014,
+          "club": "Internacional",
+          "league": null,
+          "leagueRaw": "Gaúcho 1",
+          "country": null,
+          "apps": 14,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2015,
           "club": "Internacional",
@@ -1289215,6 +1292315,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2010,
+          "club": "Waldhof Mannheim",
+          "league": null,
+          "leagueRaw": "Regionalliga",
+          "country": null,
+          "apps": 25,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "Waldhof Mannheim",
           "league": null,
@@ -1294461,6 +1297571,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Excelsior Virton",
+          "league": null,
+          "leagueRaw": "Second Amateur Division",
+          "country": null,
+          "apps": 21,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Excelsior Virton",
@@ -1306203,6 +1309323,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Paris FC",
+          "league": null,
+          "leagueRaw": "National 1",
+          "country": null,
+          "apps": 36,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Paris FC",
@@ -1334953,6 +1338083,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2014,
+          "club": "Racing FC Union Luxembourg",
+          "league": null,
+          "leagueRaw": "National Division",
+          "country": null,
+          "apps": 15,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2015,
           "club": "Racing FC Union Luxembourg",
           "league": null,
@@ -1353390,6 +1356530,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Nice",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 26,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Nice",
           "league": null,
@@ -1354119,6 +1357269,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2005,
+          "club": "Le Mans",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 13,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2006,
           "club": "Le Mans",
           "league": null,
@@ -1354379,6 +1357539,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Toulouse",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Toulouse",
@@ -1355676,6 +1358846,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Lens",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 45,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2001,
           "club": "Servette FC",
@@ -1361804,6 +1364984,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Toulouse",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 39,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Toulouse",
           "league": null,
@@ -1362922,6 +1366112,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Auxerre",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 43,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Auxerre",
           "league": null,
@@ -1363758,6 +1366958,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Monaco",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 40,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Monaco",
           "league": null,
@@ -1364475,6 +1367685,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Metz",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 19,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Metz",
@@ -1369344,6 +1372564,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Ajaccio",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 44,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Ajaccio",
           "league": null,
@@ -1371074,6 +1374304,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Libourne",
+          "league": null,
+          "leagueRaw": "National 1",
+          "country": null,
+          "apps": 24,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Libourne",
           "league": null,
@@ -1371549,6 +1374789,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Chateauroux",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 14,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Chateauroux",
           "league": null,
@@ -1371743,6 +1374993,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2012,
+          "club": "Metz",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 34,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2006,
           "club": "Auxerre",
@@ -1373449,6 +1376709,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Tours",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 31,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Tours",
           "league": null,
@@ -1374202,6 +1377472,26 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Dynamo Kyiv",
+          "league": null,
+          "leagueRaw": "Premier League",
+          "country": null,
+          "apps": 20,
+          "goals": 15,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2005,
+          "club": "Le Mans",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": null,
+          "apps": 38,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2006,
           "club": "Le Mans",
           "league": null,
@@ -1374497,6 +1377787,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Amiens",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 14,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Amiens",
@@ -1376834,6 +1380134,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Valenciennes",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 32,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Valenciennes",
           "league": null,
@@ -1377437,6 +1380747,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Bastia",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Bastia",
@@ -1380414,6 +1383734,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Ajaccio",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 9,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Ajaccio",
           "league": null,
@@ -1381646,6 +1384976,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Caen",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 26,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Caen",
@@ -1383628,6 +1386968,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Istres",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 33,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Istres",
           "league": null,
@@ -1385567,6 +1388917,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2004,
+          "club": "Istres",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 26,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2005,
           "club": "Istres",
           "league": null,
@@ -1386411,6 +1389771,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2004,
+          "club": "Standard Liege",
+          "league": null,
+          "leagueRaw": "Pro League",
+          "country": null,
+          "apps": 34,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Standard Liege",
@@ -1390159,6 +1393529,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2013,
+          "club": "Gazelec FC Ajaccio",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 32,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Saint Etienne",
@@ -1397430,6 +1400810,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2006,
+          "club": "Boulogne",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 36,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2007,
           "club": "Boulogne",
           "league": null,
@@ -1397589,6 +1400979,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2006,
+          "club": "Clermont Foot",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 30,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Lorient",
@@ -1398317,6 +1401717,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Guingamp",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 35,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Boulogne",
@@ -1401737,6 +1405147,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Tours",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 34,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Laval",
@@ -1405186,6 +1408606,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2015,
+          "club": "Amiens",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 25,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Guingamp",
@@ -1411415,6 +1414845,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2012,
+          "club": "Metz",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 28,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Caen",
           "league": null,
@@ -1411711,6 +1415151,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2006,
+          "club": "Clermont Foot",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 31,
+          "goals": 11,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2005,
           "club": "Caen",
@@ -1416456,6 +1419906,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Free State Stars",
+          "league": null,
+          "leagueRaw": "PSL",
+          "country": null,
+          "apps": 26,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Free State Stars",
           "league": null,
@@ -1417143,6 +1420603,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Montpellier",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 5,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Montpellier",
@@ -1418749,6 +1422219,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Evian TG",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 29,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Evian TG",
           "league": null,
@@ -1419189,6 +1422669,26 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2016,
+          "club": "Chateauroux",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 22,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
+          "season": 2009,
+          "club": "Evian TG",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 20,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Evian TG",
@@ -1424801,6 +1428301,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Deportivo Tachira FC",
+          "league": null,
+          "leagueRaw": "CONMEBOL Libertadores",
+          "country": null,
+          "apps": 24,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Deportivo Tachira FC",
           "league": null,
@@ -1427177,6 +1430687,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "FK Crvena Zvezda",
+          "league": null,
+          "leagueRaw": "Super Liga",
+          "country": null,
+          "apps": 40,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "FK Crvena Zvezda",
           "league": null,
@@ -1428595,6 +1432115,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2014,
+          "club": "Paris FC",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 29,
+          "goals": 13,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Stade Brestois 29",
           "league": null,
@@ -1429185,6 +1432715,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Pescara",
+          "league": null,
+          "leagueRaw": "Serie C",
+          "country": null,
+          "apps": 8,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Pescara",
@@ -1432383,6 +1435923,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Ajaccio",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 35,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Ajaccio",
           "league": null,
@@ -1433363,6 +1436913,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Chateauroux",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": null,
+          "apps": 37,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Chateauroux",
@@ -1439437,6 +1442997,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Gueugnon",
+          "league": null,
+          "leagueRaw": "National 1",
+          "country": null,
+          "apps": 27,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Gueugnon",
           "league": null,
@@ -1441808,6 +1445378,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Bastia",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 31,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Bastia",
@@ -1445029,6 +1448609,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Caracas FC",
+          "league": null,
+          "leagueRaw": "Primera División",
+          "country": null,
+          "apps": 18,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Caracas FC",
@@ -1468034,6 +1471624,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Llaneros de Guanare",
+          "league": null,
+          "leagueRaw": "Primera División",
+          "country": null,
+          "apps": 25,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Llaneros de Guanare",
           "league": null,
@@ -1472719,6 +1476319,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Epinal",
+          "league": null,
+          "leagueRaw": "National 2",
+          "country": null,
+          "apps": 7,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Epinal",
           "league": null,
@@ -1476029,6 +1479639,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Gazelec FC Ajaccio",
+          "league": null,
+          "leagueRaw": "National 2",
+          "country": null,
+          "apps": 25,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Gazelec FC Ajaccio",
@@ -1481353,6 +1484973,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2013,
+          "club": "Gazelec FC Ajaccio",
+          "league": null,
+          "leagueRaw": "Ligue 2",
+          "country": "France",
+          "apps": 14,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2014,
           "club": "Gazelec FC Ajaccio",
           "league": null,
@@ -1482167,6 +1485797,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "Versailles",
+          "league": null,
+          "leagueRaw": "Ligue 3",
+          "country": "France",
+          "apps": 21,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2012,
           "club": "Caen II",
@@ -1484451,6 +1488091,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Malmo FF",
+          "league": null,
+          "leagueRaw": "Allsvenskan",
+          "country": null,
+          "apps": 11,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Malmo FF",
           "league": null,
@@ -1484739,6 +1488389,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Club Africain",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": "Tunisia",
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Club Africain",
@@ -1507074,6 +1510734,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Belfort",
+          "league": null,
+          "leagueRaw": "National 2",
+          "country": null,
+          "apps": 29,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Belfort",
           "league": null,
@@ -1510696,6 +1514366,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2016,
+          "club": "Paradou AC",
+          "league": null,
+          "leagueRaw": "Ligue 1",
+          "country": "Algeria",
+          "apps": 42,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2017,
           "club": "Paradou AC",
@@ -1570366,6 +1574046,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2022,
+          "club": "Catanzaro",
+          "league": null,
+          "leagueRaw": "Serie B",
+          "country": "Italy",
+          "apps": 15,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2023,
           "club": "Lorient",
           "league": "ligue1",
@@ -1589398,6 +1593088,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Benfica",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 23,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Benfica",
           "league": null,
@@ -1589763,6 +1593463,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2021,
+          "club": "Torreense",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
+          "apps": 26,
+          "goals": 14,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Nacional",
@@ -1590342,6 +1594052,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "SC Braga",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 31,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "SC Braga",
@@ -1591946,6 +1595666,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Vitoria Setubal",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 30,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Vitoria Setubal",
           "league": null,
@@ -1593497,6 +1597227,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Vitoria Setubal",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 28,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Vitoria Setubal",
           "league": null,
@@ -1594169,6 +1597909,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Academica",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 9,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Academica",
@@ -1595494,6 +1599244,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2018,
+          "club": "Rodange 91",
+          "league": null,
+          "leagueRaw": "National Division",
+          "country": "Luxembourg",
+          "apps": 26,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Mons",
           "league": null,
@@ -1595892,6 +1599652,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Beira-Mar",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 28,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Vitoria Setubal",
@@ -1597762,6 +1601532,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Academica",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 28,
+          "goals": 10,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Academica",
@@ -1602089,6 +1605869,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Academica",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 24,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Academica",
@@ -1609527,6 +1613317,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Naval 1893",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 25,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Naval 1893",
           "league": null,
@@ -1613126,6 +1616926,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Vitória SC",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 12,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Vitória SC",
           "league": null,
@@ -1613874,6 +1617684,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "Vitória SC",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 30,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "Vitória SC",
@@ -1616968,6 +1620788,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Olhanense",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 30,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Olhanense",
           "league": null,
@@ -1617628,6 +1621458,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Marítimo II",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio",
+          "country": null,
+          "apps": 30,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Olhanense",
@@ -1618835,6 +1622675,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2022,
+          "club": "Florgrade",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
+          "country": "Portugal",
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "União de Leiria",
           "league": null,
@@ -1619261,6 +1623111,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "CFR 1907 Cluj",
+          "league": null,
+          "leagueRaw": "Liga I",
+          "country": null,
+          "apps": 15,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "CFR 1907 Cluj",
@@ -1620773,6 +1624633,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2020,
+          "club": "Palmas",
+          "league": null,
+          "leagueRaw": "Serie D",
+          "country": "Brazil",
+          "apps": 10,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Maritimo",
@@ -1623867,6 +1627737,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Olhanense",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 22,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Olhanense",
           "league": null,
@@ -1624132,6 +1628012,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "União de Leiria",
+          "league": null,
+          "leagueRaw": "Primeira Liga",
+          "country": null,
+          "apps": 27,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "União de Leiria",
@@ -1626917,6 +1630807,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Beira-Mar",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 27,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Beira-Mar",
           "league": null,
@@ -1627779,6 +1631679,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Aves",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 21,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Aves",
@@ -1630779,6 +1634689,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2009,
+          "club": "Portimonense",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 29,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Portimonense",
@@ -1634385,6 +1638305,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2014,
+          "club": "Tondela",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 31,
+          "goals": 6,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Pacos Ferreira",
           "league": "liga_pt",
@@ -1636193,6 +1640123,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Maribor",
+          "league": null,
+          "leagueRaw": "1. SNL",
+          "country": null,
+          "apps": 44,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Maribor",
           "league": null,
@@ -1636509,6 +1640449,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Feirense",
+          "league": null,
+          "leagueRaw": "Liga de Honra",
+          "country": null,
+          "apps": 27,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Feirense",
@@ -1637992,6 +1641942,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2008,
+          "club": "Bidvest Wits",
+          "league": null,
+          "leagueRaw": "PSL",
+          "country": null,
+          "apps": 15,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2009,
           "club": "Bidvest Wits",
@@ -1649383,6 +1653343,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2007,
+          "club": "Randers FC",
+          "league": null,
+          "leagueRaw": "Superliga",
+          "country": null,
+          "apps": 27,
+          "goals": 7,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2008,
           "club": "Randers FC",
           "league": null,
@@ -1651698,6 +1655668,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2008,
+          "club": "Chaves",
+          "league": null,
+          "leagueRaw": "Segunda Liga",
+          "country": null,
+          "apps": 43,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Chaves",
           "league": null,
@@ -1651888,6 +1655868,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2023,
+          "club": "Leça",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
+          "country": "Portugal",
+          "apps": 20,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Feirense",
           "league": null,
@@ -1652057,6 +1656047,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "GIL Vicente",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 23,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "GIL Vicente",
@@ -1653374,6 +1657374,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2010,
+          "club": "GIL Vicente",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 40,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "GIL Vicente",
           "league": "liga_pt",
@@ -1653609,6 +1657619,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "GIL Vicente",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 27,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "GIL Vicente",
@@ -1662094,6 +1666114,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2022,
+          "club": "Os Limianos",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
+          "country": "Portugal",
+          "apps": 25,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2010,
           "club": "Leixoes",
@@ -1670654,6 +1674684,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2023,
+          "club": "Malaga",
+          "league": null,
+          "leagueRaw": "Segunda División",
+          "country": "Spain",
+          "apps": 32,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2013,
           "club": "Rio Ave",
           "league": "liga_pt",
@@ -1671080,6 +1675120,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2012,
+          "club": "Belenenses",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 29,
+          "goals": 13,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2013,
           "club": "Belenenses",
           "league": "liga_pt",
@@ -1671388,6 +1675438,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Famalicao",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio",
+          "country": null,
+          "apps": 32,
+          "goals": 14,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Famalicao",
@@ -1676281,6 +1680341,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2010,
+          "club": "Vizela",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio",
+          "country": null,
+          "apps": 27,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "Vizela",
           "league": null,
@@ -1678876,6 +1682946,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2012,
+          "club": "Arouca",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 38,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2009,
           "club": "Ermis",
           "league": null,
@@ -1679051,6 +1683131,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2007,
+          "club": "CFR 1907 Cluj",
+          "league": null,
+          "leagueRaw": "Liga I",
+          "country": null,
+          "apps": 39,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2008,
           "club": "CFR 1907 Cluj",
@@ -1679389,6 +1683479,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2012,
+          "club": "Belenenses",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 16,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2013,
           "club": "Belenenses",
@@ -1684638,6 +1688738,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2011,
+          "club": "CD Olimpia",
+          "league": null,
+          "leagueRaw": "Liga Nacional",
+          "country": "Honduras",
+          "apps": 35,
+          "goals": 3,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2012,
           "club": "CD Olimpia",
           "league": null,
@@ -1689408,6 +1693518,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2010,
+          "club": "Mirandela",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio",
+          "country": null,
+          "apps": 27,
+          "goals": 4,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2011,
           "club": "Chaves",
           "league": null,
@@ -1692105,6 +1696225,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2013,
+          "club": "Moreirense",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 23,
+          "goals": 2,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2014,
           "club": "Nacional",
@@ -1694826,6 +1698956,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2013,
+          "club": "Penafiel",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 37,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2014,
           "club": "Penafiel",
@@ -1705375,6 +1709515,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2009,
+          "club": "Alaves",
+          "league": null,
+          "leagueRaw": "Primera División RFEF",
+          "country": null,
+          "apps": 11,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2010,
           "club": "Alaves",
           "league": null,
@@ -1706868,6 +1711018,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Camacha",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio",
+          "country": null,
+          "apps": 26,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Camacha",
@@ -1712137,6 +1716297,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2010,
+          "club": "Os Limianos",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio",
+          "country": null,
+          "apps": 33,
+          "goals": 5,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2011,
           "club": "Os Limianos",
@@ -1780606,6 +1784776,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2019,
+          "club": "Nacional",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 15,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2020,
           "club": "Nacional",
           "league": "liga_pt",
@@ -1785374,6 +1789554,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2018,
+          "club": "Guimaraes B",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group D",
+          "country": "Portugal",
+          "apps": 18,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2017,
           "club": "Sanjoanense",
@@ -1795931,6 +1800121,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2020,
+          "club": "Portimonense",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 16,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2019,
           "club": "Pedras Rubras",
           "league": null,
@@ -1796592,6 +1800792,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2019,
+          "club": "Sporting CP B",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group H",
+          "country": "Portugal",
+          "apps": 11,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2018,
           "club": "Amora",
@@ -1801447,6 +1805657,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2017,
+          "club": "Lokeren",
+          "league": null,
+          "leagueRaw": "Jupiler Pro League",
+          "country": "Belgium",
+          "apps": 7,
+          "goals": 0,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2018,
           "club": "Lokeren",
@@ -1807130,6 +1811350,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2019,
+          "club": "Cruzeiro",
+          "league": null,
+          "leagueRaw": "Mineiro - 1",
+          "country": "Brazil",
+          "apps": 9,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2020,
           "club": "Cruzeiro",
@@ -1824763,6 +1828993,16 @@
       "careerBackfilled": true,
       "seasonRecords": [
         {
+          "season": 2021,
+          "club": "Fabril Barreiro",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
+          "country": "Portugal",
+          "apps": 16,
+          "goals": 10,
+          "source": "wikipedia-first-season"
+        },
+        {
           "season": 2022,
           "club": "Fabril Barreiro",
           "league": null,
@@ -1831956,6 +1836196,16 @@
       "trophiesFetched": true,
       "careerBackfilled": true,
       "seasonRecords": [
+        {
+          "season": 2020,
+          "club": "Coruchense",
+          "league": null,
+          "leagueRaw": "Campeonato de Portugal Prio - Group F",
+          "country": "Portugal",
+          "apps": 16,
+          "goals": 1,
+          "source": "wikipedia-first-season"
+        },
         {
           "season": 2021,
           "club": "Coruchense",
