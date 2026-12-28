@@ -1717,6 +1717,8 @@
     if (!guess) return false;
     // Altri nomi noti ("Jonathan", "Alisson"): valgono solo scritti per intero.
     if ((p.otherNames || []).some(function(n){ return compact(n) === guess; })) return true;
+    // Nomi di battesimo in mezzo al nome ("Ciprian"): da soli non bastano.
+    if ((p.givenNames || []).indexOf(guess) !== -1) return false;
     var candidates = [p.name];
     if (p.displayName && p.displayName !== p.name) candidates.push(p.displayName);
     return candidates.some(function(full){

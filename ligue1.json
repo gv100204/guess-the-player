@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28T22:34:33.933Z",
+  "version": "2026-12-28T22:49:45.203Z",
   "players": [
     {
       "id": "kamil-jacek-glik-97",
@@ -362,7 +362,10 @@
         "de": 3344,
         "es": 23347,
         "pt": 3860
-      }
+      },
+      "givenNames": [
+        "emanuel"
+      ]
     },
     {
       "id": "gianluigi-buffon-254",
@@ -686,7 +689,10 @@
         "de": 11777,
         "es": 72821,
         "pt": 11173
-      }
+      },
+      "givenNames": [
+        "daniel"
+      ]
     },
     {
       "id": "xherdan-shaqiri-307",
@@ -1406,7 +1412,10 @@
         "de": 7972,
         "es": 5952,
         "pt": 2375
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "ishak-belfodil-724",
@@ -2247,7 +2256,10 @@
         "de": 479,
         "es": 9792,
         "pt": 1012
-      }
+      },
+      "givenNames": [
+        "german"
+      ]
     },
     {
       "id": "paul-labile-pogba-904",
@@ -2586,7 +2598,10 @@
         "de": 86,
         "es": 5979,
         "pt": 952
-      }
+      },
+      "givenNames": [
+        "anibal"
+      ]
     },
     {
       "id": "gianluigi-donnarumma-1622",
@@ -2826,7 +2841,10 @@
         "de": 141,
         "es": 8314,
         "pt": 3036
-      }
+      },
+      "givenNames": [
+        "joaquin"
+      ]
     },
     {
       "id": "adil-rami-1906",
@@ -3084,7 +3102,11 @@
         "de": 83,
         "es": 281,
         "pt": 153
-      }
+      },
+      "givenNames": [
+        "johannes",
+        "willem"
+      ]
     },
     {
       "id": "mario-barwuah-balotelli-1917",
@@ -3506,7 +3528,10 @@
         "de": 119,
         "es": 492,
         "pt": 123
-      }
+      },
+      "givenNames": [
+        "babacar"
+      ]
     },
     {
       "id": "emerson-palmieri-dos-santos-2284",
@@ -3666,7 +3691,10 @@
         "de": 289,
         "es": 870,
         "pt": 1795
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "danilo-fernando-avelar-10230",
@@ -3774,7 +3802,10 @@
         "de": 18,
         "es": 24,
         "pt": 785
-      }
+      },
+      "givenNames": [
+        "fernando"
+      ]
     },
     {
       "id": "brayan-andres-perea-vargas-13790",
@@ -3919,7 +3950,10 @@
         "de": 10,
         "es": 414,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "andres"
+      ]
     },
     {
       "id": "molla-wague-19295",
@@ -4161,7 +4195,10 @@
         "de": 65,
         "es": 163,
         "pt": 65
-      }
+      },
+      "givenNames": [
+        "ciprian"
+      ]
     },
     {
       "id": "lucas-evangelista-santana-de-oliveir-21095",
@@ -4543,7 +4580,11 @@
         "de": 7,
         "es": 32,
         "pt": 5
-      }
+      },
+      "givenNames": [
+        "mathieu",
+        "romain"
+      ]
     },
     {
       "id": "pedro-filipe-teodosio-mendes-21574",
@@ -4714,7 +4755,10 @@
         "de": 11,
         "es": 46,
         "pt": 60
-      }
+      },
+      "givenNames": [
+        "filipe"
+      ]
     },
     {
       "id": "gabriel-moises-antunes-da-silva-22084",
@@ -4831,7 +4875,10 @@
         "de": 25,
         "es": 142,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "moises"
+      ]
     },
     {
       "id": "yann-gerard-m-vila-22096",
@@ -4959,7 +5006,10 @@
         "de": 76,
         "es": 164,
         "pt": 47
-      }
+      },
+      "givenNames": [
+        "gerard"
+      ]
     },
     {
       "id": "mounir-obbadi-24150",
@@ -6015,7 +6065,10 @@
         "de": 5,
         "es": 321,
         "pt": 18
-      }
+      },
+      "givenNames": [
+        "juan"
+      ]
     },
     {
       "id": "adryan-oliveira-tavares-48526",
@@ -6460,7 +6513,10 @@
         "de": 11,
         "es": 1703,
         "pt": 35
-      }
+      },
+      "givenNames": [
+        "ruben"
+      ]
     },
     {
       "id": "patrice-evra-87077",
@@ -7458,7 +7514,10 @@
         "de": 143,
         "es": 594,
         "pt": 1435
-      }
+      },
+      "givenNames": [
+        "rodrigo"
+      ]
     },
     {
       "id": "granddi-n-goyi-113718",
@@ -8130,7 +8189,10 @@
         "de": 215,
         "es": 1343,
         "pt": 338
-      }
+      },
+      "givenNames": [
+        "edwin"
+      ]
     },
     {
       "id": "jules-olivier-ntcham-1130",
@@ -8225,7 +8287,10 @@
         "de": 52,
         "es": 53,
         "pt": 22
-      }
+      },
+      "givenNames": [
+        "olivier"
+      ]
     },
     {
       "id": "milan-bisevac-1657",
@@ -8825,7 +8890,10 @@
         "de": 52,
         "es": 127,
         "pt": 48
-      }
+      },
+      "givenNames": [
+        "kristoffer"
+      ]
     },
     {
       "id": "serge-gakpe-8685",
@@ -9160,7 +9228,11 @@
         "de": 751,
         "es": 1390,
         "pt": 613
-      }
+      },
+      "givenNames": [
+        "rene",
+        "junior"
+      ]
     },
     {
       "id": "samuel-souprayen-20855",
@@ -9469,7 +9541,10 @@
         "de": 0,
         "es": 24,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "eddy"
+      ]
     },
     {
       "id": "sanjin-prcic-22259",
@@ -9848,7 +9923,10 @@
         "de": 146,
         "es": 1767,
         "pt": 113
-      }
+      },
+      "givenNames": [
+        "andrei"
+      ]
     },
     {
       "id": "ricardo-dennie-kishna-37942",
@@ -10295,7 +10373,10 @@
         "de": 29,
         "es": 1578,
         "pt": 31
-      }
+      },
+      "givenNames": [
+        "enrique"
+      ]
     },
     {
       "id": "salvatore-sirigu-30495",
@@ -11118,7 +11199,10 @@
         "de": 2428,
         "es": 22935,
         "pt": 5914
-      }
+      },
+      "givenNames": [
+        "roberto"
+      ]
     },
     {
       "id": "nicki-niels-bille-nielsen-81058",
@@ -11298,7 +11382,10 @@
         "de": 9,
         "es": 57,
         "pt": 5
-      }
+      },
+      "givenNames": [
+        "niels"
+      ]
     },
     {
       "id": "yoann-gourcuff-87057",
@@ -11788,7 +11875,10 @@
         "de": 15,
         "es": 30,
         "pt": 13
-      }
+      },
+      "givenNames": [
+        "william"
+      ]
     },
     {
       "id": "pierre-emerick-emiliano-franco-aubameyang-1465",
@@ -11991,7 +12081,11 @@
         "de": 7316,
         "es": 28376,
         "pt": 5481
-      }
+      },
+      "givenNames": [
+        "emiliano",
+        "franco"
+      ]
     },
     {
       "id": "ezequiel-ivan-lavezzi-13093",
@@ -12109,7 +12203,10 @@
         "de": 470,
         "es": 8831,
         "pt": 1226
-      }
+      },
+      "givenNames": [
+        "ivan"
+      ]
     },
     {
       "id": "mohamed-lamine-sissoko-gillan-21013",
@@ -12312,7 +12409,10 @@
         "de": 112,
         "es": 588,
         "pt": 112
-      }
+      },
+      "givenNames": [
+        "lamine"
+      ]
     },
     {
       "id": "david-rozehnal-79086",
@@ -12837,7 +12937,10 @@
         "de": 1832,
         "es": 30583,
         "pt": 4126
-      }
+      },
+      "givenNames": [
+        "alejandro"
+      ]
     },
     {
       "id": "simon-thorup-kj-r-2045",
@@ -13639,7 +13742,10 @@
         "de": 3160,
         "es": 10702,
         "pt": 24638
-      }
+      },
+      "givenNames": [
+        "emiliano"
+      ]
     },
     {
       "id": "javier-matias-pastore-781",
@@ -13770,7 +13876,10 @@
         "de": 365,
         "es": 6969,
         "pt": 1138
-      }
+      },
+      "givenNames": [
+        "matias"
+      ]
     },
     {
       "id": "wesley-sneijder-42309",
@@ -14143,7 +14252,11 @@
         "de": 161,
         "es": 860,
         "pt": 1062
-      }
+      },
+      "givenNames": [
+        "luis",
+        "helio"
+      ]
     },
     {
       "id": "gelson-da-conceicao-tavares-fernandes-1816",
@@ -14425,7 +14538,10 @@
         "de": 0,
         "es": 101,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "damian"
+      ]
     },
     {
       "id": "tallo-gadji-celi-carmel-junior-41167",
@@ -16314,7 +16430,10 @@
         "de": 57,
         "es": 166,
         "pt": 220
-      }
+      },
+      "givenNames": [
+        "jorge"
+      ]
     },
     {
       "id": "amigo-alfred-benjamin-junior-gomis-2985",
@@ -16441,7 +16560,12 @@
         "de": 40,
         "es": 79,
         "pt": 41
-      }
+      },
+      "givenNames": [
+        "alfred",
+        "benjamin",
+        "junior"
+      ]
     },
     {
       "id": "juan-fernando-quintero-paniagua-6005",
@@ -16681,7 +16805,10 @@
         "de": 253,
         "es": 21089,
         "pt": 3017
-      }
+      },
+      "givenNames": [
+        "fernando"
+      ]
     },
     {
       "id": "mauro-daniel-goicoechea-furia-22131",
@@ -16764,7 +16891,10 @@
         "de": 31,
         "es": 571,
         "pt": 65
-      }
+      },
+      "givenNames": [
+        "daniel"
+      ]
     },
     {
       "id": "mamadou-samassa-29434",
@@ -17234,7 +17364,10 @@
         "de": 59,
         "es": 118,
         "pt": 14
-      }
+      },
+      "givenNames": [
+        "moussa"
+      ]
     },
     {
       "id": "antonio-barreca-18890",
@@ -17615,7 +17748,10 @@
         "de": 181,
         "es": 1077,
         "pt": 193
-      }
+      },
+      "givenNames": [
+        "romeo"
+      ]
     },
     {
       "id": "luciano-fabian-monzon-80819",
@@ -17783,7 +17919,10 @@
         "de": 18,
         "es": 552,
         "pt": 84
-      }
+      },
+      "givenNames": [
+        "fabian"
+      ]
     },
     {
       "id": "pietro-pellegri-123",
@@ -18748,7 +18887,10 @@
         "de": 11,
         "es": 39,
         "pt": 268
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "lucas-ariel-ocampos-1911",
@@ -18892,7 +19034,10 @@
         "de": 96,
         "es": 4510,
         "pt": 298
-      }
+      },
+      "givenNames": [
+        "ariel"
+      ]
     },
     {
       "id": "clement-jean-camille-grenier-2208",
@@ -19020,7 +19165,10 @@
         "de": 28,
         "es": 74,
         "pt": 35
-      }
+      },
+      "givenNames": [
+        "jean"
+      ]
     },
     {
       "id": "mario-pasalic-2763",
@@ -19220,7 +19368,10 @@
         "de": 0,
         "es": 401,
         "pt": 21
-      }
+      },
+      "givenNames": [
+        "alfonso"
+      ]
     },
     {
       "id": "adrian-andres-cubas-6236",
@@ -19321,7 +19472,10 @@
         "de": 112,
         "es": 4937,
         "pt": 12
-      }
+      },
+      "givenNames": [
+        "andres"
+      ]
     },
     {
       "id": "carlos-roberto-da-cruz-junior-15278",
@@ -19469,7 +19623,10 @@
         "de": 0,
         "es": 0,
         "pt": 112
-      }
+      },
+      "givenNames": [
+        "roberto"
+      ]
     },
     {
       "id": "gerson-santos-da-silva-30408",
@@ -19807,7 +19964,10 @@
         "de": 37,
         "es": 311,
         "pt": 40
-      }
+      },
+      "givenNames": [
+        "mikel"
+      ]
     },
     {
       "id": "seko-mohamed-fofana-30807",
@@ -19934,7 +20094,10 @@
         "de": 639,
         "es": 2098,
         "pt": 302
-      }
+      },
+      "givenNames": [
+        "mohamed"
+      ]
     },
     {
       "id": "andreaw-rayan-andy-gravillon-31483",
@@ -20034,7 +20197,11 @@
         "de": 0,
         "es": 23,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "rayan",
+        "andy"
+      ]
     },
     {
       "id": "haitam-aleesami-31541",
@@ -21185,7 +21352,10 @@
         "de": 29,
         "es": 67,
         "pt": 31
-      }
+      },
+      "givenNames": [
+        "mohamed"
+      ]
     },
     {
       "id": "cengiz-under-785",
@@ -21724,7 +21894,10 @@
         "de": 36,
         "es": 87,
         "pt": 201
-      }
+      },
+      "givenNames": [
+        "isaac"
+      ]
     },
     {
       "id": "gil-bastiao-dias-1615",
@@ -22225,7 +22398,10 @@
         "de": 112,
         "es": 362,
         "pt": 274
-      }
+      },
+      "givenNames": [
+        "christian"
+      ]
     },
     {
       "id": "valentin-eysseric-21096",
@@ -22623,7 +22799,11 @@
         "de": 15,
         "es": 21,
         "pt": 10
-      }
+      },
+      "givenNames": [
+        "boulaye",
+        "kevin"
+      ]
     },
     {
       "id": "jordan-marcel-gilbert-veretout-30409",
@@ -22740,7 +22920,11 @@
         "de": 61,
         "es": 294,
         "pt": 128
-      }
+      },
+      "givenNames": [
+        "marcel",
+        "gilbert"
+      ]
     },
     {
       "id": "nicolas-julio-nkoulou-ndoubena-30503",
@@ -22875,7 +23059,10 @@
         "de": 45,
         "es": 119,
         "pt": 40
-      }
+      },
+      "givenNames": [
+        "julio"
+      ]
     },
     {
       "id": "mariusz-pawe-stepinski-30761",
@@ -23020,7 +23207,10 @@
         "de": 31,
         "es": 27,
         "pt": 8
-      }
+      },
+      "givenNames": [
+        "pawel"
+      ]
     },
     {
       "id": "zinedine-machach-30993",
@@ -23566,7 +23756,11 @@
         "de": 438,
         "es": 956,
         "pt": 361
-      }
+      },
+      "givenNames": [
+        "van",
+        "der"
+      ]
     },
     {
       "id": "raoul-bellanova-91422",
@@ -24137,7 +24331,10 @@
         "de": 243,
         "es": 830,
         "pt": 299
-      }
+      },
+      "givenNames": [
+        "mike"
+      ]
     },
     {
       "id": "justin-dean-kluivert-792",
@@ -24230,7 +24427,10 @@
         "de": 1528,
         "es": 3496,
         "pt": 1055
-      }
+      },
+      "givenNames": [
+        "dean"
+      ]
     },
     {
       "id": "stephy-alvaro-mavididi-879",
@@ -24330,7 +24530,10 @@
         "de": 57,
         "es": 261,
         "pt": 93
-      }
+      },
+      "givenNames": [
+        "alvaro"
+      ]
     },
     {
       "id": "tiemoue-bakayoko-1635",
@@ -25242,7 +25445,10 @@
         "de": 119,
         "es": 3314,
         "pt": 544
-      }
+      },
+      "givenNames": [
+        "nathaniel"
+      ]
     },
     {
       "id": "ismael-bennacer-3173",
@@ -25731,7 +25937,10 @@
         "de": 11,
         "es": 442,
         "pt": 53
-      }
+      },
+      "givenNames": [
+        "javier"
+      ]
     },
     {
       "id": "levy-koffi-djidji-30499",
@@ -25796,7 +26005,10 @@
         "de": 6,
         "es": 17,
         "pt": 10
-      }
+      },
+      "givenNames": [
+        "koffi"
+      ]
     },
     {
       "id": "wilfried-stephane-singo-30504",
@@ -25860,7 +26072,10 @@
         "de": 774,
         "es": 772,
         "pt": 259
-      }
+      },
+      "givenNames": [
+        "stephane"
+      ]
     },
     {
       "id": "soualiho-meite-30507",
@@ -26419,7 +26634,10 @@
         "de": 15,
         "es": 789,
         "pt": 16
-      }
+      },
+      "givenNames": [
+        "andres"
+      ]
     },
     {
       "id": "hamed-junior-traore-31057",
@@ -26522,7 +26740,10 @@
         "de": 113,
         "es": 199,
         "pt": 90
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "adrien-thibault-marie-rabiot-provost-272",
@@ -26702,7 +26923,10 @@
         "de": 3402,
         "es": 9682,
         "pt": 4231
-      }
+      },
+      "givenNames": [
+        "thibault"
+      ]
     },
     {
       "id": "hernani-azevedo-junior-1208",
@@ -27070,7 +27294,10 @@
         "de": 748,
         "es": 6309,
         "pt": 1048
-      }
+      },
+      "givenNames": [
+        "james"
+      ]
     },
     {
       "id": "pau-lopez-sabata-1557",
@@ -27545,7 +27772,10 @@
         "de": 32,
         "es": 634,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jefferson"
+      ]
     },
     {
       "id": "adrien-fidele-tameze-aoutsa-22174",
@@ -27709,7 +27939,10 @@
         "de": 0,
         "es": 21,
         "pt": 12
-      }
+      },
+      "givenNames": [
+        "adama"
+      ]
     },
     {
       "id": "rafael-alexandre-da-conceicao-leao-22236",
@@ -27824,7 +28057,10 @@
         "de": 3162,
         "es": 7556,
         "pt": 8185
-      }
+      },
+      "givenNames": [
+        "alexandre"
+      ]
     },
     {
       "id": "gilbert-gianelli-imbula-wanga-47544",
@@ -28269,7 +28505,10 @@
         "de": 85,
         "es": 253,
         "pt": 707
-      }
+      },
+      "givenNames": [
+        "sebastien"
+      ]
     },
     {
       "id": "maxime-baila-lopez-1910",
@@ -28440,7 +28679,10 @@
         "de": 5544,
         "es": 10552,
         "pt": 3338
-      }
+      },
+      "givenNames": [
+        "james"
+      ]
     },
     {
       "id": "maxime-busi-8553",
@@ -28797,7 +29039,10 @@
         "de": 15,
         "es": 32,
         "pt": 18
-      }
+      },
+      "givenNames": [
+        "jeanclaude"
+      ]
     },
     {
       "id": "jean-victor-makengo-22171",
@@ -29124,7 +29369,10 @@
         "de": 23,
         "es": 41,
         "pt": 33
-      }
+      },
+      "givenNames": [
+        "lewis"
+      ]
     },
     {
       "id": "marley-martin-mickael-justin-ake-129687",
@@ -29234,7 +29482,12 @@
         "de": 33,
         "es": 29,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "martin",
+        "mickael",
+        "justin"
+      ]
     },
     {
       "id": "felix-alexandre-andrade-sanches-correia-135749",
@@ -29342,7 +29595,10 @@
         "de": 49,
         "es": 641,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "alexandre"
+      ]
     },
     {
       "id": "martin-adrian-satriano-costa-195512",
@@ -29442,7 +29698,10 @@
         "de": 55,
         "es": 3848,
         "pt": 20
-      }
+      },
+      "givenNames": [
+        "adrian"
+      ]
     },
     {
       "id": "fode-ballo-toure-105",
@@ -30262,7 +30521,10 @@
         "de": 3858,
         "es": 8899,
         "pt": 3895
-      }
+      },
+      "givenNames": [
+        "jonathan"
+      ]
     },
     {
       "id": "sergio-miguel-relvas-de-oliveira-2375",
@@ -30493,7 +30755,10 @@
         "de": 95,
         "es": 214,
         "pt": 1014
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "denis-lemi-zakaria-lako-lado-2810",
@@ -30936,7 +31201,11 @@
         "de": 0,
         "es": 67,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "michel",
+        "david"
+      ]
     },
     {
       "id": "leo-skiri-stigard-18967",
@@ -31349,7 +31618,10 @@
         "de": 167,
         "es": 359,
         "pt": 138
-      }
+      },
+      "givenNames": [
+        "jonathan"
+      ]
     },
     {
       "id": "michael-bruno-dominique-cuisance-25634",
@@ -31522,7 +31794,11 @@
         "de": 1716,
         "es": 154,
         "pt": 34
-      }
+      },
+      "givenNames": [
+        "bruno",
+        "dominique"
+      ]
     },
     {
       "id": "silvan-hefti-48475",
@@ -31678,7 +31954,11 @@
         "de": 105,
         "es": 323,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "tanner",
+        "james"
+      ]
     },
     {
       "id": "beanou-junior-brandon-deflorent-soppy-162347",
@@ -31778,7 +32058,10 @@
         "de": 63,
         "es": 65,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "brandon"
+      ]
     },
     {
       "id": "mattia-viti-180510",
@@ -31926,7 +32209,10 @@
         "de": 1600,
         "es": 467,
         "pt": 165
-      }
+      },
+      "givenNames": [
+        "nicolas"
+      ]
     },
     {
       "id": "diego-coppola-342063",
@@ -32120,7 +32406,10 @@
         "de": 1132,
         "es": 6219,
         "pt": 2284
-      }
+      },
+      "givenNames": [
+        "yves"
+      ]
     },
     {
       "id": "angel-fabian-di-maria-hernandez-266",
@@ -32357,7 +32646,10 @@
         "de": 5342,
         "es": 29431,
         "pt": 11117
-      }
+      },
+      "givenNames": [
+        "fabian"
+      ]
     },
     {
       "id": "georginio-gregion-emile-wijnaldum-300",
@@ -32531,7 +32823,10 @@
         "de": 674,
         "es": 2578,
         "pt": 1220
-      }
+      },
+      "givenNames": [
+        "emile"
+      ]
     },
     {
       "id": "divock-okoth-origi-305",
@@ -33217,7 +33512,10 @@
         "de": 80,
         "es": 258,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "zinedine"
+      ]
     },
     {
       "id": "jese-rodriguez-ruiz-1585",
@@ -33720,7 +34018,11 @@
         "de": 743,
         "es": 4686,
         "pt": 1369
-      }
+      },
+      "givenNames": [
+        "tristan",
+        "mariano"
+      ]
     },
     {
       "id": "francisco-guillermo-ochoa-magana-2098",
@@ -33894,7 +34196,10 @@
         "de": 6509,
         "es": 48987,
         "pt": 9999
-      }
+      },
+      "givenNames": [
+        "guillermo"
+      ]
     },
     {
       "id": "armand-lauriente-2215",
@@ -34094,7 +34399,11 @@
         "de": 192,
         "es": 155,
         "pt": 50
-      }
+      },
+      "givenNames": [
+        "daniel",
+        "mahmoud"
+      ]
     },
     {
       "id": "domagoj-bradaric-14327",
@@ -34303,7 +34612,10 @@
         "de": 21,
         "es": 49,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jacques"
+      ]
     },
     {
       "id": "alexis-blin-21384",
@@ -34468,7 +34780,10 @@
         "de": 0,
         "es": 20,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "boulaye-dia-22015",
@@ -34743,7 +35058,10 @@
         "de": 1080,
         "es": 512,
         "pt": 154
-      }
+      },
+      "givenNames": [
+        "zeki"
+      ]
     },
     {
       "id": "charles-monginda-pickel-48555",
@@ -34953,7 +35271,10 @@
         "de": 623,
         "es": 56,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "david"
+      ]
     },
     {
       "id": "valentin-carboni-341646",
@@ -35575,7 +35896,10 @@
         "de": 2183,
         "es": 3383,
         "pt": 2774
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "mitchel-bakker-530",
@@ -36014,7 +36338,11 @@
         "de": 30,
         "es": 81,
         "pt": 31
-      }
+      },
+      "givenNames": [
+        "guy",
+        "robert"
+      ]
     },
     {
       "id": "sead-kolasinac-1442",
@@ -36247,7 +36575,10 @@
         "de": 3456,
         "es": 2883,
         "pt": 1052
-      }
+      },
+      "givenNames": [
+        "elias"
+      ]
     },
     {
       "id": "tiago-emanuel-embalo-djalo-1479",
@@ -36361,7 +36692,10 @@
         "de": 104,
         "es": 152,
         "pt": 191
-      }
+      },
+      "givenNames": [
+        "emanuel"
+      ]
     },
     {
       "id": "benjamin-jacques-marcel-pavard-2725",
@@ -36538,7 +36872,11 @@
         "de": 3361,
         "es": 4243,
         "pt": 1521
-      }
+      },
+      "givenNames": [
+        "jacques",
+        "marcel"
+      ]
     },
     {
       "id": "jens-lys-michel-cajuste-15797",
@@ -36629,7 +36967,10 @@
         "de": 31,
         "es": 402,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "michel"
+      ]
     },
     {
       "id": "diop-tehuti-djed-hotep-spence-19235",
@@ -36927,7 +37268,10 @@
         "de": 2487,
         "es": 5783,
         "pt": 2033
-      }
+      },
+      "givenNames": [
+        "lilian"
+      ]
     },
     {
       "id": "hassane-kamara-22007",
@@ -37285,7 +37629,10 @@
         "de": 3820,
         "es": 2005,
         "pt": 662
-      }
+      },
+      "givenNames": [
+        "assane"
+      ]
     },
     {
       "id": "joao-diogo-fonseca-ferreira-127634",
@@ -37395,7 +37742,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "diogo"
+      ]
     },
     {
       "id": "loum-tchaouna-161621",
@@ -37585,7 +37935,10 @@
         "de": 366,
         "es": 333,
         "pt": 98
-      }
+      },
+      "givenNames": [
+        "bilal"
+      ]
     },
     {
       "id": "mohamed-kaba-197779",
@@ -37718,7 +38071,10 @@
         "de": 121,
         "es": 496,
         "pt": 631
-      }
+      },
+      "givenNames": [
+        "manuel"
+      ]
     },
     {
       "id": "oussama-el-azzouzi-319919",
@@ -38031,7 +38387,10 @@
         "de": 100,
         "es": 159,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "mickael"
+      ]
     },
     {
       "id": "maxence-caqueret-659",
@@ -38212,7 +38571,11 @@
         "de": 28,
         "es": 273,
         "pt": 87
-      }
+      },
+      "givenNames": [
+        "albert",
+        "maxwel"
+      ]
     },
     {
       "id": "raphael-xavier-varane-742",
@@ -38368,7 +38731,10 @@
         "de": 1621,
         "es": 7834,
         "pt": 2068
-      }
+      },
+      "givenNames": [
+        "xavier"
+      ]
     },
     {
       "id": "antoine-joseph-emmanuel-bernede-1090",
@@ -38516,7 +38882,11 @@
         "de": 24,
         "es": 36,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "joseph",
+        "emmanuel"
+      ]
     },
     {
       "id": "samuel-florent-thomas-gigot-1775",
@@ -38607,7 +38977,11 @@
         "de": 25,
         "es": 76,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "florent",
+        "thomas"
+      ]
     },
     {
       "id": "guillermo-alfonso-maripan-loaysa-2553",
@@ -38697,7 +39071,10 @@
         "de": 24,
         "es": 1785,
         "pt": 1760
-      }
+      },
+      "givenNames": [
+        "alfonso"
+      ]
     },
     {
       "id": "mathew-david-ryan-2741",
@@ -38850,7 +39227,10 @@
         "de": 979,
         "es": 3937,
         "pt": 524
-      }
+      },
+      "givenNames": [
+        "david"
+      ]
     },
     {
       "id": "enzo-jeremy-le-fee-20638",
@@ -38924,7 +39304,10 @@
         "de": 145,
         "es": 374,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jeremy"
+      ]
     },
     {
       "id": "randal-kolo-muani-21104",
@@ -39226,7 +39609,10 @@
         "de": 2418,
         "es": 6295,
         "pt": 2160
-      }
+      },
+      "givenNames": [
+        "emmanuel"
+      ]
     },
     {
       "id": "cheikh-ahmet-tidiane-niasse-22239",
@@ -39675,7 +40061,11 @@
         "de": 48,
         "es": 127,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "emile",
+        "junior"
+      ]
     },
     {
       "id": "saud-abdullah-salem-abdulhamid-44594",
@@ -39974,7 +40364,10 @@
         "de": 32,
         "es": 46,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "joseph"
+      ]
     },
     {
       "id": "thijs-dallinga-93016",
@@ -40494,7 +40887,11 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jean",
+        "philippe"
+      ]
     },
     {
       "id": "souleymane-isaak-toure-195893",
@@ -40577,7 +40974,10 @@
         "de": 39,
         "es": 198,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "isaak"
+      ]
     },
     {
       "id": "amin-sarr-236955",
@@ -40890,7 +41290,11 @@
         "de": 103,
         "es": 314,
         "pt": 66
-      }
+      },
+      "givenNames": [
+        "amir",
+        "junior"
+      ]
     },
     {
       "id": "arthur-atta-347644",
@@ -41430,7 +41834,10 @@
         "de": 3769,
         "es": 3783,
         "pt": 1478
-      }
+      },
+      "givenNames": [
+        "alan"
+      ]
     },
     {
       "id": "ulisses-alexandre-garcia-lopes-943",
@@ -41553,7 +41960,10 @@
         "de": 232,
         "es": 223,
         "pt": 67
-      }
+      },
+      "givenNames": [
+        "alexandre"
+      ]
     },
     {
       "id": "jonathan-christian-david-8489",
@@ -41626,7 +42036,10 @@
         "de": 2090,
         "es": 10592,
         "pt": 2472
-      }
+      },
+      "givenNames": [
+        "christian"
+      ]
     },
     {
       "id": "luis-henrique-tomaz-de-lima-10077",
@@ -42215,7 +42628,11 @@
         "de": 48,
         "es": 116,
         "pt": 95
-      }
+      },
+      "givenNames": [
+        "ali",
+        "mohamed"
+      ]
     },
     {
       "id": "edon-zhegrova-48392",
@@ -42896,7 +43313,10 @@
         "de": 215,
         "es": 378,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "david"
+      ]
     },
     {
       "id": "antoine-joujou-289304",
@@ -43035,7 +43455,11 @@
         "de": 1648,
         "es": 3531,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "kenneth",
+        "jordan"
+      ]
     },
     {
       "id": "henrik-wendel-meister-331678",
@@ -43192,7 +43616,10 @@
         "de": 541,
         "es": 210,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "emmanuel"
+      ]
     },
     {
       "id": "robinio-vaz-435482",
@@ -44069,7 +44496,10 @@
         "de": 3381,
         "es": 3144,
         "pt": 1711
-      }
+      },
+      "givenNames": [
+        "peter"
+      ]
     },
     {
       "id": "anthony-le-tallec-20731",
@@ -45014,7 +45444,10 @@
         "de": 61,
         "es": 507,
         "pt": 169
-      }
+      },
+      "givenNames": [
+        "manuel"
+      ]
     },
     {
       "id": "francesc-fabregas-i-soler-108",
@@ -45729,7 +46162,10 @@
         "de": 136,
         "es": 361,
         "pt": 193
-      }
+      },
+      "givenNames": [
+        "abou"
+      ]
     },
     {
       "id": "salomon-armand-magloire-kalou-25352",
@@ -45872,7 +46308,10 @@
         "de": 630,
         "es": 923,
         "pt": 505
-      }
+      },
+      "givenNames": [
+        "armand"
+      ]
     },
     {
       "id": "arnold-mvuemba-42346",
@@ -47398,7 +47837,10 @@
         "de": 110,
         "es": 435,
         "pt": 89
-      }
+      },
+      "givenNames": [
+        "joseph"
+      ]
     },
     {
       "id": "fabio-pereira-da-silva-21089",
@@ -48062,7 +48504,10 @@
         "de": 48,
         "es": 28,
         "pt": 14
-      }
+      },
+      "givenNames": [
+        "christian"
+      ]
     },
     {
       "id": "gael-givet-viaros-113658",
@@ -48278,7 +48723,11 @@
         "de": 237,
         "es": 485,
         "pt": 191
-      }
+      },
+      "givenNames": [
+        "christian",
+        "kojo"
+      ]
     },
     {
       "id": "steven-fletcher-19398",
@@ -49176,7 +49625,10 @@
         "de": 612,
         "es": 2442,
         "pt": 953
-      }
+      },
+      "givenNames": [
+        "ben"
+      ]
     },
     {
       "id": "david-luiz-moreira-marinho-2283",
@@ -49924,7 +50376,10 @@
         "de": 9,
         "es": 18,
         "pt": 5
-      }
+      },
+      "givenNames": [
+        "serigne"
+      ]
     },
     {
       "id": "jean-ii-makoun-105282",
@@ -51247,7 +51702,10 @@
         "de": 41,
         "es": 186,
         "pt": 295
-      }
+      },
+      "givenNames": [
+        "paulo"
+      ]
     },
     {
       "id": "hugo-hadrien-dominique-lloris-159",
@@ -51361,7 +51819,10 @@
         "de": 2393,
         "es": 6027,
         "pt": 2038
-      }
+      },
+      "givenNames": [
+        "dominique"
+      ]
     },
     {
       "id": "moussa-sissoko-179",
@@ -51749,7 +52210,11 @@
         "de": 5272,
         "es": 14508,
         "pt": 6150
-      }
+      },
+      "givenNames": [
+        "michael",
+        "walter"
+      ]
     },
     {
       "id": "jose-miguel-da-rocha-fonte-2675",
@@ -51926,7 +52391,10 @@
         "de": 126,
         "es": 465,
         "pt": 927
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "massadio-haidara-3333",
@@ -52317,7 +52785,10 @@
         "de": 158,
         "es": 348,
         "pt": 145
-      }
+      },
+      "givenNames": [
+        "gerard"
+      ]
     },
     {
       "id": "romain-gregoire-clement-amalfitano-21705",
@@ -52407,7 +52878,11 @@
         "de": 8,
         "es": 28,
         "pt": 5
-      }
+      },
+      "givenNames": [
+        "gregoire",
+        "clement"
+      ]
     },
     {
       "id": "mathieu-debuchy-22085",
@@ -52740,7 +53215,10 @@
         "de": 186,
         "es": 416,
         "pt": 173
-      }
+      },
+      "givenNames": [
+        "alex"
+      ]
     },
     {
       "id": "yacouba-sylla-39341",
@@ -53436,7 +53914,10 @@
         "de": 13,
         "es": 12,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "kader"
+      ]
     },
     {
       "id": "alou-diarra-87051",
@@ -55122,7 +55603,11 @@
         "de": 676,
         "es": 2645,
         "pt": 1257
-      }
+      },
+      "givenNames": [
+        "wilfried",
+        "armel"
+      ]
     },
     {
       "id": "etienne-rene-capoue-18802",
@@ -55186,7 +55671,10 @@
         "de": 52,
         "es": 976,
         "pt": 73
-      }
+      },
+      "givenNames": [
+        "rene"
+      ]
     },
     {
       "id": "mamadou-sakho-18842",
@@ -56023,7 +56511,11 @@
         "de": 57,
         "es": 155,
         "pt": 43
-      }
+      },
+      "givenNames": [
+        "john",
+        "joseph"
+      ]
     },
     {
       "id": "ricky-van-wolfswinkel-48390",
@@ -56140,7 +56632,10 @@
         "de": 247,
         "es": 208,
         "pt": 269
-      }
+      },
+      "givenNames": [
+        "van"
+      ]
     },
     {
       "id": "thievy-guivane-bifouma-koulossa-49905",
@@ -56809,7 +57304,11 @@
         "de": 1324,
         "es": 1392,
         "pt": 835
-      }
+      },
+      "givenNames": [
+        "jeremy",
+        "edgar"
+      ]
     },
     {
       "id": "benjamin-fernand-lucien-francois-stambouli-407",
@@ -56918,7 +57417,11 @@
         "de": 262,
         "es": 80,
         "pt": 38
-      }
+      },
+      "givenNames": [
+        "lucien",
+        "francois"
+      ]
     },
     {
       "id": "ander-herrera-aguera-898",
@@ -57688,7 +58191,10 @@
         "de": 37,
         "es": 273,
         "pt": 712
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "thierry-winston-jordan-ambrose-20673",
@@ -57753,7 +58259,11 @@
         "de": 14,
         "es": 46,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "winston",
+        "jordan"
+      ]
     },
     {
       "id": "oluwaseyi-babajide-ojo-22010",
@@ -58051,7 +58561,10 @@
         "de": 74,
         "es": 329,
         "pt": 156
-      }
+      },
+      "givenNames": [
+        "joseph"
+      ]
     },
     {
       "id": "bafetimbi-fredius-gomis-44355",
@@ -58802,7 +59315,10 @@
           ]
         }
       ],
-      "fame": null
+      "fame": null,
+      "givenNames": [
+        "antonio"
+      ]
     },
     {
       "id": "jason-gregory-marianne-denayer-649",
@@ -58941,7 +59457,10 @@
         "de": 59,
         "es": 178,
         "pt": 85
-      }
+      },
+      "givenNames": [
+        "gregory"
+      ]
     },
     {
       "id": "memphis-depay-667",
@@ -59376,7 +59895,10 @@
         "de": 858,
         "es": 8149,
         "pt": 1862
-      }
+      },
+      "givenNames": [
+        "jordan"
+      ]
     },
     {
       "id": "andre-morgan-rami-ayew-1370",
@@ -59547,7 +60069,10 @@
         "de": 1290,
         "es": 2184,
         "pt": 989
-      }
+      },
+      "givenNames": [
+        "morgan"
+      ]
     },
     {
       "id": "jordan-kevin-amavi-1901",
@@ -59629,7 +60154,10 @@
         "de": 14,
         "es": 55,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "kevin"
+      ]
     },
     {
       "id": "dimitri-payet-1912",
@@ -59958,7 +60486,10 @@
         "de": 338,
         "es": 1310,
         "pt": 422
-      }
+      },
+      "givenNames": [
+        "james"
+      ]
     },
     {
       "id": "idrissa-gana-gueye-2990",
@@ -60361,7 +60892,10 @@
         "de": 1594,
         "es": 2570,
         "pt": 1072
-      }
+      },
+      "givenNames": [
+        "pierre"
+      ]
     },
     {
       "id": "nils-ola-toivonen-6868",
@@ -60495,7 +61029,10 @@
         "de": 82,
         "es": 184,
         "pt": 85
-      }
+      },
+      "givenNames": [
+        "ola"
+      ]
     },
     {
       "id": "dieudonne-mbokani-bezua-8465",
@@ -60932,7 +61469,10 @@
         "de": 46,
         "es": 149,
         "pt": 56
-      }
+      },
+      "givenNames": [
+        "peter"
+      ]
     },
     {
       "id": "matthew-miazga-19607",
@@ -61228,7 +61768,10 @@
         "de": 54,
         "es": 59,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jason"
+      ]
     },
     {
       "id": "el-hadji-papy-mison-djilobodji-21487",
@@ -61356,7 +61899,10 @@
         "de": 88,
         "es": 49,
         "pt": 10
-      }
+      },
+      "givenNames": [
+        "papy"
+      ]
     },
     {
       "id": "franck-tabanou-21494",
@@ -62097,7 +62643,10 @@
         "de": 48,
         "es": 38,
         "pt": 16
-      }
+      },
+      "givenNames": [
+        "gregoire"
+      ]
     },
     {
       "id": "pedro-chirivella-burgos-93671",
@@ -62490,7 +63039,10 @@
         "de": 179,
         "es": 1761,
         "pt": 406
-      }
+      },
+      "givenNames": [
+        "bertrand"
+      ]
     },
     {
       "id": "adilson-angel-abreu-de-almeida-gomes-896",
@@ -62623,7 +63175,10 @@
         "de": 108,
         "es": 556,
         "pt": 326
-      }
+      },
+      "givenNames": [
+        "angel"
+      ]
     },
     {
       "id": "joshua-erowoli-orisunmihare-oluwaseun-1279",
@@ -63707,7 +64262,10 @@
         "de": 173,
         "es": 122,
         "pt": 37
-      }
+      },
+      "givenNames": [
+        "pawel"
+      ]
     },
     {
       "id": "nampalys-mendy-18785",
@@ -64182,7 +64740,10 @@
         "de": 0,
         "es": 76,
         "pt": 14
-      }
+      },
+      "givenNames": [
+        "ibrahim"
+      ]
     },
     {
       "id": "jeremy-pied-22226",
@@ -64583,7 +65144,11 @@
         "de": 281,
         "es": 501,
         "pt": 414
-      }
+      },
+      "givenNames": [
+        "alain",
+        "stephane"
+      ]
     },
     {
       "id": "lucas-rodrigues-moura-da-silva-178",
@@ -65558,7 +66123,10 @@
         "de": 661,
         "es": 2477,
         "pt": 1327
-      }
+      },
+      "givenNames": [
+        "armand"
+      ]
     },
     {
       "id": "jonas-bybjerg-lossl-2727",
@@ -65750,7 +66318,10 @@
         "de": 136,
         "es": 168,
         "pt": 37
-      }
+      },
+      "givenNames": [
+        "michel"
+      ]
     },
     {
       "id": "florian-gregoire-claude-lejeune-18895",
@@ -65860,7 +66431,11 @@
         "de": 63,
         "es": 1785,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "gregoire",
+        "claude"
+      ]
     },
     {
       "id": "terence-kongolo-19043",
@@ -66155,7 +66730,10 @@
         "de": 19,
         "es": 177,
         "pt": 11
-      }
+      },
+      "givenNames": [
+        "van"
+      ]
     },
     {
       "id": "trevoh-thomas-chalobah-19720",
@@ -66335,7 +66913,10 @@
         "de": 402,
         "es": 1614,
         "pt": 666
-      }
+      },
+      "givenNames": [
+        "thomas"
+      ]
     },
     {
       "id": "dodi-lukebakio-ngandoli-25458",
@@ -66587,7 +67168,10 @@
         "de": 18,
         "es": 5624,
         "pt": 541
-      }
+      },
+      "givenNames": [
+        "marcelo"
+      ]
     },
     {
       "id": "fousseni-diabate-50101",
@@ -66962,7 +67546,11 @@
         "de": 4264,
         "es": 5662,
         "pt": 1575
-      }
+      },
+      "givenNames": [
+        "will",
+        "john"
+      ]
     },
     {
       "id": "joao-filipe-iria-santos-moutinho-2677",
@@ -67117,7 +67705,10 @@
         "de": 1205,
         "es": 2175,
         "pt": 2618
-      }
+      },
+      "givenNames": [
+        "filipe"
+      ]
     },
     {
       "id": "romain-ghanem-paul-saiss-2716",
@@ -67241,7 +67832,10 @@
         "de": 345,
         "es": 687,
         "pt": 128
-      }
+      },
+      "givenNames": [
+        "paul"
+      ]
     },
     {
       "id": "youri-marion-a-tielemans-2926",
@@ -67505,7 +68099,10 @@
         "de": 77,
         "es": 368,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "michael"
+      ]
     },
     {
       "id": "willy-arnaud-zobo-boly-18739",
@@ -67799,7 +68396,10 @@
         "de": 70,
         "es": 154,
         "pt": 390
-      }
+      },
+      "givenNames": [
+        "ricardo"
+      ]
     },
     {
       "id": "helder-wander-sousa-de-azevedo-e-costa-18752",
@@ -68143,7 +68743,10 @@
         "de": 182,
         "es": 2262,
         "pt": 766
-      }
+      },
+      "givenNames": [
+        "filipe"
+      ]
     },
     {
       "id": "ricardo-domingos-barbosa-pereira-18771",
@@ -68274,7 +68877,10 @@
         "de": 82,
         "es": 408,
         "pt": 592
-      }
+      },
+      "givenNames": [
+        "domingos"
+      ]
     },
     {
       "id": "issa-laye-lucas-jean-diop-18814",
@@ -68348,7 +68954,11 @@
         "de": 2000,
         "es": 6513,
         "pt": 1166
-      }
+      },
+      "givenNames": [
+        "lucas",
+        "jean"
+      ]
     },
     {
       "id": "yves-bissouma-18968",
@@ -68779,7 +69389,10 @@
         "de": 14,
         "es": 28,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "edward"
+      ]
     },
     {
       "id": "maxime-le-marchand-19019",
@@ -69086,7 +69699,10 @@
         "de": 13,
         "es": 28,
         "pt": 9
-      }
+      },
+      "givenNames": [
+        "nino"
+      ]
     },
     {
       "id": "adama-salimou-diakhaby-19057",
@@ -71218,7 +71834,10 @@
         "de": 34,
         "es": 31,
         "pt": 21
-      }
+      },
+      "givenNames": [
+        "lionel"
+      ]
     },
     {
       "id": "allan-irenee-saint-maximin-22173",
@@ -71539,7 +72158,10 @@
         "de": 6,
         "es": 598,
         "pt": 71
-      }
+      },
+      "givenNames": [
+        "christophe"
+      ]
     },
     {
       "id": "carlos-vinicius-alves-morais-104",
@@ -71897,7 +72519,10 @@
         "de": 449,
         "es": 1967,
         "pt": 723
-      }
+      },
+      "givenNames": [
+        "francis"
+      ]
     },
     {
       "id": "james-david-rodriguez-rubio-517",
@@ -72191,7 +72816,10 @@
         "de": 12197,
         "es": 65912,
         "pt": 15016
-      }
+      },
+      "givenNames": [
+        "david"
+      ]
     },
     {
       "id": "fernando-marcal-de-oliveira-652",
@@ -72628,7 +73256,10 @@
         "de": 29,
         "es": 253,
         "pt": 38
-      }
+      },
+      "givenNames": [
+        "stephane"
+      ]
     },
     {
       "id": "runar-alex-runarsson-2784",
@@ -72797,7 +73428,10 @@
         "de": 25,
         "es": 72,
         "pt": 29
-      }
+      },
+      "givenNames": [
+        "alex"
+      ]
     },
     {
       "id": "edouard-osoque-mendy-2986",
@@ -73010,7 +73644,10 @@
         "de": 885,
         "es": 3192,
         "pt": 1104
-      }
+      },
+      "givenNames": [
+        "cheikh"
+      ]
     },
     {
       "id": "mohamed-said-benrahma-19361",
@@ -73137,7 +73774,10 @@
         "de": 102,
         "es": 385,
         "pt": 157
-      }
+      },
+      "givenNames": [
+        "said"
+      ]
     },
     {
       "id": "cedric-kipre-19546",
@@ -73457,7 +74097,12 @@
         "de": 2858,
         "es": 7468,
         "pt": 2626
-      }
+      },
+      "givenNames": [
+        "alain",
+        "andre",
+        "gabriel"
+      ]
     },
     {
       "id": "wesley-tidjan-fofana-22094",
@@ -73718,7 +74363,10 @@
         "de": 1250,
         "es": 5944,
         "pt": 20432
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "jean-philippe-mateta-25927",
@@ -73883,7 +74531,10 @@
         "de": 44,
         "es": 374,
         "pt": 90
-      }
+      },
+      "givenNames": [
+        "abdul"
+      ]
     },
     {
       "id": "vitor-machado-ferreira-128384",
@@ -74212,7 +74863,10 @@
         "de": 64,
         "es": 102,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "richard"
+      ]
     },
     {
       "id": "odsonne-edouard-1135",
@@ -74585,7 +75239,10 @@
         "de": 116,
         "es": 260,
         "pt": 76
-      }
+      },
+      "givenNames": [
+        "saman"
+      ]
     },
     {
       "id": "bruno-guimaraes-rodriguez-moura-10135",
@@ -74846,7 +75503,10 @@
         "de": 7,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "marc"
+      ]
     },
     {
       "id": "romain-paul-jean-michel-perraud-20600",
@@ -74947,7 +75607,10 @@
         "de": 23,
         "es": 203,
         "pt": 44
-      }
+      },
+      "givenNames": [
+        "paul"
+      ]
     },
     {
       "id": "yoane-wissa-20649",
@@ -75290,7 +75953,12 @@
         "de": 111,
         "es": 470,
         "pt": 240
-      }
+      },
+      "givenNames": [
+        "mamadou",
+        "william",
+        "georges"
+      ]
     },
     {
       "id": "pierre-lees-melou-22170",
@@ -75622,7 +76290,10 @@
         "de": 8620,
         "es": 15259,
         "pt": 3467
-      }
+      },
+      "givenNames": [
+        "jerry"
+      ]
     },
     {
       "id": "andrew-abiola-omobamidele-147835",
@@ -75792,7 +76463,10 @@
         "de": 70,
         "es": 273,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "scott"
+      ]
     },
     {
       "id": "jake-o-brien-270139",
@@ -76229,7 +76903,10 @@
         "de": 2735,
         "es": 761,
         "pt": 313
-      }
+      },
+      "givenNames": [
+        "thilo"
+      ]
     },
     {
       "id": "layvin-marc-kurzawa-263",
@@ -76372,7 +77049,10 @@
         "de": 238,
         "es": 1161,
         "pt": 481
-      }
+      },
+      "givenNames": [
+        "marc"
+      ]
     },
     {
       "id": "mateus-cardoso-lemos-martins-691",
@@ -76676,7 +77356,10 @@
         "de": 2105,
         "es": 23839,
         "pt": 3427
-      }
+      },
+      "givenNames": [
+        "antonio"
+      ]
     },
     {
       "id": "goncalo-manuel-ganchinho-guedes-925",
@@ -76839,7 +77522,10 @@
         "de": 251,
         "es": 6051,
         "pt": 1596
-      }
+      },
+      "givenNames": [
+        "manuel"
+      ]
     },
     {
       "id": "duje-caleta-car-1902",
@@ -77045,7 +77731,10 @@
         "de": 195,
         "es": 510,
         "pt": 315
-      }
+      },
+      "givenNames": [
+        "bernard"
+      ]
     },
     {
       "id": "pablo-sarabia-garcia-2056",
@@ -77294,7 +77983,10 @@
         "de": 57,
         "es": 153,
         "pt": 63
-      }
+      },
+      "givenNames": [
+        "oumar"
+      ]
     },
     {
       "id": "wout-felix-lina-faes-8694",
@@ -77385,7 +78077,10 @@
         "de": 113,
         "es": 329,
         "pt": 137
-      }
+      },
+      "givenNames": [
+        "felix"
+      ]
     },
     {
       "id": "renan-augusto-lodi-dos-santos-10122",
@@ -77519,7 +78214,10 @@
         "de": 69,
         "es": 1318,
         "pt": 5123
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "carlens-jean-fedlaire-ruby-arcus-20850",
@@ -77612,7 +78310,10 @@
           ]
         }
       ],
-      "fame": null
+      "fame": null,
+      "givenNames": [
+        "jean"
+      ]
     },
     {
       "id": "nayef-aguerd-21694",
@@ -77857,7 +78558,10 @@
         "de": 189,
         "es": 1007,
         "pt": 12
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "orel-johnson-mangala-24882",
@@ -78341,7 +79045,10 @@
         "de": 0,
         "es": 39,
         "pt": 69
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "julio-cesar-enciso-espinola-70747",
@@ -78739,7 +79446,10 @@
         "de": 64,
         "es": 39,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "mohamed"
+      ]
     },
     {
       "id": "boubacar-traore-157912",
@@ -78964,7 +79674,10 @@
         "de": 1647,
         "es": 2460,
         "pt": 1004
-      }
+      },
+      "givenNames": [
+        "georges"
+      ]
     },
     {
       "id": "loic-bade-174918",
@@ -79350,7 +80063,10 @@
         "de": 80,
         "es": 405,
         "pt": 147
-      }
+      },
+      "givenNames": [
+        "aboubacar"
+      ]
     },
     {
       "id": "ethan-chidiebere-nwaneri-313236",
@@ -79991,7 +80707,10 @@
         "de": 158,
         "es": 377,
         "pt": 240
-      }
+      },
+      "givenNames": [
+        "willy"
+      ]
     },
     {
       "id": "ivo-grbic-14382",
@@ -80200,7 +80919,10 @@
         "de": 21,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jeremiah"
+      ]
     },
     {
       "id": "jean-ricner-bellegarde-20665",
@@ -80375,7 +81097,11 @@
         "de": 227,
         "es": 1261,
         "pt": 556
-      }
+      },
+      "givenNames": [
+        "wilson",
+        "arthur"
+      ]
     },
     {
       "id": "ibrahim-sangare-22149",
@@ -80758,7 +81484,10 @@
         "de": 22,
         "es": 53,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "william"
+      ]
     },
     {
       "id": "lyle-brent-foster-98936",
@@ -81952,7 +82681,10 @@
         "de": 132,
         "es": 94,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "adama"
+      ]
     },
     {
       "id": "andrey-nascimento-dos-santos-305834",
@@ -82068,7 +82800,10 @@
         "de": 310,
         "es": 2300,
         "pt": 4658
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "valentin-barco-319572",
@@ -82299,7 +83034,11 @@
         "de": 893,
         "es": 3027,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "manuel",
+        "jadon"
+      ]
     },
     {
       "id": "wilson-serge-eric-odobert-336564",
@@ -82354,7 +83093,11 @@
         "de": 107,
         "es": 297,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "serge",
+        "eric"
+      ]
     },
     {
       "id": "carlos-noom-quomah-baleba-356041",
@@ -82583,7 +83326,11 @@
         "de": 224,
         "es": 992,
         "pt": 395
-      }
+      },
+      "givenNames": [
+        "dimitri",
+        "roger"
+      ]
     },
     {
       "id": "marco-asensio-willemsen-746",
@@ -83068,7 +83815,10 @@
         "de": 121,
         "es": 399,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "sean"
+      ]
     },
     {
       "id": "manuel-ugarte-ribeiro-51494",
@@ -83327,7 +84077,10 @@
         "de": 1623,
         "es": 1260,
         "pt": 449
-      }
+      },
+      "givenNames": [
+        "henri"
+      ]
     },
     {
       "id": "abdallah-dipo-sima-277191",
@@ -83588,7 +84341,10 @@
         "de": 42,
         "es": 37,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "bastien"
+      ]
     },
     {
       "id": "mathis-amougou-395762",
@@ -84024,7 +84780,10 @@
         "de": 62,
         "es": 237,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "pascal"
+      ]
     },
     {
       "id": "bafode-diakite-22136",
@@ -84189,7 +84948,10 @@
         "de": 65,
         "es": 3117,
         "pt": 171
-      }
+      },
+      "givenNames": [
+        "daniel"
+      ]
     },
     {
       "id": "olivier-maxime-boscagli-22160",
@@ -84307,7 +85069,10 @@
         "de": 73,
         "es": 157,
         "pt": 99
-      }
+      },
+      "givenNames": [
+        "maxime"
+      ]
     },
     {
       "id": "reinildo-isnard-mandava-22225",
@@ -84563,7 +85328,10 @@
         "de": 141,
         "es": 321,
         "pt": 40
-      }
+      },
+      "givenNames": [
+        "johan"
+      ]
     },
     {
       "id": "lucas-estella-perri-80296",
@@ -85123,7 +85891,10 @@
         "de": 4896,
         "es": 21262,
         "pt": 9525
-      }
+      },
+      "givenNames": [
+        "rayan"
+      ]
     },
     {
       "id": "xavier-quentin-shay-simons-162016",
@@ -85227,7 +85998,11 @@
         "de": 3280,
         "es": 8636,
         "pt": 2408
-      }
+      },
+      "givenNames": [
+        "quentin",
+        "shay"
+      ]
     },
     {
       "id": "adrien-truffert-162267",
@@ -85592,7 +86367,10 @@
         "de": 270,
         "es": 1003,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "habib"
+      ]
     },
     {
       "id": "eli-junior-kroupi-368030",
@@ -85648,7 +86426,10 @@
         "de": 478,
         "es": 3412,
         "pt": 108
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "jaydee-canvot-412759",
@@ -86089,7 +86870,10 @@
         "de": 123718,
         "es": 248401,
         "pt": 73028
-      }
+      },
+      "givenNames": [
+        "andres"
+      ]
     },
     {
       "id": "ludovic-jean-luc-butelle-21136",
@@ -86277,7 +87061,10 @@
         "de": 16,
         "es": 74,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jeanluc"
+      ]
     },
     {
       "id": "jeremie-brechet-86051",
@@ -86607,7 +87394,10 @@
         "de": 48,
         "es": 4732,
         "pt": 120
-      }
+      },
+      "givenNames": [
+        "guido"
+      ]
     },
     {
       "id": "marco-gaston-ruben-rodriguez-10150",
@@ -86777,7 +87567,10 @@
         "de": 27,
         "es": 6368,
         "pt": 740
-      }
+      },
+      "givenNames": [
+        "gaston"
+      ]
     },
     {
       "id": "rio-antonio-zoba-mavuba-87082",
@@ -86867,7 +87660,10 @@
         "de": 94,
         "es": 525,
         "pt": 166
-      }
+      },
+      "givenNames": [
+        "antonio"
+      ]
     },
     {
       "id": "franck-signorino-87227",
@@ -87053,7 +87849,11 @@
         "de": 684,
         "es": 2695,
         "pt": 1030
-      }
+      },
+      "givenNames": [
+        "bilal",
+        "sylvain"
+      ]
     },
     {
       "id": "gary-christofer-kagelmacher-perez-8528",
@@ -87473,7 +88273,10 @@
         "de": 30,
         "es": 44,
         "pt": 14
-      }
+      },
+      "givenNames": [
+        "gauthier"
+      ]
     },
     {
       "id": "yuri-berchiche-izeta-47273",
@@ -88013,7 +88816,10 @@
         "de": 24,
         "es": 103,
         "pt": 83
-      }
+      },
+      "givenNames": [
+        "pedro"
+      ]
     },
     {
       "id": "guirane-n-daw-113646",
@@ -88704,7 +89510,10 @@
         "de": 500,
         "es": 2850,
         "pt": 1953
-      }
+      },
+      "givenNames": [
+        "alexandre"
+      ]
     },
     {
       "id": "abdelaziz-barrada-47224",
@@ -90045,7 +90854,11 @@
         "de": 4154,
         "es": 12002,
         "pt": 3179
-      }
+      },
+      "givenNames": [
+        "francois",
+        "bernard"
+      ]
     },
     {
       "id": "neymar-da-silva-santos-junior-276",
@@ -90421,7 +91234,10 @@
         "de": 212,
         "es": 1857,
         "pt": 295
-      }
+      },
+      "givenNames": [
+        "dominique"
+      ]
     },
     {
       "id": "stefan-mitrovic-2819",
@@ -90830,7 +91646,10 @@
         "de": 8,
         "es": 17,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "serge"
+      ]
     },
     {
       "id": "josuha-jeremy-akoi-fara-guilavogui-25410",
@@ -90954,7 +91773,10 @@
         "de": 654,
         "es": 127,
         "pt": 33
-      }
+      },
+      "givenNames": [
+        "jeremy"
+      ]
     },
     {
       "id": "sebastian-dubarbier-46788",
@@ -91374,7 +92196,10 @@
         "de": 14,
         "es": 769,
         "pt": 22
-      }
+      },
+      "givenNames": [
+        "cheikh"
+      ]
     },
     {
       "id": "faycal-fajr-2715",
@@ -91845,7 +92670,10 @@
         "de": 17,
         "es": 95,
         "pt": 55
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "timothee-kolodziejczak-22086",
@@ -92324,7 +93152,10 @@
         "de": 6,
         "es": 95,
         "pt": 3
-      }
+      },
+      "givenNames": [
+        "javier"
+      ]
     },
     {
       "id": "mariano-ferreira-filho-434",
@@ -92954,7 +93785,10 @@
         "de": 16,
         "es": 43,
         "pt": 117
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "yannick-ferreira-carrasco-2923",
@@ -93489,7 +94323,10 @@
         "de": 10,
         "es": 114,
         "pt": 8
-      }
+      },
+      "givenNames": [
+        "benoit"
+      ]
     },
     {
       "id": "danilo-barbosa-da-silva-22167",
@@ -94236,7 +95073,10 @@
         "de": 545,
         "es": 1408,
         "pt": 605
-      }
+      },
+      "givenNames": [
+        "ben"
+      ]
     },
     {
       "id": "paulo-henrique-chagas-de-lima-10311",
@@ -94521,7 +95361,10 @@
         "de": 0,
         "es": 10,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "serge"
+      ]
     },
     {
       "id": "jonas-martin-22258",
@@ -94967,7 +95810,10 @@
         "de": 41,
         "es": 170,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "manuel"
+      ]
     },
     {
       "id": "osvaldo-nicolas-fabian-gaitan-50907",
@@ -95175,7 +96021,11 @@
         "de": 68,
         "es": 2290,
         "pt": 424
-      }
+      },
+      "givenNames": [
+        "nicolas",
+        "fabian"
+      ]
     },
     {
       "id": "bakary-kone-53495",
@@ -95710,7 +96560,10 @@
         "de": 26956,
         "es": 40879,
         "pt": 20500
-      }
+      },
+      "givenNames": [
+        "ousmane"
+      ]
     },
     {
       "id": "sebastien-mathieu-corchia-560",
@@ -95845,7 +96698,10 @@
         "de": 13,
         "es": 39,
         "pt": 23
-      }
+      },
+      "givenNames": [
+        "mathieu"
+      ]
     },
     {
       "id": "vukasin-jovanovic-1256",
@@ -96358,7 +97214,10 @@
         "de": 24,
         "es": 28,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jules"
+      ]
     },
     {
       "id": "oussama-tannane-37191",
@@ -96659,7 +97518,10 @@
         "de": 9,
         "es": 836,
         "pt": 35
-      }
+      },
+      "givenNames": [
+        "alejandro"
+      ]
     },
     {
       "id": "ryad-boudebouz-47436",
@@ -97167,7 +98029,10 @@
         "de": 369,
         "es": 4401,
         "pt": 619
-      }
+      },
+      "givenNames": [
+        "benoit"
+      ]
     },
     {
       "id": "gelson-dany-batalha-martins-118",
@@ -97289,7 +98154,10 @@
         "de": 239,
         "es": 1053,
         "pt": 466
-      }
+      },
+      "givenNames": [
+        "dany"
+      ]
     },
     {
       "id": "malcom-filipe-silva-de-oliveira-156",
@@ -97466,7 +98334,10 @@
         "de": 337,
         "es": 1425,
         "pt": 3033
-      }
+      },
+      "givenNames": [
+        "filipe"
+      ]
     },
     {
       "id": "mouctar-diakhaby-916",
@@ -97766,7 +98637,10 @@
         "de": 14,
         "es": 333,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "paul"
+      ]
     },
     {
       "id": "karl-louis-brillant-toko-ekambi-1709",
@@ -98140,7 +99014,10 @@
         "de": 148,
         "es": 369,
         "pt": 1535
-      }
+      },
+      "givenNames": [
+        "ignacio"
+      ]
     },
     {
       "id": "martin-christensen-braithwaite-2737",
@@ -98835,7 +99712,10 @@
         "de": 2267,
         "es": 10809,
         "pt": 2523
-      }
+      },
+      "givenNames": [
+        "olivier"
+      ]
     },
     {
       "id": "modibo-sagnan-20661",
@@ -99535,7 +100415,10 @@
         "de": 359,
         "es": 488,
         "pt": 497
-      }
+      },
+      "givenNames": [
+        "pedro"
+      ]
     },
     {
       "id": "abdoulay-diaby-1495",
@@ -100250,7 +101133,11 @@
         "de": 0,
         "es": 309,
         "pt": 6
-      }
+      },
+      "givenNames": [
+        "yves",
+        "laurent"
+      ]
     },
     {
       "id": "luis-javier-suarez-charris-47237",
@@ -100354,7 +101241,10 @@
         "de": 985,
         "es": 16024,
         "pt": 1171
-      }
+      },
+      "givenNames": [
+        "javier"
+      ]
     },
     {
       "id": "kevin-carlos-omoruyi-benjamin-188319",
@@ -100906,7 +101796,10 @@
         "de": 77,
         "es": 13537,
         "pt": 1293
-      }
+      },
+      "givenNames": [
+        "ismael"
+      ]
     },
     {
       "id": "eray-ervin-comert-48372",
@@ -101023,7 +101916,10 @@
         "de": 942,
         "es": 1194,
         "pt": 102
-      }
+      },
+      "givenNames": [
+        "ervin"
+      ]
     },
     {
       "id": "dominik-greif-61142",
@@ -101228,7 +102124,10 @@
         "de": 37,
         "es": 33,
         "pt": 17
-      }
+      },
+      "givenNames": [
+        "julien"
+      ]
     },
     {
       "id": "kasper-dolberg-rasmussen-550",
@@ -101990,7 +102889,10 @@
         "de": 727,
         "es": 4089,
         "pt": 900
-      }
+      },
+      "givenNames": [
+        "alassane"
+      ]
     },
     {
       "id": "tanguy-austin-nianzou-kouassi-133110",
@@ -102899,7 +103801,10 @@
         "de": 11,
         "es": 72,
         "pt": 13
-      }
+      },
+      "givenNames": [
+        "faitout"
+      ]
     },
     {
       "id": "mihailo-ristic-21584",
@@ -103054,7 +103959,10 @@
         "de": 17,
         "es": 207,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "lilian"
+      ]
     },
     {
       "id": "sory-kaba-21714",
@@ -103325,7 +104233,10 @@
         "de": 41,
         "es": 341,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "fousseni"
+      ]
     },
     {
       "id": "ibrahima-kone-39245",
@@ -103627,7 +104538,10 @@
         "de": 234,
         "es": 605,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "denis"
+      ]
     },
     {
       "id": "joaquin-panichelli-390742",
@@ -103891,7 +104805,10 @@
         "de": 42,
         "es": 1706,
         "pt": 22
-      }
+      },
+      "givenNames": [
+        "gabriel"
+      ]
     },
     {
       "id": "irvin-charly-jose-cardona-8683",
@@ -104008,7 +104925,11 @@
         "de": 77,
         "es": 322,
         "pt": 81
-      }
+      },
+      "givenNames": [
+        "charly",
+        "jose"
+      ]
     },
     {
       "id": "maximiliano-caufriez-8718",
@@ -104308,7 +105229,11 @@
         "de": 46,
         "es": 484,
         "pt": 33
-      }
+      },
+      "givenNames": [
+        "andre",
+        "henri"
+      ]
     },
     {
       "id": "logan-evans-costa-21997",
@@ -104391,7 +105316,10 @@
         "de": 0,
         "es": 1619,
         "pt": 269
-      }
+      },
+      "givenNames": [
+        "evans"
+      ]
     },
     {
       "id": "yvan-latour-neyou-noupa-41976",
@@ -104557,7 +105485,10 @@
         "de": 172,
         "es": 1971,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jerome"
+      ]
     },
     {
       "id": "lucas-perrin-67953",
@@ -104914,7 +105845,10 @@
         "de": 3089,
         "es": 25472,
         "pt": 45115
-      }
+      },
+      "givenNames": [
+        "felipe"
+      ]
     },
     {
       "id": "thiago-ezequiel-almada-6067",
@@ -105013,7 +105947,10 @@
         "de": 559,
         "es": 31973,
         "pt": 11928
-      }
+      },
+      "givenNames": [
+        "ezequiel"
+      ]
     },
     {
       "id": "gabriel-alonso-suazo-urbina-11421",
@@ -106337,7 +107274,10 @@
         "de": 2687,
         "es": 430,
         "pt": 157
-      }
+      },
+      "givenNames": [
+        "orlando"
+      ]
     },
     {
       "id": "georges-constant-mandjeck-3404",
@@ -106542,7 +107482,10 @@
         "de": 32,
         "es": 22,
         "pt": 7
-      }
+      },
+      "givenNames": [
+        "constant"
+      ]
     },
     {
       "id": "luiz-gustavo-dias-1909",
@@ -106713,7 +107656,10 @@
           ]
         }
       ],
-      "fame": null
+      "fame": null,
+      "givenNames": [
+        "gustavo"
+      ]
     },
     {
       "id": "beninwende-yann-jonathan-pitroipa-20613",
@@ -106804,7 +107750,11 @@
         "de": 404,
         "es": 85,
         "pt": 41
-      }
+      },
+      "givenNames": [
+        "yann",
+        "jonathan"
+      ]
     },
     {
       "id": "dante-bonfim-costa-santos-22163",
@@ -107184,7 +108134,10 @@
           ]
         }
       ],
-      "fame": null
+      "fame": null,
+      "givenNames": [
+        "vincent"
+      ]
     },
     {
       "id": "diego-armando-valentin-contento-25451",
@@ -107311,7 +108264,11 @@
         "de": 2065,
         "es": 344,
         "pt": 65
-      }
+      },
+      "givenNames": [
+        "armando",
+        "valentin"
+      ]
     },
     {
       "id": "nemanja-pejcinovic-80888",
@@ -107810,7 +108767,10 @@
         "de": 16342,
         "es": 1457,
         "pt": 1260
-      }
+      },
+      "givenNames": [
+        "christian"
+      ]
     },
     {
       "id": "johan-audel-111423",
@@ -108183,7 +109143,10 @@
         "de": 47,
         "es": 13,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "fallou"
+      ]
     },
     {
       "id": "giovanni-guy-yann-sio-50610",
@@ -108381,7 +109344,10 @@
         "de": 33,
         "es": 39,
         "pt": 14
-      }
+      },
+      "givenNames": [
+        "yann"
+      ]
     },
     {
       "id": "ibrahim-sissoko-62205",
@@ -109086,7 +110052,10 @@
         "de": 44,
         "es": 47,
         "pt": 276
-      }
+      },
+      "givenNames": [
+        "antonio"
+      ]
     },
     {
       "id": "jacques-zoua-daogari-3410",
@@ -109845,7 +110814,11 @@
         "de": 31,
         "es": 14,
         "pt": 8
-      }
+      },
+      "givenNames": [
+        "thomas",
+        "robin"
+      ]
     },
     {
       "id": "benjamin-paa-kwesi-henrichs-98",
@@ -111189,7 +112162,10 @@
         "de": 3522,
         "es": 1868,
         "pt": 1857
-      }
+      },
+      "givenNames": [
+        "jose"
+      ]
     },
     {
       "id": "breel-donald-embolo-421",
@@ -111282,7 +112258,10 @@
         "de": 14043,
         "es": 10456,
         "pt": 3807
-      }
+      },
+      "givenNames": [
+        "donald"
+      ]
     },
     {
       "id": "serhou-yadaly-guirassy-21393",
@@ -111547,7 +112526,10 @@
         "de": 75,
         "es": 43,
         "pt": 21
-      }
+      },
+      "givenNames": [
+        "emile"
+      ]
     },
     {
       "id": "niklas-uwe-schmidt-25533",
@@ -111666,7 +112648,10 @@
         "de": 566,
         "es": 0,
         "pt": 15
-      }
+      },
+      "givenNames": [
+        "uwe"
+      ]
     },
     {
       "id": "vincent-olivier-sierro-48491",
@@ -111793,7 +112778,10 @@
         "de": 287,
         "es": 98,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "olivier"
+      ]
     },
     {
       "id": "ludovic-lamine-sane-50927",
@@ -111879,7 +112867,10 @@
         "de": 70,
         "es": 37,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "lamine"
+      ]
     },
     {
       "id": "paul-georges-ntep-de-madiba-71567",
@@ -112455,7 +113446,10 @@
         "de": 808,
         "es": 490,
         "pt": 132
-      }
+      },
+      "givenNames": [
+        "landry"
+      ]
     },
     {
       "id": "jean-kevin-augustin-1164",
@@ -112833,7 +113827,10 @@
         "de": 646,
         "es": 160,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "francois"
+      ]
     },
     {
       "id": "vincent-edouard-andre-koziello-24804",
@@ -112943,7 +113940,11 @@
         "de": 78,
         "es": 50,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "edouard",
+        "andre"
+      ]
     },
     {
       "id": "chadrac-akolo-ababa-26304",
@@ -113143,7 +114144,10 @@
         "de": 335,
         "es": 7239,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "julian"
+      ]
     },
     {
       "id": "hamza-mendyl-402",
@@ -113786,7 +114790,10 @@
         "de": 156,
         "es": 1510,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "faustino"
+      ]
     },
     {
       "id": "jerome-roussillon-25404",
@@ -113967,7 +114974,10 @@
         "de": 703,
         "es": 271,
         "pt": 187
-      }
+      },
+      "givenNames": [
+        "alexandre"
+      ]
     },
     {
       "id": "tomas-koubek-2192",
@@ -114159,7 +115169,10 @@
         "de": 2598,
         "es": 493,
         "pt": 246
-      }
+      },
+      "givenNames": [
+        "ramy"
+      ]
     },
     {
       "id": "chang-hoon-kwon-2913",
@@ -114369,7 +115382,10 @@
         "de": 1213,
         "es": 453,
         "pt": 136
-      }
+      },
+      "givenNames": [
+        "joris"
+      ]
     },
     {
       "id": "ismail-joshua-jakobs-158121",
@@ -114466,7 +115482,10 @@
         "de": 3042,
         "es": 530,
         "pt": 203
-      }
+      },
+      "givenNames": [
+        "joshua"
+      ]
     },
     {
       "id": "thomas-andre-a-meunier-264",
@@ -114604,7 +115623,10 @@
         "de": 1149,
         "es": 1313,
         "pt": 715
-      }
+      },
+      "givenNames": [
+        "andre"
+      ]
     },
     {
       "id": "lucas-simon-pierre-tousart-664",
@@ -114703,7 +115725,11 @@
         "de": 340,
         "es": 84,
         "pt": 27
-      }
+      },
+      "givenNames": [
+        "simon",
+        "pierre"
+      ]
     },
     {
       "id": "bouna-junior-sarr-1915",
@@ -114812,7 +115838,10 @@
         "de": 1361,
         "es": 164,
         "pt": 64
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "tanguy-coulibaly-113581",
@@ -115279,7 +116308,10 @@
         "de": 879,
         "es": 422,
         "pt": 269
-      }
+      },
+      "givenNames": [
+        "alain"
+      ]
     },
     {
       "id": "stanley-pierre-nsoki-270",
@@ -115403,7 +116435,10 @@
         "de": 205,
         "es": 40,
         "pt": 31
-      }
+      },
+      "givenNames": [
+        "pierre"
+      ]
     },
     {
       "id": "michael-frey-1372",
@@ -116088,7 +117123,10 @@
         "de": 171,
         "es": 100,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "gabriel"
+      ]
     },
     {
       "id": "angelo-fulgini-21146",
@@ -116334,7 +117372,11 @@
         "de": 74,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "wilfried",
+        "julien"
+      ]
     },
     {
       "id": "nicolas-louis-marcel-cozza-21570",
@@ -116399,7 +117441,11 @@
         "de": 37,
         "es": 49,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "louis",
+        "marcel"
+      ]
     },
     {
       "id": "florent-mollet-21582",
@@ -116855,7 +117901,10 @@
         "de": 83,
         "es": 75,
         "pt": 21
-      }
+      },
+      "givenNames": [
+        "bilal"
+      ]
     },
     {
       "id": "agustin-maximiliano-rogel-paita-53678",
@@ -116990,7 +118039,10 @@
         "de": 90,
         "es": 1206,
         "pt": 179
-      }
+      },
+      "givenNames": [
+        "maximiliano"
+      ]
     },
     {
       "id": "eric-junior-dina-ebimbe-90594",
@@ -117091,7 +118143,10 @@
         "de": 1063,
         "es": 86,
         "pt": 72
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "nathanael-mbuku-129670",
@@ -117637,7 +118692,10 @@
         "de": 1878,
         "es": 14773,
         "pt": 2626
-      }
+      },
+      "givenNames": [
+        "joel"
+      ]
     },
     {
       "id": "franck-honorat-20784",
@@ -117949,7 +119007,10 @@
         "de": 426,
         "es": 1379,
         "pt": 196
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "skelly-alvero-193720",
@@ -118332,7 +119393,11 @@
         "de": 533,
         "es": 238,
         "pt": 183
-      }
+      },
+      "givenNames": [
+        "albert",
+        "frederic"
+      ]
     },
     {
       "id": "alexis-claude-maurice-20634",
@@ -118507,7 +119572,10 @@
         "de": 126,
         "es": 59,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "dominique"
+      ]
     },
     {
       "id": "morgan-bono-guilavogui-23643",
@@ -118974,7 +120042,10 @@
         "de": 1268,
         "es": 606,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "elye"
+      ]
     },
     {
       "id": "fabian-rieder-163032",
@@ -119455,7 +120526,10 @@
         "de": 1548,
         "es": 49,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "mamadou"
+      ]
     },
     {
       "id": "mathias-pereira-lage-20780",
@@ -120118,7 +121192,10 @@
         "de": 568,
         "es": 701,
         "pt": 158
-      }
+      },
+      "givenNames": [
+        "ben"
+      ]
     },
     {
       "id": "romain-danze-2197",
@@ -122289,7 +123366,10 @@
         "de": 24,
         "es": 70,
         "pt": 23
-      }
+      },
+      "givenNames": [
+        "joel"
+      ]
     },
     {
       "id": "sloan-privat-61922",
@@ -122885,7 +123965,10 @@
         "de": 13,
         "es": 65,
         "pt": 420
-      }
+      },
+      "givenNames": [
+        "vinicius"
+      ]
     },
     {
       "id": "carlos-henrique-dos-santos-souza-80621",
@@ -122934,7 +124017,10 @@
         "de": 21,
         "es": 22,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "marama-vahirua-84587",
@@ -123570,7 +124656,10 @@
         "de": 9,
         "es": 0,
         "pt": 4
-      }
+      },
+      "givenNames": [
+        "chris"
+      ]
     },
     {
       "id": "franck-beria-87164",
@@ -124662,7 +125751,10 @@
         "de": 26,
         "es": 81,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "chico"
+      ]
     },
     {
       "id": "mahamane-el-hadj-traore-105635",
@@ -124738,7 +125830,10 @@
         "de": 0,
         "es": 10,
         "pt": 4
-      }
+      },
+      "givenNames": [
+        "elhadji"
+      ]
     },
     {
       "id": "franck-dja-djedje-111628",
@@ -127075,7 +128170,10 @@
         "de": 16,
         "es": 35,
         "pt": 14
-      }
+      },
+      "givenNames": [
+        "michel"
+      ]
     },
     {
       "id": "mathieu-valbuena-1367",
@@ -128068,7 +129166,10 @@
         "de": 858,
         "es": 20795,
         "pt": 2000
-      }
+      },
+      "givenNames": [
+        "christian"
+      ]
     },
     {
       "id": "sibiri-alain-traore-36675",
@@ -128212,7 +129313,10 @@
         "de": 28,
         "es": 53,
         "pt": 22
-      }
+      },
+      "givenNames": [
+        "alain"
+      ]
     },
     {
       "id": "ismael-bangoura-44733",
@@ -129277,7 +130381,10 @@
         "de": 16,
         "es": 20,
         "pt": 7
-      }
+      },
+      "givenNames": [
+        "george"
+      ]
     },
     {
       "id": "david-sauget-113691",
@@ -130868,7 +131975,10 @@
         "de": 13,
         "es": 21,
         "pt": 6
-      }
+      },
+      "givenNames": [
+        "alban"
+      ]
     },
     {
       "id": "mathieu-cangni-dossevi-22144",
@@ -133382,7 +134492,10 @@
         "de": 0,
         "es": 27,
         "pt": 15
-      }
+      },
+      "givenNames": [
+        "georges"
+      ]
     },
     {
       "id": "julien-feret-20860",
@@ -133756,7 +134869,10 @@
         "de": 10,
         "es": 13,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "ronny"
+      ]
     },
     {
       "id": "marvin-martin-22008",
@@ -134220,7 +135336,10 @@
         "de": 1306,
         "es": 4129,
         "pt": 1953
-      }
+      },
+      "givenNames": [
+        "isaac"
+      ]
     },
     {
       "id": "fahid-ben-khalfallah-77135",
@@ -134364,7 +135483,10 @@
         "de": 0,
         "es": 13,
         "pt": 3
-      }
+      },
+      "givenNames": [
+        "ben"
+      ]
     },
     {
       "id": "evaeverson-lemos-da-silva-brandao-80747",
@@ -135871,7 +136993,10 @@
         "de": 170,
         "es": 2165,
         "pt": 1805
-      }
+      },
+      "givenNames": [
+        "oscar"
+      ]
     },
     {
       "id": "maxime-barthelme-20830",
@@ -136365,7 +137490,10 @@
         "de": 15,
         "es": 19,
         "pt": 9
-      }
+      },
+      "givenNames": [
+        "benjamin"
+      ]
     },
     {
       "id": "frederic-bulot-33966",
@@ -136674,7 +137802,10 @@
         "de": 6,
         "es": 12,
         "pt": 4
-      }
+      },
+      "givenNames": [
+        "jean"
+      ]
     },
     {
       "id": "tongo-hamed-doumbia-44065",
@@ -137036,7 +138167,10 @@
         "de": 27,
         "es": 25,
         "pt": 18
-      }
+      },
+      "givenNames": [
+        "moussa"
+      ]
     },
     {
       "id": "mathieu-peybernes-46882",
@@ -137504,7 +138638,10 @@
         "de": 10,
         "es": 321,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "hugo"
+      ]
     },
     {
       "id": "eduardo-ribeiro-dos-santos-80170",
@@ -137698,7 +138835,10 @@
         "de": 25,
         "es": 0,
         "pt": 69
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "sigamary-diarra-85098",
@@ -139247,7 +140387,11 @@
         "de": 53,
         "es": 147,
         "pt": 48
-      }
+      },
+      "givenNames": [
+        "bruno",
+        "rene"
+      ]
     },
     {
       "id": "nicolas-johnny-isimat-mirin-1980",
@@ -139376,7 +140520,10 @@
         "de": 16,
         "es": 24,
         "pt": 9
-      }
+      },
+      "givenNames": [
+        "johnny"
+      ]
     },
     {
       "id": "ismael-tiemoko-diomande-3239",
@@ -139575,7 +140722,10 @@
         "de": 12,
         "es": 17,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "cedric"
+      ]
     },
     {
       "id": "john-boye-3416",
@@ -140187,7 +141337,10 @@
         "de": 6,
         "es": 10,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "aurelien"
+      ]
     },
     {
       "id": "loris-nery-20912",
@@ -142429,7 +143582,10 @@
         "de": 9,
         "es": 591,
         "pt": 15
-      }
+      },
+      "givenNames": [
+        "andres"
+      ]
     },
     {
       "id": "gregory-lorenzi-113757",
@@ -142700,7 +143856,10 @@
         "de": 68,
         "es": 11,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "salih"
+      ]
     },
     {
       "id": "anthony-lopes-647",
@@ -143122,7 +144281,11 @@
         "de": 52,
         "es": 143,
         "pt": 114
-      }
+      },
+      "givenNames": [
+        "michel",
+        "edouard"
+      ]
     },
     {
       "id": "larry-azouni-2948",
@@ -144229,7 +145392,10 @@
         "de": 23,
         "es": 100,
         "pt": 2338
-      }
+      },
+      "givenNames": [
+        "gilberto"
+      ]
     },
     {
       "id": "donovan-rene-leon-20542",
@@ -144402,7 +145568,10 @@
         "de": 31,
         "es": 0,
         "pt": 42
-      }
+      },
+      "givenNames": [
+        "rene"
+      ]
     },
     {
       "id": "ulrich-kevin-selom-mayi-20564",
@@ -144538,7 +145707,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "kevin"
+      ]
     },
     {
       "id": "steeve-farid-yago-20691",
@@ -144619,7 +145791,10 @@
         "de": 0,
         "es": 49,
         "pt": 9
-      }
+      },
+      "givenNames": [
+        "farid"
+      ]
     },
     {
       "id": "cedric-cambon-20710",
@@ -145888,7 +147063,10 @@
         "de": 7,
         "es": 0,
         "pt": 4
-      }
+      },
+      "givenNames": [
+        "nicolas"
+      ]
     },
     {
       "id": "baptiste-charles-nicolas-reynet-22132",
@@ -145979,7 +147157,11 @@
         "de": 0,
         "es": 14,
         "pt": 5
-      }
+      },
+      "givenNames": [
+        "charles",
+        "nicolas"
+      ]
     },
     {
       "id": "christophe-herelle-22164",
@@ -146591,7 +147773,10 @@
         "de": 7,
         "es": 19,
         "pt": 6
-      }
+      },
+      "givenNames": [
+        "loic"
+      ]
     },
     {
       "id": "pedro-miguel-da-silva-rocha-41745",
@@ -146676,7 +147861,10 @@
         "de": 0,
         "es": 0,
         "pt": 13
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "lossemy-karaboue-43215",
@@ -147082,7 +148270,10 @@
         "de": 28,
         "es": 48,
         "pt": 16
-      }
+      },
+      "givenNames": [
+        "ivan"
+      ]
     },
     {
       "id": "saber-khalifa-50648",
@@ -149071,7 +150262,10 @@
         "de": 0,
         "es": 38,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jairo"
+      ]
     },
     {
       "id": "lucas-armando-mareque-113748",
@@ -149153,7 +150347,10 @@
         "de": 0,
         "es": 254,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "armando"
+      ]
     },
     {
       "id": "marco-verratti-273",
@@ -149858,7 +151055,10 @@
         "de": 0,
         "es": 11,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "lamine"
+      ]
     },
     {
       "id": "ismael-abdul-rahman-roch-traore-3237",
@@ -149922,7 +151122,10 @@
         "de": 15,
         "es": 15,
         "pt": 11
-      }
+      },
+      "givenNames": [
+        "abdul"
+      ]
     },
     {
       "id": "dario-cvitanich-5926",
@@ -152984,7 +154187,10 @@
         "de": 441,
         "es": 667,
         "pt": 1108
-      }
+      },
+      "givenNames": [
+        "michel"
+      ]
     },
     {
       "id": "hervin-scicchitano-ongenda-43223",
@@ -153312,7 +154518,10 @@
         "de": 6,
         "es": 24,
         "pt": 7
-      }
+      },
+      "givenNames": [
+        "thomas"
+      ]
     },
     {
       "id": "diego-rigonato-rodrigues-50571",
@@ -153759,7 +154968,10 @@
         "de": 0,
         "es": 16,
         "pt": 8
-      }
+      },
+      "givenNames": [
+        "sadio"
+      ]
     },
     {
       "id": "gautier-lloris-64255",
@@ -153986,7 +155198,10 @@
         "de": 14,
         "es": 71,
         "pt": 8
-      }
+      },
+      "givenNames": [
+        "marc"
+      ]
     },
     {
       "id": "fabien-camus-76649",
@@ -154485,7 +155700,10 @@
         "de": 26,
         "es": 20,
         "pt": 18
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "antoine-conte-87355",
@@ -155067,7 +156285,10 @@
         "de": 29,
         "es": 28,
         "pt": 672
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "maor-melikson-105488",
@@ -155666,7 +156887,11 @@
         "de": 6,
         "es": 15,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "pascal",
+        "armand"
+      ]
     },
     {
       "id": "leo-michel-joseph-claude-dubois-650",
@@ -155765,7 +156990,12 @@
         "de": 45,
         "es": 91,
         "pt": 48
-      }
+      },
+      "givenNames": [
+        "michel",
+        "joseph",
+        "claude"
+      ]
     },
     {
       "id": "uros-spajic-2078",
@@ -156073,7 +157303,10 @@
         "de": 0,
         "es": 1317,
         "pt": 38
-      }
+      },
+      "givenNames": [
+        "luis"
+      ]
     },
     {
       "id": "rachid-alioui-2718",
@@ -157006,7 +158239,10 @@
         "de": 13,
         "es": 63,
         "pt": 11
-      }
+      },
+      "givenNames": [
+        "felix"
+      ]
     },
     {
       "id": "jessy-pi-20561",
@@ -157389,7 +158625,10 @@
         "de": 20,
         "es": 16,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "claude"
+      ]
     },
     {
       "id": "bryan-pele-20585",
@@ -157573,7 +158812,11 @@
         "de": 17,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "mady",
+        "chris"
+      ]
     },
     {
       "id": "jonathan-delaplace-20635",
@@ -158381,7 +159624,10 @@
         "de": 5,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "francois-joseph-sollacaro-20938",
@@ -158581,7 +159827,10 @@
         "de": 7,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "demba"
+      ]
     },
     {
       "id": "maxime-dupe-21079",
@@ -159042,7 +160291,10 @@
         "de": 16,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "daniel"
+      ]
     },
     {
       "id": "christophe-kerbrat-21490",
@@ -159587,7 +160839,11 @@
         "de": 107,
         "es": 82,
         "pt": 17
-      }
+      },
+      "givenNames": [
+        "vito",
+        "gabriel"
+      ]
     },
     {
       "id": "jacques-francois-moubandje-22140",
@@ -159704,7 +160960,10 @@
         "de": 34,
         "es": 18,
         "pt": 31
-      }
+      },
+      "givenNames": [
+        "francois"
+      ]
     },
     {
       "id": "yoan-cardinale-22158",
@@ -160211,7 +161470,11 @@
         "de": 6,
         "es": 1949,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "carlos",
+        "francisco"
+      ]
     },
     {
       "id": "dusan-veskovac-45883",
@@ -160694,7 +161957,10 @@
         "de": 107,
         "es": 449,
         "pt": 163
-      }
+      },
+      "givenNames": [
+        "florentin"
+      ]
     },
     {
       "id": "grenddy-adrian-perozo-rincon-52539",
@@ -160876,7 +162142,10 @@
         "de": 0,
         "es": 172,
         "pt": 6
-      }
+      },
+      "givenNames": [
+        "adrian"
+      ]
     },
     {
       "id": "moustapha-elhadji-diallo-85039",
@@ -160961,7 +162230,10 @@
         "de": 0,
         "es": 0,
         "pt": 4
-      }
+      },
+      "givenNames": [
+        "elhadji"
+      ]
     },
     {
       "id": "jerome-prior-85704",
@@ -161442,7 +162714,10 @@
         "de": 21,
         "es": 12,
         "pt": 4
-      }
+      },
+      "givenNames": [
+        "niklas"
+      ]
     },
     {
       "id": "dragos-grigore-1059",
@@ -161936,7 +163211,10 @@
         "de": 36,
         "es": 48,
         "pt": 187
-      }
+      },
+      "givenNames": [
+        "andre"
+      ]
     },
     {
       "id": "benjamin-bourigeaud-2206",
@@ -162725,7 +164003,10 @@
         "de": 6,
         "es": 0,
         "pt": 10
-      }
+      },
+      "givenNames": [
+        "souleymane"
+      ]
     },
     {
       "id": "sergey-krivets-7809",
@@ -163000,7 +164281,10 @@
         "de": 20,
         "es": 334,
         "pt": 23
-      }
+      },
+      "givenNames": [
+        "ignacio"
+      ]
     },
     {
       "id": "david-gerardo-ramirez-ruiz-15393",
@@ -163338,7 +164622,10 @@
         "de": 17,
         "es": 16,
         "pt": 5
-      }
+      },
+      "givenNames": [
+        "kevin"
+      ]
     },
     {
       "id": "jonathan-sebastien-rivierez-20523",
@@ -163429,7 +164716,10 @@
         "de": 0,
         "es": 0,
         "pt": 4
-      }
+      },
+      "givenNames": [
+        "sebastien"
+      ]
     },
     {
       "id": "vincent-le-goff-20625",
@@ -163669,7 +164959,10 @@
         "de": 17,
         "es": 34,
         "pt": 14
-      }
+      },
+      "givenNames": [
+        "olivier"
+      ]
     },
     {
       "id": "walid-mesloub-20671",
@@ -165083,7 +166376,10 @@
         "de": 10,
         "es": 27,
         "pt": 10
-      }
+      },
+      "givenNames": [
+        "regis"
+      ]
     },
     {
       "id": "yeni-atito-n-gbakoto-21503",
@@ -165230,7 +166526,11 @@
         "de": 26,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jean",
+        "sylvain"
+      ]
     },
     {
       "id": "bilal-boutobba-21589",
@@ -166630,7 +167930,10 @@
         "de": 0,
         "es": 131,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "manuel"
+      ]
     },
     {
       "id": "mathieu-duhamel-87042",
@@ -166942,7 +168245,10 @@
         "de": 21,
         "es": 12,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "habib"
+      ]
     },
     {
       "id": "guido-leonardo-milan-87225",
@@ -167069,7 +168375,10 @@
         "de": 0,
         "es": 58,
         "pt": 2
-      }
+      },
+      "givenNames": [
+        "leonardo"
+      ]
     },
     {
       "id": "adamo-coulibaly-113638",
@@ -167485,7 +168794,10 @@
         "de": 16,
         "es": 61,
         "pt": 1520
-      }
+      },
+      "givenNames": [
+        "jesus"
+      ]
     },
     {
       "id": "kevin-n-doram-112",
@@ -168120,7 +169432,10 @@
         "de": 0,
         "es": 20,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "pierre"
+      ]
     },
     {
       "id": "nicolas-janvier-2211",
@@ -168337,7 +169652,10 @@
         "de": 17,
         "es": 550,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "del"
+      ]
     },
     {
       "id": "khalid-boutaib-2720",
@@ -168694,7 +170012,11 @@
         "de": 9,
         "es": 14,
         "pt": 8
-      }
+      },
+      "givenNames": [
+        "habib",
+        "ben"
+      ]
     },
     {
       "id": "cheikh-n-doye-2993",
@@ -168989,7 +170311,10 @@
         "de": 13,
         "es": 27,
         "pt": 22
-      }
+      },
+      "givenNames": [
+        "kristian"
+      ]
     },
     {
       "id": "alexandre-letellier-20568",
@@ -169667,7 +170992,10 @@
         "de": 11,
         "es": 9,
         "pt": 11
-      }
+      },
+      "givenNames": [
+        "modibo"
+      ]
     },
     {
       "id": "gabriel-boschilia-21093",
@@ -170063,7 +171391,11 @@
         "de": 29,
         "es": 66,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jean",
+        "francois"
+      ]
     },
     {
       "id": "ludovic-regis-arsene-blas-21497",
@@ -170136,7 +171468,11 @@
         "de": 37,
         "es": 114,
         "pt": 48
-      }
+      },
+      "givenNames": [
+        "regis",
+        "arsene"
+      ]
     },
     {
       "id": "alexandre-mendy-21506",
@@ -170669,7 +172005,10 @@
         "de": 19,
         "es": 51,
         "pt": 15
-      }
+      },
+      "givenNames": [
+        "casimir"
+      ]
     },
     {
       "id": "arnold-bouka-moutou-21697",
@@ -171255,7 +172594,11 @@
         "de": 0,
         "es": 205,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jean",
+        "antoine"
+      ]
     },
     {
       "id": "samuel-grandsir-22266",
@@ -171901,7 +173244,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jordan"
+      ]
     },
     {
       "id": "wergiton-do-rosario-calmon-44378",
@@ -172179,7 +173525,10 @@
         "de": 37,
         "es": 111,
         "pt": 27
-      }
+      },
+      "givenNames": [
+        "anele"
+      ]
     },
     {
       "id": "karim-azamoum-46972",
@@ -172752,7 +174101,10 @@
         "de": 0,
         "es": 16,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jean"
+      ]
     },
     {
       "id": "igor-lewczuk-1259",
@@ -173175,7 +174527,10 @@
         "de": 10,
         "es": 16,
         "pt": 7
-      }
+      },
+      "givenNames": [
+        "edward"
+      ]
     },
     {
       "id": "yunis-abdelhamid-2704",
@@ -173537,7 +174892,10 @@
         "de": 37,
         "es": 88,
         "pt": 36
-      }
+      },
+      "givenNames": [
+        "anton"
+      ]
     },
     {
       "id": "jakup-jimmy-durmaz-2857",
@@ -173699,7 +175057,10 @@
         "de": 140,
         "es": 42,
         "pt": 17
-      }
+      },
+      "givenNames": [
+        "jimmy"
+      ]
     },
     {
       "id": "oussama-haddadi-2946",
@@ -174442,7 +175803,10 @@
         "de": 0,
         "es": 0,
         "pt": 93
-      }
+      },
+      "givenNames": [
+        "fernando"
+      ]
     },
     {
       "id": "arnaud-rene-lusamba-8678",
@@ -174569,7 +175933,10 @@
         "de": 8,
         "es": 21,
         "pt": 4
-      }
+      },
+      "givenNames": [
+        "rene"
+      ]
     },
     {
       "id": "jorge-marco-de-oliveira-moraes-9985",
@@ -174730,7 +176097,10 @@
         "de": 9,
         "es": 69,
         "pt": 1890
-      }
+      },
+      "givenNames": [
+        "marco"
+      ]
     },
     {
       "id": "matthieu-udol-20525",
@@ -174979,7 +176349,10 @@
         "de": 12,
         "es": 26,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "habib"
+      ]
     },
     {
       "id": "mouhamadou-habibou-diallo-20535",
@@ -175497,7 +176870,10 @@
         "de": 8,
         "es": 32,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jessy"
+      ]
     },
     {
       "id": "remy-descamps-20762",
@@ -175984,7 +177360,10 @@
         "de": 59,
         "es": 299,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jerome"
+      ]
     },
     {
       "id": "lucas-pedro-alves-de-lima-21082",
@@ -176140,7 +177519,10 @@
         "de": 0,
         "es": 19,
         "pt": 86
-      }
+      },
+      "givenNames": [
+        "pedro"
+      ]
     },
     {
       "id": "flavien-tait-21154",
@@ -177139,7 +178521,10 @@
         "de": 0,
         "es": 12,
         "pt": 7
-      }
+      },
+      "givenNames": [
+        "ndombe"
+      ]
     },
     {
       "id": "patrick-julien-burner-22161",
@@ -177203,7 +178588,10 @@
         "de": 0,
         "es": 28,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "julien"
+      ]
     },
     {
       "id": "miguel-angelo-da-silva-rocha-22228",
@@ -177329,7 +178717,10 @@
         "de": 18,
         "es": 61,
         "pt": 171
-      }
+      },
+      "givenNames": [
+        "angelo"
+      ]
     },
     {
       "id": "eiji-kawashima-22242",
@@ -177899,7 +179290,10 @@
         "de": 11,
         "es": 896,
         "pt": 12
-      }
+      },
+      "givenNames": [
+        "felipe"
+      ]
     },
     {
       "id": "alhassan-wakaso-41159",
@@ -178789,7 +180183,11 @@
         "de": 272,
         "es": 128,
         "pt": 39
-      }
+      },
+      "givenNames": [
+        "louis",
+        "didier"
+      ]
     },
     {
       "id": "jonathan-renato-barbosa-350",
@@ -179018,7 +180416,10 @@
         "de": 0,
         "es": 31,
         "pt": 513
-      }
+      },
+      "givenNames": [
+        "renato"
+      ]
     },
     {
       "id": "anthony-alexandro-racioppi-648",
@@ -179655,7 +181056,10 @@
         "de": 0,
         "es": 266,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "gaston"
+      ]
     },
     {
       "id": "stef-peeters-8621",
@@ -180296,7 +181700,10 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": null,
+      "givenNames": [
+        "jose"
+      ]
     },
     {
       "id": "andrei-girotto-21097",
@@ -181089,7 +182496,10 @@
         "de": 13,
         "es": 551,
         "pt": 2126
-      }
+      },
+      "givenNames": [
+        "steven"
+      ]
     },
     {
       "id": "pedro-miguel-braga-rebocho-21486",
@@ -181206,7 +182616,10 @@
         "de": 10,
         "es": 40,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "miguel"
+      ]
     },
     {
       "id": "felix-junior-gustave-eboa-eboa-21488",
@@ -181279,7 +182692,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "guessouma-fofana-21501",
@@ -181833,7 +183249,10 @@
         "de": 6,
         "es": 101,
         "pt": 6
-      }
+      },
+      "givenNames": [
+        "julian"
+      ]
     },
     {
       "id": "yoel-armougom-21630",
@@ -182644,7 +184063,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "nino"
+      ]
     },
     {
       "id": "ignatius-kpene-ganago-22177",
@@ -182831,7 +184253,10 @@
         "de": 40,
         "es": 71,
         "pt": 33
-      }
+      },
+      "givenNames": [
+        "kouakou"
+      ]
     },
     {
       "id": "kouadio-yves-dabila-22223",
@@ -183770,7 +185195,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "lucien"
+      ]
     },
     {
       "id": "mahdi-camara-24147",
@@ -184233,7 +185661,10 @@
         "de": 63,
         "es": 112,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "youcef"
+      ]
     },
     {
       "id": "harrison-manzala-tusumgama-84063",
@@ -185527,7 +186958,10 @@
         "de": 40,
         "es": 55,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "mamadu"
+      ]
     },
     {
       "id": "yohan-tavares-20577",
@@ -187085,7 +188519,10 @@
         "de": 7,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "omar"
+      ]
     },
     {
       "id": "mehdi-merghem-21502",
@@ -187733,7 +189170,10 @@
         "de": 6,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "david"
+      ]
     },
     {
       "id": "senou-coulibaly-21699",
@@ -187843,7 +189283,10 @@
         "de": 9,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jules"
+      ]
     },
     {
       "id": "thomas-foket-22000",
@@ -188408,7 +189851,10 @@
         "de": 23,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "nathan"
+      ]
     },
     {
       "id": "gnantin-yann-gboho-84128",
@@ -188490,7 +189936,10 @@
         "de": 226,
         "es": 882,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "yann"
+      ]
     },
     {
       "id": "loris-benito-souto-941",
@@ -188977,7 +190426,10 @@
         "de": 14,
         "es": 1927,
         "pt": 760
-      }
+      },
+      "givenNames": [
+        "angel"
+      ]
     },
     {
       "id": "jhonder-leonel-cadiz-fernandez-2456",
@@ -189141,7 +190593,10 @@
         "de": 0,
         "es": 816,
         "pt": 56
-      }
+      },
+      "givenNames": [
+        "leonel"
+      ]
     },
     {
       "id": "glody-ngonda-muzinga-3024",
@@ -189568,7 +191023,10 @@
         "de": 20,
         "es": 90,
         "pt": 37
-      }
+      },
+      "givenNames": [
+        "victor"
+      ]
     },
     {
       "id": "haris-belkebla-20554",
@@ -189974,7 +191432,11 @@
         "de": 67,
         "es": 667,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "steeve",
+        "kevin"
+      ]
     },
     {
       "id": "yvann-macon-24284",
@@ -190802,7 +192264,10 @@
         "de": 22,
         "es": 102,
         "pt": 56
-      }
+      },
+      "givenNames": [
+        "samba"
+      ]
     },
     {
       "id": "dereck-germano-kutesa-48488",
@@ -191554,7 +193019,11 @@
         "de": 33,
         "es": 61,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "michel",
+        "maxence"
+      ]
     },
     {
       "id": "mehdi-zerkane-162740",
@@ -191863,7 +193332,10 @@
         "de": 86,
         "es": 53,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jordan"
+      ]
     },
     {
       "id": "birger-solberg-meling-1173",
@@ -192237,7 +193709,10 @@
         "de": 12,
         "es": 16,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "kiki"
+      ]
     },
     {
       "id": "facundo-axel-medina-6231",
@@ -192310,7 +193785,10 @@
         "de": 977,
         "es": 32323,
         "pt": 733
-      }
+      },
+      "givenNames": [
+        "axel"
+      ]
     },
     {
       "id": "adrian-grbic-7693",
@@ -192840,7 +194318,10 @@
         "de": 6,
         "es": 11,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "christopher"
+      ]
     },
     {
       "id": "julien-ponceau-20641",
@@ -193479,7 +194960,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "lamine"
+      ]
     },
     {
       "id": "mehdi-chahiri-24279",
@@ -194116,7 +195600,11 @@
         "de": 10,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "olivier",
+        "sylvain"
+      ]
     },
     {
       "id": "teremas-igobor-moffi-69971",
@@ -194401,7 +195889,11 @@
         "de": 22,
         "es": 23,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "laurent",
+        "patrice"
+      ]
     },
     {
       "id": "lilian-brassier-126757",
@@ -194732,7 +196224,10 @@
         "de": 40,
         "es": 135,
         "pt": 59
-      }
+      },
+      "givenNames": [
+        "joseph"
+      ]
     },
     {
       "id": "lucas-chevalier-162453",
@@ -195017,7 +196512,10 @@
         "de": 12,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "ben"
+      ]
     },
     {
       "id": "david-pereira-da-costa-174607",
@@ -195363,7 +196861,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "moustapha"
+      ]
     },
     {
       "id": "sacha-delaye-179401",
@@ -195906,7 +197407,10 @@
         "de": 147,
         "es": 427,
         "pt": 95
-      }
+      },
+      "givenNames": [
+        "bamba"
+      ]
     },
     {
       "id": "habib-ali-keita-286660",
@@ -195980,7 +197484,10 @@
         "de": 30,
         "es": 19,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "ali"
+      ]
     },
     {
       "id": "moise-orell-dion-sahi-309920",
@@ -196626,7 +198133,10 @@
         "de": 31,
         "es": 1930,
         "pt": 103
-      }
+      },
+      "givenNames": [
+        "andres"
+      ]
     },
     {
       "id": "przemys-aw-adam-frankowski-3007",
@@ -196726,7 +198236,10 @@
         "de": 88,
         "es": 98,
         "pt": 34
-      }
+      },
+      "givenNames": [
+        "adam"
+      ]
     },
     {
       "id": "falaye-sacko-3336",
@@ -197452,7 +198965,10 @@
         "de": 7,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "manuel"
+      ]
     },
     {
       "id": "yohann-magnin-20778",
@@ -198309,7 +199825,10 @@
         "de": 47,
         "es": 71,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "lamine"
+      ]
     },
     {
       "id": "abdel-jalil-zaim-idriss-medioub-24602",
@@ -198438,7 +199957,10 @@
         "de": 7,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "idriss"
+      ]
     },
     {
       "id": "mitchell-van-bergen-36989",
@@ -198538,7 +200060,10 @@
         "de": 27,
         "es": 34,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "van"
+      ]
     },
     {
       "id": "azor-matusiwa-37236",
@@ -198783,7 +200308,10 @@
         "de": 27,
         "es": 63,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "ross"
+      ]
     },
     {
       "id": "elbasan-rashani-39095",
@@ -199201,7 +200729,10 @@
         "de": 45,
         "es": 0,
         "pt": 1521
-      }
+      },
+      "givenNames": [
+        "luis"
+      ]
     },
     {
       "id": "alberth-josue-elis-martinez-51095",
@@ -199319,7 +200850,10 @@
         "de": 14,
         "es": 692,
         "pt": 36
-      }
+      },
+      "givenNames": [
+        "josue"
+      ]
     },
     {
       "id": "osman-bukari-61418",
@@ -199583,7 +201117,10 @@
         "de": 37,
         "es": 221,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "dominique"
+      ]
     },
     {
       "id": "ouparine-djoco-68132",
@@ -199932,7 +201469,10 @@
         "de": 22,
         "es": 46,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "abdul"
+      ]
     },
     {
       "id": "sambou-soumano-144319",
@@ -200268,7 +201808,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "philippe"
+      ]
     },
     {
       "id": "theo-le-bris-174703",
@@ -200491,7 +202034,10 @@
         "de": 13,
         "es": 23,
         "pt": 11
-      }
+      },
+      "givenNames": [
+        "gianni"
+      ]
     },
     {
       "id": "abdoul-bamo-meite-193501",
@@ -200583,7 +202129,10 @@
         "de": 15,
         "es": 61,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "bamo"
+      ]
     },
     {
       "id": "alidu-seidu-196187",
@@ -200774,7 +202323,10 @@
         "de": 2681,
         "es": 9796,
         "pt": 8259
-      }
+      },
+      "givenNames": [
+        "alexandre"
+      ]
     },
     {
       "id": "ismael-landry-doukoure-271542",
@@ -200821,7 +202373,10 @@
         "de": 64,
         "es": 159,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "landry"
+      ]
     },
     {
       "id": "bradley-locko-banzouzi-274267",
@@ -201077,7 +202632,10 @@
         "de": 39,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "xavier"
+      ]
     },
     {
       "id": "junior-mwanga-282549",
@@ -201780,7 +203338,11 @@
         "de": 71,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "emmanuel",
+        "paul"
+      ]
     },
     {
       "id": "abdoul-guemissongui-ouattara-358166",
@@ -202043,7 +203605,10 @@
         "de": 937,
         "es": 19459,
         "pt": 2277
-      }
+      },
+      "givenNames": [
+        "alejandro"
+      ]
     },
     {
       "id": "ismaily-goncalves-dos-santos-679",
@@ -202163,7 +203728,10 @@
         "de": 11,
         "es": 52,
         "pt": 366
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "komnen-andric-1325",
@@ -202488,7 +204056,10 @@
         "de": 12,
         "es": 36,
         "pt": 143
-      }
+      },
+      "givenNames": [
+        "dos"
+      ]
     },
     {
       "id": "junya-ito-1942",
@@ -202903,7 +204474,10 @@
         "de": 147,
         "es": 223,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "ahmed"
+      ]
     },
     {
       "id": "youssouf-nyange-ndayishimiye-3099",
@@ -203395,7 +204969,10 @@
         "de": 103,
         "es": 114,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "arnaldo"
+      ]
     },
     {
       "id": "himad-said-abdelli-20692",
@@ -203451,7 +205028,10 @@
         "de": 43,
         "es": 86,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "said"
+      ]
     },
     {
       "id": "youssouf-yacoub-m-changama-20754",
@@ -203727,7 +205307,10 @@
         "de": 4,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "jose"
+      ]
     },
     {
       "id": "yanis-redha-begraoui-20867",
@@ -204561,7 +206144,11 @@
         "de": 38,
         "es": 102,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "van",
+        "den"
+      ]
     },
     {
       "id": "montassar-omar-talbi-50030",
@@ -204660,7 +206247,10 @@
         "de": 76,
         "es": 149,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "omar"
+      ]
     },
     {
       "id": "rafael-rogerio-da-silva-61159",
@@ -205222,7 +206812,10 @@
         "de": 34,
         "es": 224,
         "pt": 1854
-      }
+      },
+      "givenNames": [
+        "victor"
+      ]
     },
     {
       "id": "muhammed-cham-saracevic-146008",
@@ -205387,7 +206980,10 @@
         "de": 20,
         "es": 51,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "zidane"
+      ]
     },
     {
       "id": "alexis-adelin-beka-beka-156187",
@@ -205526,7 +207122,11 @@
         "de": 1787,
         "es": 6312,
         "pt": 190
-      }
+      },
+      "givenNames": [
+        "maho",
+        "lewis"
+      ]
     },
     {
       "id": "noah-emmanuel-jean-holm-161943",
@@ -205621,7 +207221,11 @@
         "de": 19,
         "es": 21,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "emmanuel",
+        "jean"
+      ]
     },
     {
       "id": "thierno-balde-162023",
@@ -206043,7 +207647,10 @@
         "de": 28,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "alexis"
+      ]
     },
     {
       "id": "theo-franck-mathias-de-percin-193681",
@@ -206116,7 +207723,11 @@
         "de": 15,
         "es": 45,
         "pt": 10
-      }
+      },
+      "givenNames": [
+        "franck",
+        "mathias"
+      ]
     },
     {
       "id": "johann-theo-tom-lepenant-193952",
@@ -206181,7 +207792,11 @@
         "de": 25,
         "es": 59,
         "pt": 24
-      }
+      },
+      "givenNames": [
+        "theo",
+        "tom"
+      ]
     },
     {
       "id": "warren-hakon-christofer-kamanzi-264383",
@@ -206254,7 +207869,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "hakon"
+      ]
     },
     {
       "id": "yoann-cathline-266814",
@@ -207328,7 +208946,10 @@
         "de": 0,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "jeremy-jacquet-367636",
@@ -207828,7 +209449,10 @@
         "de": 6,
         "es": 16,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "oumar"
+      ]
     },
     {
       "id": "mamadou-coulibaly-419035",
@@ -207943,7 +209567,10 @@
         "de": 55,
         "es": 165,
         "pt": 129
-      }
+      },
+      "givenNames": [
+        "pedro"
+      ]
     },
     {
       "id": "becir-omeragic-999",
@@ -208321,7 +209948,10 @@
         "de": 182,
         "es": 1840,
         "pt": 219
-      }
+      },
+      "givenNames": [
+        "amir"
+      ]
     },
     {
       "id": "buduka-dylan-batubinsika-8445",
@@ -208430,7 +210060,10 @@
         "de": 38,
         "es": 89,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "dylan"
+      ]
     },
     {
       "id": "teddy-teuma-8966",
@@ -208713,7 +210346,11 @@
         "de": 125,
         "es": 81,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "afriyie",
+        "mario"
+      ]
     },
     {
       "id": "keito-nakamura-33321",
@@ -209040,7 +210677,10 @@
         "de": 1367,
         "es": 7192,
         "pt": 5588
-      }
+      },
+      "givenNames": [
+        "matias"
+      ]
     },
     {
       "id": "cristian-sleiker-casseres-yepes-jr-50956",
@@ -209215,7 +210855,10 @@
         "de": 10,
         "es": 1490,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "eduardo"
+      ]
     },
     {
       "id": "hakon-arnar-haraldsson-67889",
@@ -209371,7 +211014,10 @@
         "de": 0,
         "es": 31,
         "pt": 3
-      }
+      },
+      "givenNames": [
+        "stanley"
+      ]
     },
     {
       "id": "aiyegun-oluwatosin-tosin-72457",
@@ -209568,7 +211214,12 @@
         "de": 27,
         "es": 70,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "daniel",
+        "van",
+        "den"
+      ]
     },
     {
       "id": "shamar-amaro-nicholson-105873",
@@ -209881,7 +211532,10 @@
         "de": 17,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "ludovic"
+      ]
     },
     {
       "id": "josue-casimir-174915",
@@ -210649,7 +212303,10 @@
         "de": 0,
         "es": 54,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "warren"
+      ]
     },
     {
       "id": "lucas-mincarelli-davin-333118",
@@ -211140,7 +212797,10 @@
         "de": 253,
         "es": 528,
         "pt": 9
-      }
+      },
+      "givenNames": [
+        "martin"
+      ]
     },
     {
       "id": "junior-ndiaye-361383",
@@ -211443,7 +213103,10 @@
         "de": 28,
         "es": 45,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "abakar"
+      ]
     },
     {
       "id": "jeremy-sebas-369885",
@@ -212440,7 +214103,10 @@
         "de": 0,
         "es": 21,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "aboubakar"
+      ]
     },
     {
       "id": "ayyoub-bouaddi-438688",
@@ -212744,7 +214410,10 @@
         "de": 26,
         "es": 71,
         "pt": 73
-      }
+      },
+      "givenNames": [
+        "mohamed"
+      ]
     },
     {
       "id": "matvey-safonov-2068",
@@ -213166,7 +214835,11 @@
         "de": 46,
         "es": 100,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "sorba",
+        "william"
+      ]
     },
     {
       "id": "yanis-zouaoui-23637",
@@ -213471,7 +215144,10 @@
         "de": 14,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "julien"
+      ]
     },
     {
       "id": "ali-el-abdi-49583",
@@ -214225,7 +215901,11 @@
         "de": 83,
         "es": 178,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "sayed",
+        "mohamed"
+      ]
     },
     {
       "id": "fredrik-oppegard-215827",
@@ -214411,7 +216091,10 @@
         "de": 132,
         "es": 189,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "sebastian"
+      ]
     },
     {
       "id": "hamzat-basit-ojediran-237232",
@@ -214615,7 +216298,10 @@
         "de": 0,
         "es": 449,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "frederic"
+      ]
     },
     {
       "id": "lasso-coulibaly-322595",
@@ -214735,7 +216421,10 @@
         "de": 0,
         "es": 141,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "anthony"
+      ]
     },
     {
       "id": "joao-pedro-goncalves-neves-335051",
@@ -214871,7 +216560,10 @@
         "de": 2383,
         "es": 10261,
         "pt": 7402
-      }
+      },
+      "givenNames": [
+        "pedro"
+      ]
     },
     {
       "id": "augustine-boakye-337426",
@@ -215059,7 +216751,10 @@
         "de": 45,
         "es": 4321,
         "pt": 4754
-      }
+      },
+      "givenNames": [
+        "andres"
+      ]
     },
     {
       "id": "yael-mouanga-boudzoumou-350388",
@@ -215196,7 +216891,10 @@
         "de": 0,
         "es": 4470,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "andres"
+      ]
     },
     {
       "id": "ngal-ayel-mukau-375598",
@@ -215299,7 +216997,10 @@
         "de": 9,
         "es": 0,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "junior"
+      ]
     },
     {
       "id": "george-ilenikhena-395040",
@@ -215806,7 +217507,10 @@
         "de": 0,
         "es": 18,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "daouda"
+      ]
     },
     {
       "id": "rayan-fofana-443579",
@@ -216098,7 +217802,10 @@
         "de": 0,
         "es": 223,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "kader"
+      ]
     },
     {
       "id": "dayann-methalie-452697",
@@ -216730,7 +218437,10 @@
         "de": 153,
         "es": 845,
         "pt": 3313
-      }
+      },
+      "givenNames": [
+        "guilherme"
+      ]
     },
     {
       "id": "daniel-namaso-edi-mesumbe-loader-19625",
@@ -217004,7 +218714,10 @@
         "de": 17,
         "es": 131,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "ronald"
+      ]
     },
     {
       "id": "sebastian-szymanski-40403",
@@ -217364,7 +219077,10 @@
         "de": 71,
         "es": 44,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "alexander"
+      ]
     },
     {
       "id": "tiago-maria-antunes-gouveia-158065",
@@ -217585,7 +219301,10 @@
         "de": 161,
         "es": 456,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "amine"
+      ]
     },
     {
       "id": "ruben-kluivert-193293",
@@ -218460,7 +220179,10 @@
         "de": 0,
         "es": 50,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "demba"
+      ]
     },
     {
       "id": "mike-louis-penders-340151",
@@ -218533,7 +220255,10 @@
         "de": 267,
         "es": 965,
         "pt": 247
-      }
+      },
+      "givenNames": [
+        "louis"
+      ]
     },
     {
       "id": "afonso-bastardo-moreira-345388",
@@ -218904,7 +220629,11 @@
         "de": 15,
         "es": 27,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "guy",
+        "arsene"
+      ]
     },
     {
       "id": "kojo-peprah-oppong-404172",
@@ -219007,7 +220736,10 @@
         "de": 0,
         "es": 25,
         "pt": 0
-      }
+      },
+      "givenNames": [
+        "amadou"
+      ]
     },
     {
       "id": "mohamed-yassir-zabiri-457101",
@@ -219072,7 +220804,10 @@
         "de": 0,
         "es": 5634,
         "pt": 39
-      }
+      },
+      "givenNames": [
+        "yassir"
+      ]
     },
     {
       "id": "alexis-vossah-514464",
