@@ -123,7 +123,9 @@
   .result.show { display: block; }
   .result .shirt { width: min(58vw, 250px); height: auto; margin: 0 auto; }
   .result p { font-family: 'Anton', 'Inter', sans-serif; font-size: 1.7rem; line-height: 1.2; margin: 10px 0 0; overflow-wrap: anywhere; text-wrap: balance; }
-  .result .btn { margin-top: 14px; }
+  .result > .btn { margin-top: 14px; }
+  .result #reportBtn { margin-top: 4px !important; }
+  .result #reportPanel { text-align: left; }
   body.round-over #guessRow, body.round-over #guessBtnRow, body.round-over #hintRow, body.round-over #skipRow, body.round-over #partyControls { display: none !important; }
   body.round-over .sb-hero .shirt, body.round-over .sb-who { display: none; }
   body.won { background: var(--gold); }
@@ -2066,6 +2068,10 @@
       fill: won ? "#17432F" : "#E4C34E", ink: won ? "#E4C34E" : "#14261F", nameInk: won ? "#FFFFFF" : "#14261F" });
     el.resultText.textContent = text;
     el.result.className = "result show";
+    // A round finito "Segnala un errore" sta sotto "Prossimo giocatore", non in
+    // fondo alla carriera.
+    el.result.appendChild(el.reportBtn);
+    el.result.appendChild(el.reportPanel);
     renderSteps();
     el.guessInput.blur(); // chiude la tastiera
     window.scrollTo(0, 0);
@@ -2073,6 +2079,8 @@
   function hideResult(){
     document.body.classList.remove("round-over", "won");
     el.result.className = "result";
+    el.gamePanel.appendChild(el.reportBtn);
+    el.gamePanel.appendChild(el.reportPanel);
     el.resultText.textContent = "";
   }
 
