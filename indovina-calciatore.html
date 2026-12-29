@@ -74,7 +74,8 @@
   .step-list li .yr { flex-shrink: 0; max-width: 34%; text-align: right; font-family: 'Anton', 'Inter', sans-serif; font-size: 1rem; line-height: 1.25; color: var(--green-btn); }
   .step-list li .info { flex: 1; min-width: 0; }
   .step-list li .info b { display: block; font-size: 1.15rem; line-height: 1.2; font-weight: 800; overflow-wrap: anywhere; }
-  .step-list li .info span { display: block; margin-top: 2px; font-size: 0.88rem; color: #46564C; }
+  .step-list li .info .brief { display: none; }
+  .step-list li .info .long { display: block; margin-top: 2px; font-size: 0.88rem; color: #46564C; }
   .extra-hint { font-size: 0.95rem; font-weight: 700; line-height: 1.5; padding: 12px 16px; border-top: 2px dashed #C9BE93; color: #17432F; }
   .hint-row { display: flex; gap: 8px; margin-top: 10px; }
   .hint-btn { flex: 1 1 0; min-width: 0; min-height: 54px; padding: 6px 2px; border-radius: 14px; border: 1px solid transparent; background: var(--green-btn); color: #FFFFFF; font-family: inherit; cursor: pointer; }
@@ -136,6 +137,52 @@
     body.won .result .shirt { animation: shirt-in 0.45s cubic-bezier(0.2, 1.4, 0.4, 1); }
     @keyframes shirt-in { from { transform: translateY(-40px) scale(0.8); } }
   }
+  /* Durante il round: pulsanti fermi in basso, scorre solo l'elenco. */
+  body.fixed { position: fixed; left: 0; right: 0; top: var(--vt, 0px); height: var(--vh, 100vh); min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+  body.fixed .scoreboard { flex: none; }
+  body.fixed .sb-in { padding-top: calc(8px + env(safe-area-inset-top, 0px)); padding-bottom: 8px; }
+  body.fixed .sb-hero .shirt, body.fixed .sb-who, body.fixed .footer-note { display: none; }
+  body.fixed .sb-hero { margin-top: 2px; }
+  body.fixed .sb-title { font-size: 1.6rem; }
+  body.fixed .sb-stats { justify-content: center; gap: 20px; margin: 0; }
+  body.fixed .sb-stat { display: flex; align-items: baseline; gap: 6px; }
+  body.fixed .sb-stat .num { font-size: 1.15rem; }
+  body.fixed .turn-banner { margin: 0; text-align: center; }
+  body.fixed .turn-banner .rounds { display: inline; margin: 0 0 0 8px; }
+  body.fixed .score-strip { margin-top: 6px; justify-content: center; max-height: 68px; overflow-y: auto; }
+  body.fixed .wrap { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; padding-top: 10px; padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px)); }
+  body.fixed #gamePanel { flex: 1; min-height: 0; display: flex !important; flex-direction: column; }
+  body.fixed #gamePanel > * { flex: none; order: 2; }
+  body.fixed #gamePanel > #dossier { flex: 0 1 auto; order: 0; min-height: 0; margin-bottom: auto; display: flex; flex-direction: column; }
+  body.fixed #gamePanel > #feedback { order: 1; margin-top: 8px; padding: 8px 14px; }
+  body.fixed #gamePanel > #guessRow { margin-top: 10px !important; }
+  body.fixed .step-list { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+  body.fixed .extra-hint { flex: none; padding: 7px 16px; font-size: 0.88rem; }
+  body.fixed .extra-hint div { display: inline-block; margin-right: 16px; }
+  body.fixed .step-list li.new { position: sticky; bottom: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 14px; padding: 10px 16px; }
+  body.fixed .step-list li.new .shirt { grid-row: 1 / 3; width: 64px; height: 59px; }
+  body.fixed .step-list li.new .info b { font-size: 1.5rem; line-height: 1.1; }
+  body.fixed .step-list li.new .info b:only-child { font-size: 1.15rem; line-height: 1.2; }
+  body.fixed .step-list li.new .info .long { font-size: 1rem; }
+  body.fixed .step-list li.new .yr { max-width: none; text-align: left; font-size: 1.1rem; }
+  body.fixed.compact .step-list li:not(.new) { min-height: 29px; padding: 2px 14px; gap: 9px; }
+  body.fixed.compact .step-list li:first-child:not(.new) { padding-top: 6px; }
+  body.fixed.compact .step-list li:not(.new) .shirt { width: 26px; height: 24px; }
+  body.fixed.compact .step-list li:not(.new) .shirt text { font-size: 18px; }
+  body.fixed.compact .step-list li:not(.new) .info { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+  body.fixed.compact .step-list li:not(.new) .info b { flex: 1 1 auto; min-width: 0; font-size: 0.94rem; line-height: 1.15; font-weight: 700; }
+  body.fixed.compact .step-list li:not(.new) .long { display: none; }
+  body.fixed.compact .step-list li:not(.new) .brief { display: block; margin: 0; font-size: 0.82rem; white-space: nowrap; color: #46564C; }
+  body.fixed.compact .step-list li:not(.new) .yr { min-width: 66px; max-width: 30%; font-size: 0.88rem; }
+  #skipRow .btn { flex: 1 1 auto; width: auto; margin: 0 !important; padding: 4px 6px; font-size: 0.88rem !important; opacity: 1 !important; }
+  /* Tastiera aperta: restano la carriera, il campo e i due pulsanti. */
+  body.typing #hintRow, body.typing #skipRow, body.typing #reportBtn, body.typing .sb-hero, body.typing .score-strip, body.typing .field-label { display: none !important; }
+  body.tiny .scoreboard { display: none; }
+  body.tiny .wrap { padding-top: calc(8px + env(safe-area-inset-top, 0px)); }
+  @media (prefers-reduced-motion: no-preference) {
+    body.fixed .step-list li.new > * { animation: step-in 0.25s ease-out; }
+    @keyframes step-in { from { opacity: 0.1; } }
+  }
   /* iPad e tablet: tutto più grande. I 1000px senza altezza minima servono ai
      tablet Android, dove la tastiera accorcia la pagina; nessun telefono ci arriva. */
   @media (min-width: 700px) and (min-height: 500px), (min-width: 1000px) {
@@ -151,6 +198,8 @@
     .player-row button { width: 48px; }
     .player-row input, .guess-row input { padding: 14px 16px; font-size: 1rem; }
     .step-list li { min-height: 76px; }
+    body.fixed.compact .step-list li:not(.new) { min-height: 38px; }
+    body.fixed.compact .step-list li:not(.new) .yr { min-width: 84px; }
     .confirm-box { max-width: 460px; }
   }
   /* In orizzontale: carriera a sinistra, risposta e pulsanti a destra. */
@@ -161,6 +210,10 @@
     #gamePanel > * { grid-column: 2; }
     #gamePanel > #dossier { grid-column: 1; grid-row: 1 / -1; align-self: start; }
     #gamePanel > #guessRow { margin-top: 0 !important; }
+    body.fixed .wrap { padding-top: 24px; }
+    body.fixed #gamePanel { display: grid !important; }
+    body.fixed #gamePanel > #dossier { max-height: 100%; }
+    body.fixed #gamePanel > #feedback { margin: 0 0 12px; }
     .result .shirt { width: 230px; }
   }
 </style>
@@ -477,6 +530,7 @@
       restart: " · ripartiamo il giro",
       appsGoals: function(a, g){ return a + " presenze, " + g + " gol"; },
       appsConceded: function(a, g){ return a + " presenze, " + g + " gol subiti"; },
+      appsShort: function(a, g, gk){ return a + " pres, " + g + (gk ? " subiti" : " gol"); },
       appsUnknown: "Presenze non disponibili",
       yearsPresent: "attuale",
       footer: "Prototipo · presenze, gol e palmares sono dati di esempio, da sostituire con statistiche reali verificate",
@@ -552,6 +606,7 @@
       restart: " · starting the pool over",
       appsGoals: function(a, g){ return a + " appearances, " + g + " goals"; },
       appsConceded: function(a, g){ return a + " appearances, " + g + " goals conceded"; },
+      appsShort: function(a, g, gk){ return a + " apps, " + g + (gk ? " conceded" : " goals"); },
       appsUnknown: "Appearances not available",
       yearsPresent: "present",
       footer: "Prototype · appearances, goals and honours are sample data, to be replaced with verified real statistics",
@@ -627,6 +682,7 @@
       restart: " · on recommence le tour",
       appsGoals: function(a, g){ return a + " matchs, " + g + " buts"; },
       appsConceded: function(a, g){ return a + " matchs, " + g + " buts encaissés"; },
+      appsShort: function(a, g, gk){ return a + " m., " + g + (gk ? " encaissés" : " buts"); },
       appsUnknown: "Matchs non disponibles",
       yearsPresent: "présent",
       footer: "Prototype · matchs, buts et palmarès sont des données d'exemple, à remplacer par des statistiques réelles vérifiées",
@@ -702,6 +758,7 @@
       restart: " · reiniciamos la ronda",
       appsGoals: function(a, g){ return a + " partidos, " + g + " goles"; },
       appsConceded: function(a, g){ return a + " partidos, " + g + " goles encajados"; },
+      appsShort: function(a, g, gk){ return a + " PJ, " + g + (gk ? " encajados" : " goles"); },
       appsUnknown: "Partidos no disponibles",
       yearsPresent: "actual",
       footer: "Prototipo · partidos, goles y palmarés son datos de ejemplo, a sustituir por estadísticas reales verificadas",
@@ -777,6 +834,7 @@
       restart: " · wir fangen die Runde neu an",
       appsGoals: function(a, g){ return a + " Einsätze, " + g + " Tore"; },
       appsConceded: function(a, g){ return a + " Einsätze, " + g + " Gegentore"; },
+      appsShort: function(a, g, gk){ return a + " Sp., " + g + (gk ? " Gegentore" : " Tore"); },
       appsUnknown: "Einsätze nicht verfügbar",
       yearsPresent: "aktuell",
       footer: "Prototyp · Einsätze, Tore und Titelliste sind Beispieldaten, durch echte verifizierte Statistiken zu ersetzen",
@@ -852,6 +910,7 @@
       restart: " · recomeçamos a ronda",
       appsGoals: function(a, g){ return a + " jogos, " + g + " golos"; },
       appsConceded: function(a, g){ return a + " jogos, " + g + " golos sofridos"; },
+      appsShort: function(a, g, gk){ return a + " jogos, " + g + (gk ? " sofridos" : " golos"); },
       appsUnknown: "Jogos não disponíveis",
       yearsPresent: "atual",
       footer: "Protótipo · jogos, golos e palmarés são dados de exemplo, a substituir por estatísticas reais verificadas",
@@ -1520,8 +1579,9 @@
 
   el.settingsBtn.addEventListener("click", function(){
     el.settingsPanel.style.display = el.settingsPanel.style.display === "none" ? "block" : "none";
+    syncLayout();
   });
-  el.closeSettingsBtn.addEventListener("click", function(){ el.settingsPanel.style.display = "none"; });
+  el.closeSettingsBtn.addEventListener("click", function(){ el.settingsPanel.style.display = "none"; syncLayout(); });
   el.langSelect.addEventListener("change", function(){ setLang(el.langSelect.value); });
   el.includeIncompleteSegment.querySelectorAll("button").forEach(function(btn){
     btn.addEventListener("click", function(){
@@ -1658,6 +1718,7 @@
   el.reportBtn.addEventListener("click", function(){
     var opening = el.reportPanel.style.display === "none";
     el.reportPanel.style.display = opening ? "block" : "none";
+    syncLayout();
     if (opening) {
       refreshReportLabel();
       el.reportStatus.style.display = "none";
@@ -1668,6 +1729,7 @@
   });
   el.reportCancelBtn.addEventListener("click", function(){
     el.reportPanel.style.display = "none";
+    syncLayout();
   });
   el.reportSendBtn.addEventListener("click", function(){
     var message = el.reportText.value.trim();
@@ -2008,20 +2070,22 @@
       var nowD = new Date();
       var seasonNow = nowD.getMonth() >= 6 ? nowD.getFullYear() : nowD.getFullYear() - 1;
       return p.career.map(function(c, idx){
-        var sub;
+        var sub, brief = "–";
         if (c.apps == null) {
           sub = t("appsUnknown");
         } else if (p.isGK) {
           sub = t("appsConceded")(c.apps, concededKnown(c) ? c.goals : "-");
+          brief = t("appsShort")(c.apps, concededKnown(c) ? c.goals : "-", true);
         } else {
           sub = t("appsGoals")(c.apps, c.goals);
+          brief = t("appsShort")(c.apps, c.goals, false);
         }
         var yrs = String(c.years).replace(/^(\d{4})\s*[\u2013-]\s*\1$/, "$1");
         if (idx === p.career.length - 1) {
           var ym = String(c.years).match(/^(\d{4})(?:\s*[\u2013-]\s*(\d{4}))?$/);
           if (ym && (Number(ym[2] || ym[1]) > seasonNow || (c.current === true && Number(ym[2] || ym[1]) >= seasonNow))) yrs = ym[1] + "\u2013" + t("yearsPresent");
         }
-        return { left: yrs, title: String(c.club).replace(/\s*\(\s*\)/g, ""), sub: sub };
+        return { left: yrs, title: String(c.club).replace(/\s*\(\s*\)/g, ""), sub: sub, brief: brief };
       });
     }
     // Ordine cronologico: il trofeo vinto per la prima volta più presto va
@@ -2078,10 +2142,39 @@
     el.guessInput.blur(); // chiude la tastiera
     window.scrollTo(0, 0);
   }
+  // Durante il round i pulsanti stanno fermi in basso: la pagina è alta quanto
+  // lo schermo (meno la tastiera) e scorre solo l'elenco delle tappe. Con
+  // impostazioni o segnalazione aperte, o a telefono coricato, scorre tutto.
+  var tallest = { w: 0, h: 0 };
+  function syncLayout(){
+    var vv = window.visualViewport, body = document.body;
+    if (vv && vv.scale > 1.01) return; // pagina ingrandita con le dita
+    var h = Math.round(vv ? vv.height : window.innerHeight), w = window.innerWidth;
+    if (tallest.w !== w) tallest = { w: w, h: h };
+    tallest.h = Math.max(tallest.h, h);
+    var lying = w > 600 && w < 1000 && window.innerHeight < 500;
+    var on = !lying && !!state.current && !state.resolved && el.gamePanel.style.display === "block" &&
+      el.settingsPanel.style.display === "none" && el.reportPanel.style.display === "none";
+    body.classList.toggle("fixed", on);
+    body.classList.toggle("typing", on && h < tallest.h * 0.75); // tastiera aperta
+    body.classList.toggle("tiny", on && h < 420 && h < tallest.h * 0.75); // telefono piccolo con la tastiera: via anche la testata
+    body.classList.toggle("compact", revealMode === "step" || state.currentSteps && state.currentSteps.length > 5);
+    body.style.setProperty("--vh", h + "px");
+    body.style.setProperty("--vt", (vv ? Math.round(vv.offsetTop) : 0) + "px");
+    if (el.setupPanel.style.display === "none") el.sbTitle.textContent = on ? t("whoIsIt") : t("title");
+    if (on && revealMode === "step") el.stepList.scrollTop = el.stepList.scrollHeight;
+  }
+  if (window.visualViewport){
+    window.visualViewport.addEventListener("resize", syncLayout);
+    window.visualViewport.addEventListener("scroll", function(){
+      document.body.style.setProperty("--vt", Math.round(window.visualViewport.offsetTop) + "px");
+    });
+  } else window.addEventListener("resize", syncLayout);
+
   function hideResult(){
     document.body.classList.remove("round-over", "won");
     el.result.className = "result";
-    el.gamePanel.appendChild(el.reportBtn);
+    (matchType === "party" ? el.gamePanel : el.skipRow).appendChild(el.reportBtn);
     el.gamePanel.appendChild(el.reportPanel);
     el.resultText.textContent = "";
   }
@@ -2097,7 +2190,7 @@
       var isNew = revealMode === "step" && !state.resolved && i === upTo - 1;
       if (isNew) li.className = "new";
       li.innerHTML = shirtSvg({ width: 44, number: i + 1, fill: isNew ? "#C9A227" : "#1F4D39", ink: isNew ? "#14261F" : "#FFFFFF" }) +
-        '<span class="info"><b>' + s.title + '</b>' + (s.sub ? '<span>' + s.sub + '</span>' : '') + '</span>' +
+        '<span class="info"><b>' + s.title + '</b>' + (s.sub ? '<span class="long">' + s.sub + '</span><span class="brief">' + s.brief + '</span>' : '') + '</span>' +
         // Nel palmares il nome del trofeo è già nel testo.
         (contentMode === "career" ? '<span class="yr">' + s.left + '</span>' : '');
       el.stepList.appendChild(li);
@@ -2110,7 +2203,8 @@
     var same = lastRendered.player === state.current;
     var added = same && upTo > lastRendered.n;
     lastRendered = { player: state.current, n: upTo };
-    if (added && !state.resolved && el.nextStepBtn && el.stepList.lastElementChild) {
+    syncLayout();
+    if (added && !state.resolved && !document.body.classList.contains("fixed") && el.nextStepBtn && el.stepList.lastElementChild) {
       var smooth = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
       window.requestAnimationFrame(function(){
         try {
@@ -2172,6 +2266,7 @@
   // Scorre quanto basta perché l'elemento si veda, tenendo conto della
   // tastiera (visualViewport è la parte di schermo che resta libera).
   function keepInView(node){
+    if (document.body.classList.contains("fixed")) return; // è già tutto in vista
     var vv = window.visualViewport;
     var top = vv ? vv.offsetTop : 0;
     var bottom = top + (vv ? vv.height : window.innerHeight);
@@ -2191,6 +2286,7 @@
     el.sbTitle.style.visibility = inMenu ? "hidden" : "";
     el.sbWho.textContent = inMenu ? t("title") : t("whoIsIt");
     el.sbSub.style.display = inMenu ? "" : "none";
+    syncLayout();
   }
   function showPanel(which){
     el.setupPanel.style.display = which === "setup" ? "block" : "none";
