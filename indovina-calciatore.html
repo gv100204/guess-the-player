@@ -1378,18 +1378,26 @@
   var REPORT_QUEUE_MAX = 20;
   var REPORT_MAX_AGE_MS = 30 * 24 * 3600 * 1000;
   var REPORT_TIMEOUT_MS = 300000; // FormSubmit può metterci minuti: in sottofondo si può aspettare
-  // Un invio senza risposta (tempo scaduto o gioco chiuso prima) di solito è
-  // arrivato lo stesso: dopo due non si ripete, per non mandare doppioni.
-  var REPORT_MAX_UNANSWERED = 2;
+  // Un invio senza risposta (tempo scaduto o gioco chiuso prima) può essere
+  // arrivato oppure no: meglio un doppione, che si riconosce da
+  // segnalazione_id, che una segnalazione persa. Dopo quattro ci si ferma.
+  var REPORT_MAX_UNANSWERED = 4;
+  // Errore di rete pur essendo in linea: può essere arrivata lo stesso, ma più
+  // spesso è una rete debole. Limite più alto, per non perderla troppo presto.
+  var REPORT_MAX_NETWORK_ERRORS = 10;
+  function reportGivenUp(r){ return r.unanswered >= REPORT_MAX_UNANSWERED || r.networkErrors >= REPORT_MAX_NETWORK_ERRORS; }
+  function reportRefused(text){ var e = new Error(text); e.refused = true; return e; }
   var REPORT_RETRY_MS = [15000, 60000, 300000];
   var reportQueue = (function(){
     var saved = safeGet(REPORT_QUEUE_KEY);
-    return Array.isArray(saved) ? saved.filter(function(r){ return r && r.id && r.fields && !(r.unanswered >= REPORT_MAX_UNANSWERED) && Date.now() - r.at < REPORT_MAX_AGE_MS; }) : [];
+    return Array.isArray(saved) ? saved.filter(function(r){ return r && r.id && r.fields && !reportGivenUp(r) && Date.now() - r.at < REPORT_MAX_AGE_MS; }) : [];
   })();
-  var reportSending = false, reportFailures = 0, reportTimer = null;
+  var reportSending = false, reportInFlight = null, reportFailures = 0, reportTimer = null;
   var reportTried = {}; // già rifiutate in questo giro
 
   function postReport(report){
+    // Deve restare JSON: con un modulo normale FormSubmit consegna, ma non lascia
+    // leggere la risposta (provato il 29/12/2026) e la coda non si svuoterebbe.
     var body = { _subject: report.subject };
     Object.keys(report.fields).forEach(function(k){ body[k] = report.fields[k]; });
     var aborter = window.AbortController ? new AbortController() : null;
@@ -1404,11 +1412,11 @@
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify(body)
     }).then(function(res){
-      if (!res.ok) throw new Error("risposta non positiva: " + res.status);
+      if (!res.ok) throw reportRefused("risposta non positiva: " + res.status);
       return res.json();
     }).then(function(data){
       // FormSubmit risponde "true"/"false" come testo, non come booleano.
-      if (!data || String(data.success) !== "true") throw new Error("segnalazione non accettata");
+      if (!data || String(data.success) !== "true") throw reportRefused("segnalazione non accettata");
     });
     return Promise.race([send, timeout]).then(function(){ clearTimeout(timer); }, function(err){ clearTimeout(timer); throw err; });
   }
@@ -1419,6 +1427,7 @@
     var report = reportQueue.filter(function(r){ return !reportTried[r.id]; })[0];
     if (!report) return waitAndRetry(); // giro finito
     reportSending = true;
+    reportInFlight = report;
     report.unanswered = (report.unanswered || 0) + 1; // salvato prima: vale anche se si chiude il gioco
     safeSet(REPORT_QUEUE_KEY, reportQueue);
     postReport(report)
@@ -1429,11 +1438,12 @@
         flushReports();
       }, function(err){
         reportSending = false;
-        if (err.message !== "tempo scaduto") report.unanswered--; // rifiutata o senza rete: non è partita
+        if (err.refused || navigator.onLine === false) report.unanswered--; // rifiutata o senza rete: non è arrivata
+        else if (err.message !== "tempo scaduto") { report.unanswered--; report.networkErrors = (report.networkErrors || 0) + 1; }
         // In fondo alla coda: una segnalazione sempre rifiutata non deve
         // bloccare le altre. Finito il giro, si aspetta e si riprova.
         reportQueue = reportQueue.filter(function(r){ return r.id !== report.id; });
-        if (report.unanswered < REPORT_MAX_UNANSWERED) reportQueue.push(report);
+        if (!reportGivenUp(report)) reportQueue.push(report);
         safeSet(REPORT_QUEUE_KEY, reportQueue);
         reportTried[report.id] = true;
         flushReports();
@@ -1445,6 +1455,24 @@
     if (reportFailures < REPORT_RETRY_MS.length) reportTimer = setTimeout(flushReports, REPORT_RETRY_MS[reportFailures]);
     reportFailures++;
   }
+  // Con il JSON il browser chiede prima il permesso al server: se si chiude il
+  // gioco in quel momento non parte niente. Quando la pagina sparisce durante un
+  // invio ne parte quindi una copia come modulo normale, che esce subito; al
+  // massimo arriva doppia, con la stessa segnalazione_id. Una sola volta.
+  function sendReportOnLeave(){
+    if (!reportSending || !navigator.sendBeacon || navigator.onLine === false) return;
+    var report = reportInFlight;
+    if (!report || report.leftCopy) return;
+    var form = new URLSearchParams();
+    form.append("_subject", report.subject);
+    Object.keys(report.fields).forEach(function(k){ form.append(k, String(report.fields[k])); });
+    if (navigator.sendBeacon("https://formsubmit.co/ajax/" + REPORT_EMAIL, form)) {
+      report.leftCopy = true;
+      safeSet(REPORT_QUEUE_KEY, reportQueue);
+    }
+  }
+  document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "hidden") sendReportOnLeave(); });
+  window.addEventListener("pagehide", sendReportOnLeave);
   window.addEventListener("online", function(){ reportFailures = 0; flushReports(); });
   setTimeout(flushReports, 3000); // quelle rimaste da un'altra volta
 
