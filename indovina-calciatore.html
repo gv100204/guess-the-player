@@ -382,7 +382,6 @@
       restart: " · ripartiamo il giro",
       appsGoals: function(a, g){ return a + " presenze, " + g + " gol"; },
       appsConceded: function(a, g){ return a + " presenze, " + g + " gol subiti"; },
-      appsOnly: function(a){ return a + " presenze"; },
       appsUnknown: "Presenze non disponibili",
       yearsPresent: "attuale",
       footer: "Prototipo · presenze, gol e palmares sono dati di esempio, da sostituire con statistiche reali verificate",
@@ -453,7 +452,6 @@
       restart: " · starting the pool over",
       appsGoals: function(a, g){ return a + " appearances, " + g + " goals"; },
       appsConceded: function(a, g){ return a + " appearances, " + g + " goals conceded"; },
-      appsOnly: function(a){ return a + " appearances"; },
       appsUnknown: "Appearances not available",
       yearsPresent: "present",
       footer: "Prototype · appearances, goals and honours are sample data, to be replaced with verified real statistics",
@@ -524,7 +522,6 @@
       restart: " · on recommence le tour",
       appsGoals: function(a, g){ return a + " matchs, " + g + " buts"; },
       appsConceded: function(a, g){ return a + " matchs, " + g + " buts encaissés"; },
-      appsOnly: function(a){ return a + " matchs"; },
       appsUnknown: "Matchs non disponibles",
       yearsPresent: "présent",
       footer: "Prototype · matchs, buts et palmarès sont des données d'exemple, à remplacer par des statistiques réelles vérifiées",
@@ -595,7 +592,6 @@
       restart: " · reiniciamos la ronda",
       appsGoals: function(a, g){ return a + " partidos, " + g + " goles"; },
       appsConceded: function(a, g){ return a + " partidos, " + g + " goles encajados"; },
-      appsOnly: function(a){ return a + " partidos"; },
       appsUnknown: "Partidos no disponibles",
       yearsPresent: "actual",
       footer: "Prototipo · partidos, goles y palmarés son datos de ejemplo, a sustituir por estadísticas reales verificadas",
@@ -666,7 +662,6 @@
       restart: " · wir fangen die Runde neu an",
       appsGoals: function(a, g){ return a + " Einsätze, " + g + " Tore"; },
       appsConceded: function(a, g){ return a + " Einsätze, " + g + " Gegentore"; },
-      appsOnly: function(a){ return a + " Einsätze"; },
       appsUnknown: "Einsätze nicht verfügbar",
       yearsPresent: "aktuell",
       footer: "Prototyp · Einsätze, Tore und Titelliste sind Beispieldaten, durch echte verifizierte Statistiken zu ersetzen",
@@ -737,7 +732,6 @@
       restart: " · recomeçamos a ronda",
       appsGoals: function(a, g){ return a + " jogos, " + g + " golos"; },
       appsConceded: function(a, g){ return a + " jogos, " + g + " golos sofridos"; },
-      appsOnly: function(a){ return a + " jogos"; },
       appsUnknown: "Jogos não disponíveis",
       yearsPresent: "atual",
       footer: "Protótipo · jogos, golos e palmarés são dados de exemplo, a substituir por estatísticas reais verificadas",
@@ -1807,8 +1801,8 @@
 
   // Gol subiti di un portiere: le fonti scrivono 0 anche quando il dato manca,
   // e nelle tappe lunghe a volte contano solo una parte delle stagioni (160
-  // presenze, 2 gol subiti). Se il numero non è credibile si mostrano solo le
-  // presenze: nemmeno i migliori scendono sotto mezzo gol a partita.
+  // presenze, 2 gol subiti). Se il numero non è credibile si mostra "-" al
+  // suo posto: nemmeno i migliori scendono sotto mezzo gol a partita.
   function concededKnown(c){
     if (!(c.goals > 0)) return false;
     return c.apps < 10 || c.goals / c.apps >= 0.5;
@@ -1830,7 +1824,7 @@
         if (c.apps == null) {
           sub = t("appsUnknown");
         } else if (p.isGK) {
-          sub = concededKnown(c) ? t("appsConceded")(c.apps, c.goals) : t("appsOnly")(c.apps);
+          sub = t("appsConceded")(c.apps, concededKnown(c) ? c.goals : "-");
         } else {
           sub = t("appsGoals")(c.apps, c.goals);
         }
