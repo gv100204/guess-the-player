@@ -958,6 +958,29 @@ async function main() {
     assert.equal(samu.givenNames, undefined); // nel mazzo di prova c'è anche un Omorodion di nome
     assert.equal(zambo.givenNames, undefined);
   });
+  await test("prestito in mezzo a una permanenza: niente anni vuoti e totale nella parte giusta", () => {
+    const block = (season, blockToYear, club, apps, more) => ({ season, blockToYear, club, league: null, leagueRaw: "Storico", apps, goals: apps == null ? null : 1, source: "wikipedia", ...more });
+    const rows = (club, from, to, apps) => Array.from({ length: to - from + 1 }, (_, i) => ({ season: from + i, club, league: "seriea", apps, goals: 0 }));
+    const show = (c) => c.map((s) => `${s.years} ${s.club} ${s.apps}`);
+    // Ambrosini
+    assert.deepEqual(show(finalizeCareer({ id: 1, name: "A", seasonRecords: [block(1995, 1997, "AC Milan", 344), block(1997, 1998, "Vicenza", 27), ...rows("AC Milan", 2005, 2012, 20)],
+      wikiEntries: [{ team: "AC Milan", from: 1995, to: 1997, apps: 344, goals: 1 }, { team: "Vicenza", from: 1997, to: 1998, apps: 27, isLoan: true }] })),
+      ["1995–1997 AC Milan null", "1997–1998 Vicenza 27", "1998–2013 AC Milan 344"]);
+    // Fernandinho
+    assert.deepEqual(show(finalizeCareer({ id: 2, name: "F", seasonRecords: [block(2005, 2006, "Shakhtar Donetsk", 184), ...rows("Shakhtar Donetsk", 2009, 2012, 20)],
+      wikiEntries: [{ team: "Shakhtar Donetsk", from: 2005, to: 2013, apps: 184, goals: 31 }] })), ["2005–2013 Shakhtar Donetsk 184"]);
+    // Rio Ferdinand: dopo il prestito non c'era nessuna riga del West Ham
+    assert.deepEqual(show(finalizeCareer({ id: 4, name: "R", seasonRecords: [block(1995, 1996, "West Ham United", 127), block(1996, 1997, "Bournemouth", 10), ...rows("Leeds", 2000, 2001, 20)],
+      wikiEntries: [{ team: "West Ham United", from: 1995, to: 1996, apps: 127 }, { team: "Bournemouth", from: 1996, to: 1997, apps: 10, isLoan: true }, { team: "Leeds United", from: 2000, to: 2002, apps: 54 }] })),
+      ["1995–1996 West Ham United null", "1996–1997 Bournemouth 10", "1997–2000 West Ham United 127", "2000–2002 Leeds 40"]);
+    // Resti di codice nei nomi dei club
+    assert.deepEqual(show(finalizeCareer({ id: 5, name: "T", seasonRecords: [block(2009, 2010, "Team Bury{{efn", 5), block(2010, 2011, "{{ill|Fanna BK|sv", 6), block(2011, 2012, "Tapatío[https://x.y/z Nome]", 7)] })),
+      ["2009–2010 Team Bury 5", "2010–2011 Fanna BK 6", "2011–2012 Tapatío 7"]);
+    // Pirlo: il rientro dal prestito resta dopo il prestito, con presenze non note
+    assert.deepEqual(show(finalizeCareer({ id: 3, name: "P", seasonRecords: [block(1998, 1999, "Inter Milan", 22), block(1999, 2000, "Reggina", 28), block(2000, 2001, "Inter Milan", null, { afterLoan: "Reggina" }), ...rows("AC Milan", 2001, 2002, 30)],
+      wikiEntries: [{ team: "Inter Milan", from: 1998, to: 1999, apps: 22 }, { team: "Reggina", from: 1999, to: 2000, apps: 28, isLoan: true }, { team: "AC Milan", from: 2001, to: 2011, apps: 284 }] })).slice(0, 3),
+      ["1998–1999 Inter Milan 22", "1999–2000 Reggina 28", "2000–2001 Inter Milan null"]);
+  });
   await test("riconosce le riserve con nomi diversi e non confonde club diversi", () => {
     assert.equal(reserveParent("Willem II"), null);
     assert.equal(reserveParent("Barcelona"), null);

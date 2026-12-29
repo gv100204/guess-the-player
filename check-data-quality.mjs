@@ -101,6 +101,12 @@ for (const p of players) {
   });
 }
 if (noCareer > 0) fail(`${noCareer} giocatori senza carriera`);
+// Nessuno nel mazzo può aver giocato prima del 1980: sono anni presi dalla
+// pagina di un omonimo (Danny Simpson, "1896-1903 Burslem Port Vale").
+const tooOld = players.filter((p) => p.career.some((c) => { const y = span(c.years); return y && y.start < 1980; }));
+if (tooOld.length > 0) fail(`${tooOld.length} giocatori con anni prima del 1980. Esempi: ${tooOld.slice(0, 5).map((p) => p.name).join(", ")}`);
+const tooMany = players.filter((p) => p.career.some((c) => { const y = span(c.years); return y && c.apps > 90 * Math.max(1, y.end - y.start + 1); }));
+if (tooMany.length > 0) fail(`${tooMany.length} giocatori con presenze impossibili. Esempi: ${tooMany.slice(0, 5).map((p) => p.name).join(", ")}`);
 if (badYears > 0) fail(`${badYears} tappe con anni non validi. Esempi: ${examples.badYears.join(" | ")}`);
 if (emptyParens > 0) fail(`${emptyParens} nomi di club con parentesi vuote. Esempi: ${examples.emptyParens.join(" | ")}`);
 if (currentNotLast > 0) fail(`${currentNotLast} giocatori con "attuale" su una tappa che non è l'ultima. Esempi: ${examples.currentNotLast.join(", ")}`);

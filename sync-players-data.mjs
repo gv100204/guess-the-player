@@ -459,7 +459,12 @@ function normClub(s) {
 // Toglie le parentesi vuote lasciate dal markup di Wikipedia (es. "Milan
 // Futuro ()") e gli spazi doppi.
 function cleanClubName(name) {
-  return String(name || "").replace(/\s*\(\s*\)/g, "").replace(/\s{2,}/g, " ").trim();
+  return String(name || "")
+    // Resti di codice di Wikipedia: "{{ill|Fanna BK|sv" è Fanna BK, "Team Bury{{efn" è
+    // Team Bury, "Tapatío[https://…" è Tapatío.
+    .replace(/^\{\{(?:ill|interlanguage link)\|([^|}]+).*$/i, "$1")
+    .replace(/\{\{.*$/, "").replace(/\[https?:.*$/, "")
+    .replace(/\s*\(\s*\)/g, "").replace(/\s{2,}/g, " ").trim();
 }
 
 // Due nomi di club (già normalizzati) sono "lo stesso" se, tolte le sigle
@@ -481,7 +486,10 @@ const UNKNOWN_CLUB = "Squadra sconosciuta";
 
 function dedupedSeasonRecords(rec){
   const byKey = new Map();
-  const allRecords = rec.seasonRecords || [];
+  const allRecords = (rec.seasonRecords || []).map((r) => {
+    const club = r.club && cleanClubName(r.club);
+    return club === r.club ? r : { ...r, club: club || UNKNOWN_CLUB };
+  });
   const namedRecords = allRecords.filter((r) => r.club !== UNKNOWN_CLUB);
   // Una tappa senza nome del club non serve a nessuno in un quiz: la
   // scartiamo, salvo se è l'unica cosa che abbiamo.
@@ -501,8 +509,11 @@ function dedupedSeasonRecords(rec){
       existing = {
         season: r.season, club: cleanClubName(r.club), league: r.league || null,
         leagueRaw: r.leagueRaw || null, country: r.country || null,
-        apps: 0, goals: 0,
-        blockToYear: r.blockToYear ?? null, source: r.source || null
+        // Una tappa di Wikipedia senza presenze note resta "non disponibili", non 0.
+        apps: r.blockToYear != null && r.apps == null ? null : 0,
+        goals: r.blockToYear != null && r.apps == null ? null : 0,
+        blockToYear: r.blockToYear ?? null, source: r.source || null,
+        ...(r.afterLoan ? { afterLoan: r.afterLoan } : {})
       };
       byKey.set(key, existing);
     }
@@ -524,7 +535,7 @@ function dedupedSeasonRecords(rec){
   // prestito nel 2011 e poi di nuovo nel 2025 - la prima comparsa non vale
   // per la riga del 2025). Se nessuna tappa combacia, null: valgono le
   // euristiche di sempre.
-  const wikiIndex = (r) => {
+  const wikiPlace = (r) => {
     if (wikiEntries.length === 0) return null;
     const n = normClub(r.club);
     let best = null;
@@ -535,6 +546,12 @@ function dedupedSeasonRecords(rec){
       if (!best || dist < best.dist) best = { i, dist };
     });
     return best ? best.i : null;
+  };
+  const wikiIndex = (r) => {
+    if (!r.afterLoan) return wikiPlace(r);
+    // Rientro da un prestito: viene subito dopo la tappa del prestito.
+    const loan = wikiPlace({ club: r.afterLoan, season: r.season });
+    return loan == null ? wikiPlace(r) : loan + 0.5;
   };
 
   // Un blocco storico di Wikipedia che copre anni in cui abbiamo già righe
@@ -776,6 +793,92 @@ function hideReserveAfterFirstTeam(stints) {
   return out;
 }
 
+// Su Wikipedia una permanenza con un prestito in mezzo è UNA riga ("Milan
+// 1995-2013, 344 presenze") seguita dal prestito, ma noi ne avevamo salvato
+// solo la parte prima del prestito, con il totale intero: Ambrosini risultava
+// al Milan nel 1995-1997 con 344 presenze, poi un vuoto fino al 2005. Qui la
+// tappa dopo il prestito riparte da quando il prestito finisce e prende il
+// totale; la parte prima, di cui non conosciamo le presenze, resta senza.
+const CLUB_SUFFIXES = /^( (wanderers|city|town|county|united|utd|albion|rovers|hotspur|calcio|cf|fc|1[89]\d\d))+$/;
+const CLUB_PREFIXES = /^((1|f c|fc|fsv|sc|sv|vfl|vfb|tsv|ac|as|cf|cd|ud|rc|ssc|us|afc) )+$/;
+function isSameClubName(a, b) {
+  const x = normClub(a), y = normClub(b);
+  if (clubsMatchLoose(x, y)) return true;
+  const [short, long] = x.length < y.length ? [x, y] : [y, x];
+  return (long.startsWith(short + " ") && CLUB_SUFFIXES.test(long.slice(short.length)))
+    || (long.endsWith(" " + short) && CLUB_PREFIXES.test(long.slice(0, long.length - short.length)));
+}
+
+// La stessa permanenza, per Wikipedia una riga sola, spezzata in due tappe
+// vicine senza altri club in mezzo (Fernandinho, Shakhtar 2005-2006 con il
+// totale di 184 e poi 2009-2013): diventa una sola tappa.
+function joinSplitSpells(stints, wikiEntries) {
+  for (let i = 0; i < stints.length - 1; ) {
+    const a = stints[i], b = stints[i + 1];
+    const bEnd = b.isBlock ? b.maxYear : b.maxYear + 1;
+    const own = a.isBlock && !b.isBlock ? wikiEntries.filter((e) => isSameClubName(e.team, b.club) && isSameClubName(a.club, b.club)) : [];
+    const e = own.find((x) => x.from <= a.minYear + 1 && x.to >= bEnd - 1 && x.to > x.from);
+    if (!e || e.apps == null || e.apps < (b.apps || 0)) { i++; continue; }
+    // La prima parte può essere un prestito a sé, con le sue presenze (Eto'o, Mallorca 13 + 120).
+    const loan = own.find((x) => x !== e && x.isLoan && a.apps != null && x.apps === a.apps);
+    stints.splice(i, 2, { ...b, minYear: a.minYear, apps: e.apps + (loan ? a.apps : 0), goals: loan ? (a.goals || 0) + (e.goals || 0) : e.goals ?? b.goals, ambiguousYear: false });
+  }
+}
+
+function fillReturnFromLoan(stints, wikiEntries) {
+  if (wikiEntries.length === 0) return;
+  for (let k = 2; k < stints.length; k++) {
+    const back = stints[k];
+    let i = k - 1;
+    while (i >= 0 && !isSameClubName(stints[i].club, back.club)) i--;
+    if (i < 0 || i === k - 1) continue;
+    const before = stints[i];
+    if (!(before.isBlock || before.ownPart) || back.isBlock) continue;
+    const own = wikiEntries.filter((e) => isSameClubName(e.team, back.club));
+    const line = own.find((e) => !e.isLoan && e.from <= before.maxYear && (e.from >= before.minYear - 1 || e.apps === before.apps));
+    // Se il ritorno ha una riga sua, è un'altra permanenza: ognuna ha il suo totale.
+    if (!line || own.some((e) => e !== line && e.from <= back.minYear + 1 && e.to >= back.minYear)) continue;
+    const between = stints.slice(i + 1, k);
+    const allLoans = between.every((s) => wikiEntries.some((e) => e.isLoan && clubsMatchLoose(normClub(e.team), normClub(s.club)) && e.from <= s.minYear + 1 && e.to >= s.minYear));
+    if (!allLoans) continue;
+    const loan = between[between.length - 1];
+    const loanEnd = loan.isBlock ? loan.maxYear : loan.maxYear + 1;
+    if (back.minYear > loanEnd) back.minYear = loanEnd;
+    if (before.apps != null && line.apps === before.apps && before.apps >= (back.apps || 0)) {
+      const part = { apps: back.apps, goals: back.goals };
+      back.apps = before.apps;
+      back.goals = before.goals;
+      // Con più prestiti il totale passa all'ultima parte (Osman, Everton).
+      before.apps = before.ownPart ? before.ownPart.apps : null;
+      before.goals = before.ownPart ? before.ownPart.goals : null;
+      back.ownPart = part;
+    }
+  }
+}
+
+// Come sopra, ma dopo il prestito non abbiamo nessuna riga del club: restava un
+// vuoto (Rio Ferdinand: "West Ham 1995-1996, 127 presenze", Bournemouth, poi
+// Leeds dal 2000). Se il totale non può stare negli anni prima del prestito, il
+// giocatore è tornato: la tappa del ritorno copre il vuoto e prende il totale.
+function addReturnSpell(stints, wikiEntries) {
+  for (let i = 0; i < stints.length - 1; i++) {
+    const before = stints[i];
+    if (!before.isBlock || before.apps == null || before.apps <= 45 * Math.max(1, before.maxYear - before.minYear)) continue;
+    const own = wikiEntries.filter((e) => !e.isLoan && e.apps === before.apps && isSameClubName(e.team, before.club));
+    if (own.length !== 1) continue;
+    let k = i + 1;
+    while (k < stints.length && wikiEntries.some((e) => e.isLoan && isSameClubName(e.team, stints[k].club) && e.from <= stints[k].minYear + 1 && e.to >= stints[k].minYear)) k++;
+    if (k === i + 1 || k >= stints.length || isSameClubName(stints[k].club, before.club)) continue;
+    const loan = stints[k - 1];
+    const loanEnd = loan.isBlock ? loan.maxYear : loan.maxYear + 1;
+    if (stints[k].minYear <= loanEnd) continue;
+    stints.splice(k, 0, { ...before, minYear: loanEnd, maxYear: stints[k].minYear });
+    before.apps = null;
+    before.goals = null;
+    i = k;
+  }
+}
+
 function finalizeCareer(rec) {
   const records = dedupedSeasonRecords(rec);
   let stints = [];
@@ -893,6 +996,14 @@ function finalizeCareer(rec) {
     } else i++;
   }
 
+  joinSplitSpells(stints, Array.isArray(rec.wikiEntries) ? rec.wikiEntries : []);
+  fillReturnFromLoan(stints, Array.isArray(rec.wikiEntries) ? rec.wikiEntries : []);
+  addReturnSpell(stints, Array.isArray(rec.wikiEntries) ? rec.wikiEntries : []);
+  // Presenze impossibili per la durata (es. 302 in un anno): meglio "non disponibili".
+  stints.forEach((s) => {
+    if (s.isBlock && s.apps > 70 * Math.max(1, s.maxYear - s.minYear)) { s.apps = null; s.goals = null; }
+  });
+
   // Anno di inizio/fine "mostrati" per ogni tappa normale (non blocco):
   // di norma inizio=minYear, fine=maxYear+1 (il vero confine stagionale).
   // Una tappa rimasta in un vero pareggio (vedi sopra) è un caso a parte:
@@ -951,6 +1062,7 @@ function finalizeCareer(rec) {
       apps: s.apps,
       goals: s.goals
     };
+    if (s.apps > 90 * (displayed[i].end - displayed[i].start + 1)) { out.apps = null; out.goals = null; }
     if (i === stints.length - 1 && lastIsCurrent) out.current = true;
     return out;
   });
