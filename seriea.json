@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-29T15:33:18.907Z",
+  "version": "2026-12-29T15:43:33.363Z",
   "players": [
     {
       "id": "stefan-savic-39",
@@ -97875,10 +97875,37 @@
     {
       "id": "walter-adrian-samuel-lujan-115219",
       "name": "Walter Adrián Samuel Luján",
-      "displayName": null,
+      "displayName": "Walter Samuel",
       "nationality": "Argentina",
       "isGK": false,
       "career": [
+        {
+          "years": "1996–1997",
+          "club": "Newell's Old Boys",
+          "league": null,
+          "leagueRaw": "Primera División",
+          "country": "Argentina",
+          "apps": 42,
+          "goals": 0
+        },
+        {
+          "years": "1997–2000",
+          "club": "Boca Juniors",
+          "league": null,
+          "leagueRaw": "Primera División",
+          "country": "Argentina",
+          "apps": 77,
+          "goals": 4
+        },
+        {
+          "years": "2000–2004",
+          "club": "AS Roma",
+          "league": "seriea",
+          "leagueRaw": null,
+          "country": null,
+          "apps": 122,
+          "goals": 9
+        },
         {
           "years": "2004–2005",
           "club": "Real Madrid",
@@ -97889,256 +97916,22 @@
           "goals": 2
         },
         {
-          "years": "2005–2007",
+          "years": "2005–2014",
           "club": "Inter",
           "league": null,
           "leagueRaw": "Serie A",
           "country": null,
-          "apps": 57,
-          "goals": 5
+          "apps": 169,
+          "goals": 14
         },
         {
-          "years": "2007",
-          "club": "São José-RS",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 8,
-          "goals": 0
-        },
-        {
-          "years": "2008–2010",
-          "club": "Inter",
-          "league": null,
-          "leagueRaw": "Serie A",
-          "country": null,
-          "apps": 55,
-          "goals": 4
-        },
-        {
-          "years": "2010–2011",
-          "club": "Porto",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 19,
-          "goals": 7
-        },
-        {
-          "years": "2011–2012",
-          "club": "Inter",
-          "league": "seriea",
-          "leagueRaw": null,
-          "country": null,
-          "apps": 43,
-          "goals": 3
-        },
-        {
-          "years": "2012–2013",
-          "club": "Goiás",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2012",
-          "club": "Cruzeiro",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 8,
-          "goals": 2
-        },
-        {
-          "years": "2013–2014",
-          "club": "Inter",
-          "league": "seriea",
-          "leagueRaw": null,
-          "country": null,
-          "apps": 14,
-          "goals": 2
-        },
-        {
-          "years": "2014",
-          "club": "Fluminense",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 44,
-          "goals": 8
-        },
-        {
-          "years": "2014–2015",
+          "years": "2014–2016",
           "club": "FC Basel 1893",
           "league": null,
           "leagueRaw": "Super League",
           "country": null,
           "apps": 29,
           "goals": 2
-        },
-        {
-          "years": "2015–2016",
-          "club": "Athletico Paranaense",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 59,
-          "goals": 13
-        },
-        {
-          "years": "2016–2017",
-          "club": "Goiás",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 15,
-          "goals": 3
-        },
-        {
-          "years": "2017",
-          "club": "Atlético Goianiense",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 25,
-          "goals": 5
-        },
-        {
-          "years": "2018",
-          "club": "Paysandu",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 8,
-          "goals": 1
-        },
-        {
-          "years": "2018",
-          "club": "CSA",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 15,
-          "goals": 2
-        },
-        {
-          "years": "2020–2021",
-          "club": "Athletico Paranaense",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 17,
-          "goals": 0
-        },
-        {
-          "years": "2021",
-          "club": "Vitória",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 2,
-          "goals": 0
-        },
-        {
-          "years": "2021",
-          "club": "São Caetano",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 6,
-          "goals": 0
-        },
-        {
-          "years": "2021",
-          "club": "Botafogo-SP",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 11,
-          "goals": 3
-        },
-        {
-          "years": "2022",
-          "club": "Santa Cruz",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 8,
-          "goals": 3
-        },
-        {
-          "years": "2022",
-          "club": "Amazonas",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 2,
-          "goals": 0
-        },
-        {
-          "years": "2022",
-          "club": "Goiânia",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 6,
-          "goals": 0
-        },
-        {
-          "years": "2023",
-          "club": "Afogados",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 5,
-          "goals": 1
-        },
-        {
-          "years": "2023",
-          "club": "Pelotas",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 4,
-          "goals": 0
-        },
-        {
-          "years": "2023",
-          "club": "São Borja",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 1,
-          "goals": 0
-        },
-        {
-          "years": "2024",
-          "club": "Rolim de Moura",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 1,
-          "goals": 0
-        },
-        {
-          "years": "2025",
-          "club": "Guarany-AL",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 2,
-          "goals": 0
-        },
-        {
-          "years": "2025",
-          "club": "Tupy",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
         }
       ],
       "careerComplete": true,
