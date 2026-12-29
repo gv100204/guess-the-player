@@ -2173,9 +2173,60 @@
     }
   }
 
+  // Nei dati la nazionalità è scritta in inglese: qui il codice del paese, che
+  // il telefono sa tradurre da solo in ogni lingua (Intl.DisplayNames).
+  var COUNTRY_CODES = {
+    "Spain": "ES", "France": "FR", "Brazil": "BR", "Portugal": "PT", "Italy": "IT", "Germany": "DE",
+    "Argentina": "AR", "Netherlands": "NL", "Senegal": "SN", "Belgium": "BE", "Côte d'Ivoire": "CI", "CÃ´te d'Ivoire": "CI",
+    "Ivory Coast": "CI", "Serbia": "RS", "Uruguay": "UY", "Denmark": "DK", "Morocco": "MA", "Switzerland": "CH",
+    "Croatia": "HR", "Nigeria": "NG", "Colombia": "CO", "Sweden": "SE", "Ghana": "GH", "Austria": "AT",
+    "Mali": "ML", "Cameroon": "CM", "Algeria": "DZ", "Poland": "PL", "Japan": "JP", "USA": "US",
+    "Norway": "NO", "Republic of Ireland": "IE", "Ireland Republic": "IE", "Greece": "GR", "Türkiye": "TR", "Turkey": "TR",
+    "Venezuela": "VE", "Guinea": "GN", "Chile": "CL", "Tunisia": "TN", "Czechia": "CZ", "Czech Republic": "CZ",
+    "Romania": "RO", "Cape Verde": "CV", "Cape Verde Islands": "CV", "Bosnia and Herzegovina": "BA", "Guinea-Bissau": "GW", "Paraguay": "PY",
+    "Albania": "AL", "Slovenia": "SI", "Slovakia": "SK", "Mexico": "MX", "Angola": "AO", "Ukraine": "UA",
+    "Hungary": "HU", "Korea Republic": "KR", "Burkina Faso": "BF", "Kosovo": "XK", "Guadeloupe": "GP", "Egypt": "EG",
+    "Costa Rica": "CR", "Australia": "AU", "Israel": "IL", "Ecuador": "EC", "Togo": "TG", "Russia": "RU",
+    "Canada": "CA", "Georgia": "GE", "Montenegro": "ME", "Gabon": "GA", "Bulgaria": "BG", "Martinique": "MQ",
+    "Peru": "PE", "Jamaica": "JM", "South Africa": "ZA", "Iceland": "IS", "Gambia": "GM", "Finland": "FI",
+    "Honduras": "HN", "Benin": "BJ", "Iran": "IR", "Mozambique": "MZ", "North Macedonia": "MK", "Comoros": "KM",
+    "Curaçao": "CW", "Equatorial Guinea": "GQ", "Zimbabwe": "ZW", "Haiti": "HT", "French Guiana": "GF", "Central African Republic": "CF",
+    "Luxembourg": "LU", "Armenia": "AM", "Belarus": "BY", "Zambia": "ZM", "Mauritania": "MR", "New Zealand": "NZ",
+    "Sierra Leone": "SL", "Kenya": "KE", "Cyprus": "CY", "Suriname": "SR", "Libya": "LY", "Madagascar": "MG",
+    "Malta": "MT", "Estonia": "EE", "Burundi": "BI", "Uzbekistan": "UZ", "Moldova": "MD", "Iraq": "IQ",
+    "Lithuania": "LT", "China PR": "CN", "Panama": "PA", "Philippines": "PH", "Azerbaijan": "AZ", "Trinidad and Tobago": "TT",
+    "Oman": "OM", "Indonesia": "ID", "Tanzania": "TZ", "Grenada": "GD", "Kazakhstan": "KZ", "Liechtenstein": "LI",
+    "Saudi Arabia": "SA", "Eritrea": "ER", "Dominican Republic": "DO", "Puerto Rico": "PR", "Niger": "NE", "Réunion": "RE",
+    "Mauritius": "MU", "Laos": "LA", "Chad": "TD", "Jordan": "JO", "Seychelles": "SC", "Latvia": "LV",
+    "Bolivia": "BO", "São Tomé e Príncipe": "ST", "Liberia": "LR", "Uganda": "UG"
+  };
+  // Nazionali che non hanno un codice, o il cui nome tradotto in automatico è poco usato.
+  var COUNTRY_NAMES = {
+    "England": { it: "Inghilterra", fr: "Angleterre", es: "Inglaterra", de: "England", pt: "Inglaterra" },
+    "Scotland": { it: "Scozia", fr: "Écosse", es: "Escocia", de: "Schottland", pt: "Escócia" },
+    "Wales": { it: "Galles", fr: "Pays de Galles", es: "Gales", de: "Wales", pt: "País de Gales" },
+    "Northern Ireland": { it: "Irlanda del Nord", fr: "Irlande du Nord", es: "Irlanda del Norte", de: "Nordirland", pt: "Irlanda do Norte" },
+    "Congo DR": { it: "RD del Congo", en: "DR Congo", fr: "RD Congo", es: "RD del Congo", de: "DR Kongo", pt: "RD Congo" },
+    "Congo": { it: "Congo", fr: "Congo", es: "Congo", de: "Kongo", pt: "Congo" },
+    "Palestine": { it: "Palestina", fr: "Palestine", es: "Palestina", de: "Palästina", pt: "Palestina" },
+    "Tahiti": { it: "Tahiti", fr: "Tahiti", es: "Tahití", de: "Tahiti", pt: "Taiti" },
+    CI: { en: "Ivory Coast", es: "Costa de Marfil", de: "Elfenbeinküste", pt: "Costa do Marfim" },
+    CV: { de: "Kap Verde" }
+  };
+  var countryTranslators = {};
+  function countryName(name){
+    var code = COUNTRY_CODES[name], own = COUNTRY_NAMES[code || name];
+    if (own && own[lang]) return own[lang];
+    if (!code) return name;
+    try {
+      var tr = countryTranslators[lang] = countryTranslators[lang] || new Intl.DisplayNames([lang === "pt" ? "pt-PT" : lang], { type: "region" });
+      return tr.of(code) || name;
+    } catch(e) { return name; } // telefoni molto vecchi: resta il nome inglese
+  }
+
   function nationalityOf(p){
     if (!p.nationality) return "";
-    if (typeof p.nationality === "string") return p.nationality; // dati reali: stringa unica (non tradotta, limite noto)
+    if (typeof p.nationality === "string") return countryName(p.nationality);
     return p.nationality[lang] || p.nationality.it || "";
   }
 
