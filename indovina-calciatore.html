@@ -1805,6 +1805,15 @@
     return Math.min.apply(null, years);
   }
 
+  // Gol subiti di un portiere: le fonti scrivono 0 anche quando il dato manca,
+  // e nelle tappe lunghe a volte contano solo una parte delle stagioni (160
+  // presenze, 2 gol subiti). Se il numero non è credibile si mostrano solo le
+  // presenze: nemmeno i migliori scendono sotto mezzo gol a partita.
+  function concededKnown(c){
+    if (!(c.goals > 0)) return false;
+    return c.apps < 10 || c.goals / c.apps >= 0.5;
+  }
+
   function buildSteps(p){
     if (contentMode === "career"){
       // L'anno di fine di una tappa è l'anno in cui finisce la stagione: chi
@@ -1821,7 +1830,7 @@
         if (c.apps == null) {
           sub = t("appsUnknown");
         } else if (p.isGK) {
-          sub = c.goals == null ? t("appsOnly")(c.apps) : t("appsConceded")(c.apps, c.goals);
+          sub = concededKnown(c) ? t("appsConceded")(c.apps, c.goals) : t("appsOnly")(c.apps);
         } else {
           sub = t("appsGoals")(c.apps, c.goals);
         }
