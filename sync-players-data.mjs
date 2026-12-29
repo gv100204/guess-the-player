@@ -1474,7 +1474,7 @@ function addGivenNames(players) {
   return players;
 }
 
-function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById) {
+function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById, roleById) {
   const result = [];
   playersMap.forEach((rec) => {
     if (totalApps(rec) < MIN_APPS_TO_INCLUDE) return;
@@ -1486,6 +1486,7 @@ function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, f
     const langEntry = fameLangById ? fameLangById.get(String(rec.id)) : null;
     const fameLang = fameLangOf(langEntry);
     const otherNames = otherNamesOf(rec, langEntry);
+    const role = rec.isGK ? null : roleById && roleById[String(rec.id)];
     result.push({
       id: slugify(rec.name) + "-" + rec.id, // l'id numerico evita collisioni tra omonimi veri
       name: rec.name,
@@ -1493,6 +1494,7 @@ function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, f
       ...(otherNames.length ? { otherNames } : {}),
       nationality: rec.nationality,
       isGK: rec.isGK,
+      ...(["D", "M", "A", "DM", "MA"].includes(role) ? { role } : {}), // difensore, centrocampista, attaccante, o due ruoli; senza dato il gioco non offre l'indizio
       career: finalizeCareer(wikiEntriesById && wikiEntriesById.has(String(rec.id)) ? { ...rec, wikiEntries: wikiEntriesById.get(String(rec.id)) } : rec),
       careerComplete: !!rec.careerBackfilled, // false = carriera solo dai campionati tracciati, non ancora arricchita per intero
       trophies: rec.trophies || [],
@@ -1783,6 +1785,10 @@ async function main() {
   } catch {
   }
 
+  // Ruoli letti da Wikipedia e Wikidata (wikipedia-roles.json): { roles: { id: "D"|"M"|"A"|"DM"|"MA" } }.
+  const roleById = (await loadJsonIfExists("./wikipedia-roles.json", {})).roles || null;
+  if (roleById) console.log(`\nRuoli trovati per ${Object.keys(roleById).length} giocatori.`);
+
   // Carriere lette da Wikipedia (wikipedia-careers.jsonl): usate solo per
   // ordinare i club nello stesso anno e per allungare i blocchi storici.
   let wikiEntriesById = null;
@@ -1801,7 +1807,7 @@ async function main() {
     // Nessun file: si usano solo le euristiche di prima.
   }
 
-  const finalPlayers = buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById);
+  const finalPlayers = buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById, roleById);
   await writeOutputFiles(finalPlayers);
 
   const doneTotal = activeLeagues.length * (activeSeasons.to - activeSeasons.from + 1);

@@ -26,6 +26,7 @@ on:
       - "wikipedia-check.json"
       - "wikipedia-views.json"
       - "wikipedia-views-langs.json"
+      - "wikipedia-roles.json"
       - "indovina-calciatore.html"
       - "sync-players-data.mjs"
       - "check-data-quality.mjs"

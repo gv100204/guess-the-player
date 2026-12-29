@@ -748,6 +748,20 @@ async function main() {
     assert.deepEqual(a.fameLang, { it: 300, de: 0, fr: 0 });
     assert.ok(!("fameLang" in final.find((p) => p.name === "Mai elaborato")));
   });
+  await test("il ruolo arriva nel gioco solo se è valido, e mai per i portieri (per loro vale isGK)", () => {
+    const players = newPlayersMap();
+    [[1, "Terzino", "Defender"], [2, "Senza Dato", "Attacker"], [3, "Valore Strano", "Attacker"], [4, "Portiere", "Goalkeeper"]].forEach(([id, name, position]) => {
+      mergePlayerEntry(players, {
+        player: { id, name, nationality: "Italy" },
+        statistics: [{ team: { name: "Team Z" }, league: { name: "Serie A", country: "Italy" }, games: { appearences: 100, position }, goals: { total: 5 } }]
+      }, 2020);
+    });
+    const roleOf = (list, name) => list.find((p) => p.name === name).role;
+    const final = buildFinalDataset(players, null, null, null, null, { 1: "DM", 3: "X", 4: "A" });
+    assert.equal(roleOf(final, "Terzino"), "DM");
+    ["Senza Dato", "Valore Strano", "Portiere"].forEach((name) => assert.equal(roleOf(final, name), undefined));
+    assert.ok(buildFinalDataset(players).every((p) => !("role" in p)));
+  });
   await test("le tappe senza nome del club ('Squadra sconosciuta') non compaiono nella carriera finale, salvo se sono l'unica cosa nota", () => {
     const rec = {
       id: 47516, name: "Aleix Garcia Serrano", nationality: "Spain",

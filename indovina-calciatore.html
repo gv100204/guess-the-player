@@ -75,7 +75,13 @@
   .step-list li .yr { flex-shrink: 0; font-family: 'Anton', sans-serif; font-size: 0.8rem; color: var(--green-light); min-width: 78px; }
   .step-list li .info b { display: block; font-size: 0.94rem; }
   .step-list li .info span { font-size: 0.82rem; color: #6E7F73; }
-  .extra-hint { font-size: 0.86rem; margin-top: 10px; color: var(--muted); }
+  .extra-hint { font-size: 0.9rem; font-weight: 700; line-height: 1.5; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(0,0,0,0.07); color: var(--green-light); }
+  .hint-row { display: flex; gap: 8px; margin-top: 14px; }
+  .hint-btn { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 8px 2px; border-radius: 12px; border: 1px solid var(--panel-border); background: transparent; color: var(--fg); font-family: inherit; cursor: pointer; }
+  .hint-btn b { display: block; font-size: 0.78rem; }
+  .hint-btn span { display: block; margin-top: 2px; font-size: 0.72rem; color: var(--gold-bright); }
+  .hint-btn:disabled { cursor: default; border-style: dashed; color: var(--muted); }
+  .hint-btn:disabled span { color: var(--muted); }
   .guess-row { display: flex; gap: 8px; margin-top: 4px; }
   .guess-row input { flex: 1; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--panel-border); background: var(--panel); color: var(--fg); font-size: 16px; font-family: inherit; }
   .guess-row input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
@@ -99,6 +105,41 @@
   .leaderboard-row .name { flex: 1; font-weight: 700; }
   .leaderboard-row .pts { font-weight: 800; }
   .leaderboard-row.winner .name::after { content: " 🏆"; }
+  .free-left { text-align: center; margin: 12px 0 0; font-size: 0.82rem; color: var(--muted); }
+  .pay { text-align: center; padding: 14px 6px 4px; }
+  .pay-title { font-family: 'Anton', 'Inter', sans-serif; font-size: 1.5rem; line-height: 1.2; }
+  .pay p { font-size: 0.92rem; line-height: 1.5; color: var(--muted); margin: 10px 0 0; }
+  .pay ul { list-style: none; margin: 18px auto 4px; padding: 0; display: inline-block; text-align: left; font-size: 0.92rem; font-weight: 600; }
+  .pay li { padding: 5px 0; display: flex; }
+  .pay li::before { content: "✓"; color: var(--gold-bright); font-weight: 800; margin-right: 10px; }
+  .pay-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 22px; margin-top: 8px; }
+  .pay-links .link-btn { padding: 10px 4px; font-size: 0.82rem; }
+  /* iPad e tablet: tutto più grande. I 1000px senza altezza minima servono ai
+     tablet Android, dove la tastiera accorcia la pagina; nessun telefono ci arriva. */
+  @media (min-width: 700px) and (min-height: 500px), (min-width: 1000px) {
+    html { font-size: 120%; }
+    .wrap { max-width: 760px; padding-top: calc(28px + env(safe-area-inset-top, 0px)); }
+    .scoreboard { padding: 22px 26px; }
+    .panel { padding: 24px; margin-top: 18px; }
+    .settings-btn { width: 48px; height: 48px; }
+    .chips { gap: 10px; }
+    .chip { padding: 10px 18px; }
+    .segmented button { padding: 14px 8px; }
+    .player-row button { width: 48px; }
+    .player-row input, .guess-row input { padding: 14px 16px; font-size: 1rem; }
+    .dossier { padding: 22px; }
+    .step-list li .yr { min-width: 104px; }
+    .confirm-box { max-width: 460px; }
+  }
+  /* In orizzontale: carriera a sinistra, risposta e pulsanti a destra. */
+  @media (min-width: 1000px) and (orientation: landscape) {
+    .wrap { max-width: 1080px; }
+    #setupPanel, #filtersPanel, #settingsPanel, #handoffPanel, #leaderboardPanel, #payPanel { max-width: 760px; margin-left: auto; margin-right: auto; }
+    #gamePanel:not([style*="none"]) { display: grid !important; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: repeat(10, auto) 1fr; column-gap: 24px; }
+    #gamePanel > * { grid-column: 2; }
+    #gamePanel > #dossier { grid-column: 1; grid-row: 1 / -1; align-self: start; }
+    #gamePanel > #guessRow { margin-top: 0 !important; }
+  }
 </style>
 </head>
 <body>
@@ -137,12 +178,12 @@
       <button data-include="yes" class="active">Includi</button>
       <button data-include="no">Escludi</button>
     </div>
-    <div id="adFreeBlock" style="display:none;">
-      <div class="field-label" id="adFreeLabel"></div>
-      <p class="hint" id="adFreeHint"></p>
-      <button class="btn" id="adFreeBtn" type="button"></button>
-      <button class="link-btn" id="adFreeRestoreBtn" type="button"></button>
-      <p class="hint" id="adFreeStatus"></p>
+    <div id="unlockBlock" style="display:none;">
+      <div class="field-label" id="unlockLabel"></div>
+      <p class="hint" id="unlockHint"></p>
+      <button class="btn" id="unlockBtn" type="button"></button>
+      <div class="pay-links" id="unlockLinks"><button class="link-btn" id="unlockRestoreBtn" type="button"></button><button class="link-btn" id="unlockCodeBtn" type="button"></button></div>
+      <p class="hint" id="unlockStatus" role="status"></p>
     </div>
     <button class="btn secondary" id="closeSettingsBtn">Chiudi</button>
   </div>
@@ -202,6 +243,7 @@
     </button>
 
     <button class="btn" id="startBtn" disabled></button>
+    <p class="free-left" id="freeLeft" style="display:none;"></p>
   </div>
 
   <div class="panel" id="filtersPanel" style="display:none;">
@@ -239,6 +281,18 @@
     </div>
   </div>
 
+  <div class="panel" id="payPanel" style="display:none;">
+    <div class="pay">
+      <div class="pay-title" id="payTitle"></div>
+      <p id="payText"></p>
+      <ul id="payPerks"></ul>
+      <button class="btn" id="payBuyBtn" type="button"></button>
+      <div class="pay-links"><button class="link-btn" id="payRestoreBtn" type="button"></button><button class="link-btn" id="payCodeBtn" type="button"></button></div>
+      <p class="hint" id="payStatus" role="status"></p>
+      <button class="btn secondary" id="payBackBtn" type="button"></button>
+    </div>
+  </div>
+
   <div class="panel" id="leaderboardPanel" style="display:none;">
     <h2 id="leaderboardTitle"></h2>
     <div id="leaderboardList"></div>
@@ -262,8 +316,12 @@
       <button class="btn" id="guessBtn" style="margin-top:0;"></button>
       <button class="btn secondary" id="nextStepBtn"></button>
     </div>
+    <div class="hint-row" id="hintRow" role="group">
+      <button class="hint-btn" type="button" id="hintRoleBtn"><b></b><span></span></button>
+      <button class="hint-btn" type="button" id="hintNationalityBtn"><b></b><span></span></button>
+      <button class="hint-btn" type="button" id="hintInitialBtn"><b></b><span></span></button>
+    </div>
     <div class="btn-row" id="skipRow">
-      <button class="btn secondary" id="hintBtn"></button>
       <button class="btn secondary" id="skipBtn"></button>
     </div>
 
@@ -321,14 +379,16 @@
   var UI = {
     it: {
       title: "MANY SHIRTS",
-      subCareer: "Leggi la carriera, squadra per squadra. Il ruolo non si dice: si intuisce.",
-      subPalmares: "Leggi il palmares, trofeo dopo trofeo. Il ruolo non si dice: si intuisce.",
+      subCareer: "Leggi la carriera, squadra per squadra, e indovina chi è.",
+      subPalmares: "Leggi il palmares, trofeo dopo trofeo, e indovina chi è.",
       points: "Punti", streak: "Serie", best: "Record",
       settingsTitle: "Impostazioni", language: "Lingua", close: "Chiudi",
       includeIncompleteLabel: "Carriere incomplete",
       includeIncompleteHint: "Alcuni giocatori hanno solo le tappe scoperte finora: il recupero della carriera intera è ancora in corso. Utile solo per testare i dati, non per giocare davvero.",
       includeYes: "Includi", includeNo: "Escludi",
-      adFreeLabel: "Senza pubblicità", adFreeHint: "Acquisto singolo: rimuove tutti gli annunci per sempre.", adFreeBtn: "Rimuovi la pubblicità", adFreeRestore: "Ripristina acquisto", adFreeOwned: "Pubblicità rimossa, grazie!", adFreeError: "Operazione non riuscita, riprova più tardi.",
+      unlockLabel: "Many Shirts senza limiti", unlockHint: "Acquisto singolo: calciatori senza limiti e partite in compagnia, per sempre.", unlockBtn: "Sblocca tutto", unlockRestore: "Ripristina acquisto", unlockCode: "Ho un codice", unlockOwned: "Tutto sbloccato, grazie!", unlockError: "Operazione non riuscita, riprova più tardi.", unlockNotFound: "Nessun acquisto trovato su questo account.",
+      paySoloTitle: "Hai finito la prova gratis", paySoloText: "Hai usato i tuoi %d calciatori gratis. Sblocca il gioco per continuare a indovinare.", payMultiTitle: "Vi è piaciuta la sfida?", payMultiText: "La partita di prova in compagnia è già stata giocata. Sblocca il gioco per rifarla quando vuoi.",
+      payPerks: ["Calciatori senza limiti", "Partite a turni e tutti insieme", "Si paga una volta sola, niente abbonamento"], payBack: "Torna al menu", freeNone: "Calciatori gratis finiti", freeOne: "Prova gratis: ancora 1 calciatore", freeMany: "Prova gratis: ancora %d calciatori", freeMatch: "Una partita in compagnia è gratis, di prova", freeMatchUsed: "Partita di prova già giocata: serve lo sblocco", goUnlimited: "Continua senza limiti",
       showTrophyYearsLabel: "Anni nel palmares",
       showTrophyYearsHint: "Mostra l'anno o l'edizione di ogni trofeo vinto. Disattiva per una sfida più difficile, senza quell'indizio.",
       showYes: "Mostra", showNo: "Nascondi",
@@ -368,7 +428,10 @@
       stageOne: "tappa", stageMany: "tappe", clueOne: "indizio", clueMany: "indizi", outOf: "su",
       guessPlaceholder: "Scrivi il nome del calciatore...",
       guess: "Indovina", nextStage: "Prossima tappa", nextClue: "Prossimo indizio",
-      hintBtn: "Indizio: nazionalità (−20)", hintUsed: "Indizio usato",
+      hintsLabel: "Indizi", hintRole: "Ruolo", hintNationality: "Nazionalità", hintInitial: "Iniziale", hintUsed: "usato",
+      hintAfter: function(n){ return n === 1 ? "tra 1 errore" : "tra " + n + " errori"; },
+      roleLine: function(x){ return "Ruolo: " + x; }, roleNames: { G: "portiere", D: "difensore", M: "centrocampista", A: "attaccante" }, roleOr: " o ",
+      surnameLine: function(x){ return "Il cognome inizia per " + x; }, knownAsLine: function(x){ return "Il nome con cui è conosciuto inizia per " + x; },
       skipReveal: "Salta / Rivela", nextPlayer: "Prossimo giocatore", nextRound: "Prossimo round",
       whoAnswers: "Chi vuole rispondere?", confirmAnswer: "Conferma risposta", nobodyGot: "Nessuno indovina",
       correctFeedback: function(name, pts){ return "Esatto! Era " + name + ". +" + pts + " punti."; },
@@ -392,14 +455,16 @@
     },
     en: {
       title: "MANY SHIRTS",
-      subCareer: "Read the career, club by club. The role is never named — you have to guess it.",
-      subPalmares: "Read the honours, one line at a time. The role is never named — you have to guess it.",
+      subCareer: "Read the career, club by club, and guess who it is.",
+      subPalmares: "Read the honours, one line at a time, and guess who it is.",
       points: "Points", streak: "Streak", best: "Best",
       settingsTitle: "Settings", language: "Language", close: "Close",
       includeIncompleteLabel: "Incomplete careers",
       includeIncompleteHint: "Some players only have the stages discovered so far: their full career recovery is still in progress. Useful for testing the data only, not for real play.",
       includeYes: "Include", includeNo: "Exclude",
-      adFreeLabel: "Ad-free", adFreeHint: "One-time purchase: removes all ads for good.", adFreeBtn: "Remove ads", adFreeRestore: "Restore purchase", adFreeOwned: "Ads removed, thank you!", adFreeError: "Something went wrong, please try again later.",
+      unlockLabel: "Unlimited Many Shirts", unlockHint: "One-time purchase: unlimited players and group matches, forever.", unlockBtn: "Unlock everything", unlockRestore: "Restore purchase", unlockCode: "I have a code", unlockOwned: "Everything unlocked, thank you!", unlockError: "Something went wrong, please try again later.", unlockNotFound: "No purchase found on this account.",
+      paySoloTitle: "Your free trial is over", paySoloText: "You've used your %d free players. Unlock the game to keep guessing.", payMultiTitle: "Enjoyed the match?", payMultiText: "Your free group match has already been played. Unlock the game to play as many as you like.",
+      payPerks: ["Unlimited players", "Turn-based and all-together matches", "Pay once, no subscription"], payBack: "Back to menu", freeNone: "No free players left", freeOne: "Free trial: 1 player left", freeMany: "Free trial: %d players left", freeMatch: "Your first group match is free", freeMatchUsed: "Free group match already played: unlock to play more", goUnlimited: "Keep playing without limits",
       showTrophyYearsLabel: "Years in honours",
       showTrophyYearsHint: "Show the year or edition of each trophy won. Turn off for a harder challenge, without that clue.",
       showYes: "Show", showNo: "Hide",
@@ -439,7 +504,10 @@
       stageOne: "stage", stageMany: "stages", clueOne: "clue", clueMany: "clues", outOf: "of",
       guessPlaceholder: "Type the player's name...",
       guess: "Guess", nextStage: "Next stage", nextClue: "Next clue",
-      hintBtn: "Hint: nationality (−20)", hintUsed: "Hint used",
+      hintsLabel: "Hints", hintRole: "Position", hintNationality: "Nationality", hintInitial: "Initial", hintUsed: "used",
+      hintAfter: function(n){ return n === 1 ? "after 1 more miss" : "after " + n + " misses"; },
+      roleLine: function(x){ return "Position: " + x; }, roleNames: { G: "goalkeeper", D: "defender", M: "midfielder", A: "forward" }, roleOr: " or ",
+      surnameLine: function(x){ return "The surname starts with " + x; }, knownAsLine: function(x){ return "The name they are known by starts with " + x; },
       skipReveal: "Skip / Reveal", nextPlayer: "Next player", nextRound: "Next round",
       whoAnswers: "Who wants to answer?", confirmAnswer: "Confirm answer", nobodyGot: "Nobody got it",
       correctFeedback: function(name, pts){ return "Correct! It was " + name + ". +" + pts + " points."; },
@@ -463,14 +531,16 @@
     },
     fr: {
       title: "MANY SHIRTS",
-      subCareer: "Lis la carrière, club après club. Le poste ne se dit pas : on le devine.",
-      subPalmares: "Lis le palmarès, trophée après trophée. Le poste ne se dit pas : on le devine.",
+      subCareer: "Lis la carrière, club après club, et devine qui c'est.",
+      subPalmares: "Lis le palmarès, trophée après trophée, et devine qui c'est.",
       points: "Points", streak: "Série", best: "Record",
       settingsTitle: "Réglages", language: "Langue", close: "Fermer",
       includeIncompleteLabel: "Carrières incomplètes",
       includeIncompleteHint: "Certains joueurs n'ont que les étapes découvertes jusqu'ici : la récupération de la carrière complète est encore en cours. Utile seulement pour tester les données, pas pour jouer vraiment.",
       includeYes: "Inclure", includeNo: "Exclure",
-      adFreeLabel: "Sans publicité", adFreeHint: "Achat unique : supprime toutes les publicités pour toujours.", adFreeBtn: "Supprimer la publicité", adFreeRestore: "Restaurer l'achat", adFreeOwned: "Publicité supprimée, merci !", adFreeError: "Opération échouée, réessaie plus tard.",
+      unlockLabel: "Many Shirts sans limites", unlockHint: "Achat unique : joueurs illimités et parties à plusieurs, pour toujours.", unlockBtn: "Tout débloquer", unlockRestore: "Restaurer l'achat", unlockCode: "J'ai un code", unlockOwned: "Tout est débloqué, merci !", unlockError: "Opération échouée, réessaie plus tard.", unlockNotFound: "Aucun achat trouvé sur ce compte.",
+      paySoloTitle: "Ton essai gratuit est terminé", paySoloText: "Tu as utilisé tes %d joueurs gratuits. Débloque le jeu pour continuer à deviner.", payMultiTitle: "La partie vous a plu ?", payMultiText: "La partie d'essai à plusieurs a déjà été jouée. Débloque le jeu pour en refaire quand tu veux.",
+      payPerks: ["Joueurs illimités", "Parties à tour de rôle et tous ensemble", "Un seul paiement, sans abonnement"], payBack: "Retour au menu", freeNone: "Plus de joueurs gratuits", freeOne: "Essai gratuit : encore 1 joueur", freeMany: "Essai gratuit : encore %d joueurs", freeMatch: "La première partie à plusieurs est gratuite", freeMatchUsed: "Partie d'essai déjà jouée : débloque le jeu", goUnlimited: "Continuer sans limites",
       showTrophyYearsLabel: "Années dans le palmarès",
       showTrophyYearsHint: "Affiche l'année ou l'édition de chaque trophée gagné. Désactive pour un défi plus difficile, sans cet indice.",
       showYes: "Afficher", showNo: "Masquer",
@@ -510,7 +580,10 @@
       stageOne: "étape", stageMany: "étapes", clueOne: "indice", clueMany: "indices", outOf: "sur",
       guessPlaceholder: "Écris le nom du footballeur...",
       guess: "Deviner", nextStage: "Étape suivante", nextClue: "Indice suivant",
-      hintBtn: "Indice : nationalité (−20)", hintUsed: "Indice utilisé",
+      hintsLabel: "Indices", hintRole: "Poste", hintNationality: "Nationalité", hintInitial: "Initiale", hintUsed: "utilisé",
+      hintAfter: function(n){ return n === 1 ? "dans 1 erreur" : "dans " + n + " erreurs"; },
+      roleLine: function(x){ return "Poste : " + x; }, roleNames: { G: "gardien", D: "défenseur", M: "milieu", A: "attaquant" }, roleOr: " ou ",
+      surnameLine: function(x){ return "Le nom de famille commence par " + x; }, knownAsLine: function(x){ return "Le nom sous lequel il est connu commence par " + x; },
       skipReveal: "Passer / Révéler", nextPlayer: "Joueur suivant", nextRound: "Manche suivante",
       whoAnswers: "Qui veut répondre ?", confirmAnswer: "Confirmer la réponse", nobodyGot: "Personne ne devine",
       correctFeedback: function(name, pts){ return "Exact ! C'était " + name + ". +" + pts + " points."; },
@@ -534,14 +607,16 @@
     },
     es: {
       title: "MANY SHIRTS",
-      subCareer: "Lee la carrera, equipo por equipo. La posición no se dice: se intuye.",
-      subPalmares: "Lee el palmarés, trofeo tras trofeo. La posición no se dice: se intuye.",
+      subCareer: "Lee la carrera, equipo por equipo, y adivina quién es.",
+      subPalmares: "Lee el palmarés, trofeo tras trofeo, y adivina quién es.",
       points: "Puntos", streak: "Racha", best: "Récord",
       settingsTitle: "Ajustes", language: "Idioma", close: "Cerrar",
       includeIncompleteLabel: "Carreras incompletas",
       includeIncompleteHint: "Algunos jugadores solo tienen las etapas descubiertas hasta ahora: la recuperación de la carrera completa sigue en curso. Útil solo para probar los datos, no para jugar de verdad.",
       includeYes: "Incluir", includeNo: "Excluir",
-      adFreeLabel: "Sin publicidad", adFreeHint: "Compra única: elimina todos los anuncios para siempre.", adFreeBtn: "Quitar la publicidad", adFreeRestore: "Restaurar compra", adFreeOwned: "¡Publicidad eliminada, gracias!", adFreeError: "No se pudo completar, inténtalo más tarde.",
+      unlockLabel: "Many Shirts sin límites", unlockHint: "Compra única: futbolistas ilimitados y partidas en grupo, para siempre.", unlockBtn: "Desbloquear todo", unlockRestore: "Restaurar compra", unlockCode: "Tengo un código", unlockOwned: "¡Todo desbloqueado, gracias!", unlockError: "No se pudo completar, inténtalo más tarde.", unlockNotFound: "No se encontró ninguna compra en esta cuenta.",
+      paySoloTitle: "Tu prueba gratis ha terminado", paySoloText: "Has usado tus %d futbolistas gratis. Desbloquea el juego para seguir adivinando.", payMultiTitle: "¿Os ha gustado la partida?", payMultiText: "La partida de prueba en grupo ya se ha jugado. Desbloquea el juego para repetir cuando quieras.",
+      payPerks: ["Futbolistas ilimitados", "Partidas por turnos y todos juntos", "Un solo pago, sin suscripción"], payBack: "Volver al menú", freeNone: "No quedan futbolistas gratis", freeOne: "Prueba gratis: queda 1 futbolista", freeMany: "Prueba gratis: quedan %d futbolistas", freeMatch: "La primera partida en grupo es gratis", freeMatchUsed: "Partida de prueba ya jugada: desbloquea el juego", goUnlimited: "Seguir sin límites",
       showTrophyYearsLabel: "Años en el palmarés",
       showTrophyYearsHint: "Muestra el año o la edición de cada trofeo ganado. Desactívalo para un reto más difícil, sin esa pista.",
       showYes: "Mostrar", showNo: "Ocultar",
@@ -581,7 +656,10 @@
       stageOne: "etapa", stageMany: "etapas", clueOne: "pista", clueMany: "pistas", outOf: "de",
       guessPlaceholder: "Escribe el nombre del futbolista...",
       guess: "Adivinar", nextStage: "Siguiente etapa", nextClue: "Siguiente pista",
-      hintBtn: "Pista: nacionalidad (−20)", hintUsed: "Pista usada",
+      hintsLabel: "Pistas", hintRole: "Posición", hintNationality: "Nacionalidad", hintInitial: "Inicial", hintUsed: "usada",
+      hintAfter: function(n){ return n === 1 ? "tras 1 fallo más" : "tras " + n + " fallos"; },
+      roleLine: function(x){ return "Posición: " + x; }, roleNames: { G: "portero", D: "defensa", M: "centrocampista", A: "delantero" }, roleOr: " o ",
+      surnameLine: function(x){ return "El apellido empieza por " + x; }, knownAsLine: function(x){ return "El nombre por el que se le conoce empieza por " + x; },
       skipReveal: "Saltar / Revelar", nextPlayer: "Siguiente jugador", nextRound: "Siguiente ronda",
       whoAnswers: "¿Quién quiere responder?", confirmAnswer: "Confirmar respuesta", nobodyGot: "Nadie acierta",
       correctFeedback: function(name, pts){ return "¡Exacto! Era " + name + ". +" + pts + " puntos."; },
@@ -605,14 +683,16 @@
     },
     de: {
       title: "MANY SHIRTS",
-      subCareer: "Lies die Karriere, Verein für Verein. Die Position wird nicht gesagt: man errät sie.",
-      subPalmares: "Lies die Titelliste, Trophäe für Trophäe. Die Position wird nicht gesagt: man errät sie.",
+      subCareer: "Lies die Karriere, Verein für Verein, und errate, wer es ist.",
+      subPalmares: "Lies die Titelliste, Trophäe für Trophäe, und errate, wer es ist.",
       points: "Punkte", streak: "Serie", best: "Rekord",
       settingsTitle: "Einstellungen", language: "Sprache", close: "Schließen",
       includeIncompleteLabel: "Unvollständige Karrieren",
       includeIncompleteHint: "Manche Spieler haben nur die bisher erfassten Stationen: die vollständige Karriere wird noch nachgetragen. Nur zum Testen der Daten nützlich, nicht zum richtigen Spielen.",
       includeYes: "Einschließen", includeNo: "Ausschließen",
-      adFreeLabel: "Ohne Werbung", adFreeHint: "Einmalkauf: entfernt alle Anzeigen dauerhaft.", adFreeBtn: "Werbung entfernen", adFreeRestore: "Kauf wiederherstellen", adFreeOwned: "Werbung entfernt, danke!", adFreeError: "Das hat nicht geklappt, versuche es später erneut.",
+      unlockLabel: "Many Shirts ohne Limit", unlockHint: "Einmalkauf: unbegrenzt Spieler und Partien in der Gruppe, für immer.", unlockBtn: "Alles freischalten", unlockRestore: "Kauf wiederherstellen", unlockCode: "Ich habe einen Code", unlockOwned: "Alles freigeschaltet, danke!", unlockError: "Das hat nicht geklappt, versuche es später erneut.", unlockNotFound: "Kein Kauf in diesem Konto gefunden.",
+      paySoloTitle: "Deine Gratis-Probe ist zu Ende", paySoloText: "Du hast deine %d Gratis-Spieler verbraucht. Schalte das Spiel frei, um weiterzuraten.", payMultiTitle: "Hat euch die Partie gefallen?", payMultiText: "Die Probepartie in der Gruppe wurde schon gespielt. Schalte das Spiel frei, um beliebig oft zu spielen.",
+      payPerks: ["Unbegrenzt Spieler", "Partien reihum und alle zusammen", "Einmal zahlen, kein Abo"], payBack: "Zurück zum Menü", freeNone: "Keine Gratis-Spieler mehr", freeOne: "Gratis-Probe: noch 1 Spieler", freeMany: "Gratis-Probe: noch %d Spieler", freeMatch: "Die erste Partie in der Gruppe ist gratis", freeMatchUsed: "Probepartie schon gespielt: Spiel freischalten", goUnlimited: "Ohne Limit weiterspielen",
       showTrophyYearsLabel: "Jahre in der Titelliste",
       showTrophyYearsHint: "Zeigt das Jahr oder die Austragung jedes gewonnenen Titels. Deaktivieren für eine schwierigere Herausforderung, ohne diesen Hinweis.",
       showYes: "Anzeigen", showNo: "Ausblenden",
@@ -652,7 +732,10 @@
       stageOne: "Station", stageMany: "Stationen", clueOne: "Hinweis", clueMany: "Hinweise", outOf: "von",
       guessPlaceholder: "Schreib den Namen des Fußballers...",
       guess: "Raten", nextStage: "Nächste Station", nextClue: "Nächster Hinweis",
-      hintBtn: "Hinweis: Nationalität (−20)", hintUsed: "Hinweis verwendet",
+      hintsLabel: "Hinweise", hintRole: "Position", hintNationality: "Nationalität", hintInitial: "Initiale", hintUsed: "benutzt",
+      hintAfter: function(n){ return n === 1 ? "nach 1 Fehler" : "nach " + n + " Fehlern"; },
+      roleLine: function(x){ return "Position: " + x; }, roleNames: { G: "Torwart", D: "Abwehrspieler", M: "Mittelfeldspieler", A: "Stürmer" }, roleOr: " oder ",
+      surnameLine: function(x){ return "Der Nachname beginnt mit " + x; }, knownAsLine: function(x){ return "Der Name, unter dem er bekannt ist, beginnt mit " + x; },
       skipReveal: "Überspringen / Aufdecken", nextPlayer: "Nächster Spieler", nextRound: "Nächste Runde",
       whoAnswers: "Wer möchte antworten?", confirmAnswer: "Antwort bestätigen", nobodyGot: "Niemand errät es",
       correctFeedback: function(name, pts){ return "Richtig! Es war " + name + ". +" + pts + " Punkte."; },
@@ -676,14 +759,16 @@
     },
     pt: {
       title: "MANY SHIRTS",
-      subCareer: "Lê a carreira, clube a clube. A posição não se diz: adivinha-se.",
-      subPalmares: "Lê o palmarés, troféu após troféu. A posição não se diz: adivinha-se.",
+      subCareer: "Lê a carreira, clube a clube, e adivinha quem é.",
+      subPalmares: "Lê o palmarés, troféu após troféu, e adivinha quem é.",
       points: "Pontos", streak: "Sequência", best: "Recorde",
       settingsTitle: "Definições", language: "Idioma", close: "Fechar",
       includeIncompleteLabel: "Carreiras incompletas",
       includeIncompleteHint: "Alguns jogadores têm apenas as etapas descobertas até agora: a recuperação da carreira completa ainda está em curso. Útil só para testar os dados, não para jogar a sério.",
       includeYes: "Incluir", includeNo: "Excluir",
-      adFreeLabel: "Sem publicidade", adFreeHint: "Compra única: remove todos os anúncios para sempre.", adFreeBtn: "Remover a publicidade", adFreeRestore: "Restaurar compra", adFreeOwned: "Publicidade removida, obrigado!", adFreeError: "Não foi possível concluir, tenta mais tarde.",
+      unlockLabel: "Many Shirts sem limites", unlockHint: "Compra única: jogadores ilimitados e partidas em grupo, para sempre.", unlockBtn: "Desbloquear tudo", unlockRestore: "Restaurar compra", unlockCode: "Tenho um código", unlockOwned: "Tudo desbloqueado, obrigado!", unlockError: "Não foi possível concluir, tenta mais tarde.", unlockNotFound: "Nenhuma compra encontrada nesta conta.",
+      paySoloTitle: "O teu teste grátis acabou", paySoloText: "Usaste os teus %d jogadores grátis. Desbloqueia o jogo para continuares a adivinhar.", payMultiTitle: "Gostaram da partida?", payMultiText: "A partida de teste em grupo já foi jogada. Desbloqueia o jogo para repetir quando quiseres.",
+      payPerks: ["Jogadores ilimitados", "Partidas por turnos e todos juntos", "Paga-se uma vez, sem assinatura"], payBack: "Voltar ao menu", freeNone: "Acabaram os jogadores grátis", freeOne: "Teste grátis: falta 1 jogador", freeMany: "Teste grátis: faltam %d jogadores", freeMatch: "A primeira partida em grupo é grátis", freeMatchUsed: "Partida de teste já jogada: desbloqueia o jogo", goUnlimited: "Continuar sem limites",
       showTrophyYearsLabel: "Anos no palmarés",
       showTrophyYearsHint: "Mostra o ano ou a edição de cada troféu vencido. Desativa para um desafio mais difícil, sem essa pista.",
       showYes: "Mostrar", showNo: "Ocultar",
@@ -723,7 +808,10 @@
       stageOne: "etapa", stageMany: "etapas", clueOne: "pista", clueMany: "pistas", outOf: "de",
       guessPlaceholder: "Escreve o nome do futebolista...",
       guess: "Adivinhar", nextStage: "Etapa seguinte", nextClue: "Pista seguinte",
-      hintBtn: "Pista: nacionalidade (−20)", hintUsed: "Pista usada",
+      hintsLabel: "Pistas", hintRole: "Posição", hintNationality: "Nacionalidade", hintInitial: "Inicial", hintUsed: "usada",
+      hintAfter: function(n){ return n === 1 ? "após mais 1 erro" : "após " + n + " erros"; },
+      roleLine: function(x){ return "Posição: " + x; }, roleNames: { G: "guarda-redes", D: "defesa", M: "médio", A: "avançado" }, roleOr: " ou ",
+      surnameLine: function(x){ return "O apelido começa por " + x; }, knownAsLine: function(x){ return "O nome por que é conhecido começa por " + x; },
       skipReveal: "Saltar / Revelar", nextPlayer: "Jogador seguinte", nextRound: "Ronda seguinte",
       whoAnswers: "Quem quer responder?", confirmAnswer: "Confirmar resposta", nobodyGot: "Ninguém adivinha",
       correctFeedback: function(name, pts){ return "Certo! Era " + name + ". +" + pts + " pontos."; },
@@ -1008,7 +1096,7 @@
 
   // ---- settings state ----
   var lang = "it";
-  var IS_APP = !!window.MANYSHIRTS_APP; // true solo dentro l'app (iOS/Android): niente opzioni di test, con pubblicita'
+  var IS_APP = !!window.MANYSHIRTS_APP; // true solo dentro l'app (iOS/Android): niente opzioni di test, con prova gratis e sblocco
   var includeIncomplete = true; // di test: include anche i giocatori con carriera non ancora arricchita del tutto
   var showTrophyYears = true; // mostra l'anno/edizione di ogni trofeo nel palmares - disattivabile per una sfida piu' difficile
   var contentMode = "career";
@@ -1038,7 +1126,7 @@
   var seenPlayers = safeGet(SEEN_KEY);
   if (!Array.isArray(seenPlayers)) seenPlayers = [];
 
-  var state = { pool: [], current: null, currentSteps: [], stepsShown: 0, score: 0, streak: 0, best: 0, wrongGuesses: 0, hintUsed: false, resolved: false };
+  var state = { pool: [], current: null, currentSteps: [], stepsShown: 0, score: 0, streak: 0, best: 0, wrongGuesses: 0, hints: {}, resolved: false };
 
   function safeGet(key){ try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : null; } catch(e){ return null; } }
   function safeSet(key, val){ try { localStorage.setItem(key, JSON.stringify(val)); } catch(e){} }
@@ -1055,54 +1143,71 @@
 
   function t(key){ return UI[lang][key]; }
 
-  // ---- pubblicita' e acquisto "senza pubblicita'" (solo nell'app) ----
-  // Il gioco non conosce i plugin di AdMob e degli acquisti: dentro l'app un
-  // file a parte (ads-adapter.js) definisce window.MANYSHIRTS_ADS con
-  //   init(), showBanner(), hideBanner(), showInterstitial(),
-  //   isAdFreeOwned(), buyAdFree(), restore()
-  // (le ultime tre ritornano una Promise<boolean>). Senza quel file, o nella
-  // versione web, non compare nessun annuncio e nessun pulsante di acquisto.
-  var AD_EVERY_N_ROUNDS = 4;
-  var Monet = (function(){
-    var adapter = window.MANYSHIRTS_ADS || null;
-    var adFree = IS_APP && safeGet("manyshirts_adfree") === true;
-    var rounds = 0, pending = false;
-    function available(){ return IS_APP && !!adapter; }
-    function active(){ return available() && !adFree; }
+  // ---- prova gratis e sblocco (solo nell'app) ----
+  // Il gioco non conosce gli store: dentro l'app un file a parte definisce
+  // window.MANYSHIRTS_STORE. Ogni funzione può ritornare una Promise:
+  //   isOwned()       true/false; null se non si riesce a sapere (es. senza rete)
+  //   buy()           true se comprato, null se annullato dall'utente
+  //   restore()       true se l'acquisto è stato ritrovato
+  //   redeem()        apre il riscatto dei codici; true se ha sbloccato
+  //   getPrice()      prezzo già scritto nella valuta dell'utente
+  //   loadTrial() / saveTrial(testo)   conteggio in una memoria che resta anche
+  //                   se si disinstalla (Portachiavi su iOS, Block Store su Android)
+  // Senza quel file, e nella versione web, non c'è nessun limite: così non può
+  // uscire un'app bloccata che non si può sbloccare.
+  var FREE_PLAYERS = 10; // calciatori gratis in tutto, una volta sola: il numero si cambia solo qui
+  var UNLOCK_PRICE = "3,99 €"; // solo finché lo store non dà il suo prezzo
+  var Access = (function(){
+    var store = (IS_APP && window.MANYSHIRTS_STORE) || null;
+    var owned = !!store && safeGet("manyshirts_unlocked") === true;
+    var price = UNLOCK_PRICE;
+    var trial = clean(safeGet("manyshirts_trial"));
+    // n = calciatori già visti, match = partita di prova in compagnia già usata.
+    function clean(v){ v = v || {}; return { n: v.n > 0 ? Math.floor(v.n) : 0, match: v.match === true }; }
     function run(name, arg){
       try {
-        if (!adapter || typeof adapter[name] !== "function") return Promise.resolve(null);
-        return Promise.resolve(adapter[name](arg)).catch(function(){ return null; });
+        if (!store || typeof store[name] !== "function") return Promise.resolve(null);
+        return Promise.resolve(store[name](arg)).catch(function(){ return null; });
       } catch(e){ return Promise.resolve(null); }
     }
-    function markAdFree(){
-      adFree = true;
-      safeSet("manyshirts_adfree", true);
-      run("hideBanner");
-      refreshAdFreeUi();
+    function save(){ safeSet("manyshirts_trial", trial); run("saveTrial", JSON.stringify(trial)); }
+    function setOwned(v){
+      if (owned === v) return;
+      owned = v;
+      safeSet("manyshirts_unlocked", v);
+      refreshAccessUi();
     }
+    function left(){ return Math.max(0, FREE_PLAYERS - trial.n); }
+    function check(){ return run("isOwned").then(function(v){ if (v === true || v === false) setOwned(v); }); }
     return {
-      available: available,
-      isAdFree: function(){ return adFree; },
+      limited: function(){ return !!store && !owned; },
+      available: function(){ return !!store; },
+      owned: function(){ return owned; },
+      price: function(){ return price; },
+      left: left,
+      matchUsed: function(){ return trial.match; },
+      countPlayer: function(){ if (!store || owned) return; trial.n += 1; save(); },
+      countMatch: function(){ if (!store || owned || trial.match) return; trial.match = true; save(); },
       init: function(){
-        if (!available()) return;
-        run("init").then(function(){ return run("isAdFreeOwned"); }).then(function(owned){
-          if (owned === true) markAdFree();
-          else if (active()) run("showBanner");
-          refreshAdFreeUi();
+        if (!store) return;
+        run("loadTrial").then(function(text){
+          // Vale il conteggio più alto tra quello dell'app e quello sopravvissuto.
+          var kept; try { kept = clean(JSON.parse(text)); } catch(e){ kept = clean(null); }
+          trial = { n: Math.max(trial.n, kept.n), match: trial.match || kept.match };
+          save();
+          refreshAccessUi();
         });
+        run("getPrice").then(function(p){ if (p){ price = String(p); refreshAccessUi(); } });
+        check();
+        // Codice riscattato o acquisto fatto dallo store mentre l'app era aperta.
+        document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "visible"){ check(); refreshAccessUi(); } });
       },
-      roundEnded: function(){
-        if (!active()) return;
-        rounds += 1;
-        if (rounds % AD_EVERY_N_ROUNDS === 0) pending = true;
-      },
-      beforeRound: function(){
-        if (active() && pending){ pending = false; run("showInterstitial"); }
-      },
-      buy: function(){ return run("buyAdFree").then(function(ok){ if (ok === true) markAdFree(); return ok === true; }); },
-      restore: function(){ return run("restore").then(function(ok){ if (ok === true) markAdFree(); return ok === true; }); }
+      // Ritornano true (sbloccato), false (non riuscito) o null (annullato).
+      buy: function(){ return ask("buy"); },
+      restore: function(){ return ask("restore"); },
+      redeem: function(){ return ask("redeem"); }
     };
+    function ask(name){ return run(name).then(function(ok){ if (ok === true) setOwned(true); return ok; }); }
   })();
 
   // ---- DOM refs ----
@@ -1122,12 +1227,13 @@
    "setupPanel","handoffPanel","passPhoneLabel","handoffName","handoffRounds","handoffReadyBtn",
    "leaderboardPanel","leaderboardTitle","leaderboardList","newMatchBtn",
    "gamePanel","dossierTag","stepList","stepCount","extraHintText",
-   "guessRow","guessBtnRow","skipRow","guessInput","guessBtn","nextStepBtn","hintBtn","skipBtn",
+   "guessRow","guessBtnRow","hintRow","hintRoleBtn","hintNationalityBtn","hintInitialBtn","skipRow","guessInput","guessBtn","nextStepBtn","skipBtn",
    "partyControls","partyWhoLabel","partyPickerChips","partyGuessRow","partyGuessInput","partyGuessBtn","partySkipBtn",
    "newRoundBtn","feedback","soloStats","turnBanner","scoreStrip","sbScore","sbStreak","sbBest","footerNote","dataSourceLabel",
    "reportBtn","reportPanel","reportPlayerLabel","reportText","reportSendBtn","reportCancelBtn","reportStatus",
    "confirmBack","confirmText","confirmStayBtn","confirmLeaveBtn",
-   "adFreeBlock","adFreeLabel","adFreeHint","adFreeBtn","adFreeRestoreBtn","adFreeStatus"
+   "unlockBlock","unlockLabel","unlockHint","unlockBtn","unlockLinks","unlockRestoreBtn","unlockCodeBtn","unlockStatus","freeLeft",
+   "payPanel","payTitle","payText","payPerks","payBuyBtn","payRestoreBtn","payCodeBtn","payStatus","payBackBtn"
   ].forEach(function(id){ el[id] = document.getElementById(id); });
 
   // ---- helpers ----
@@ -1223,18 +1329,64 @@
     return Array.prototype.map.call(el.playerInputs.querySelectorAll("input"), function(inp){ return inp.value; });
   }
 
-  function refreshAdFreeUi(){
-    var show = Monet.available();
-    el.adFreeBlock.style.display = show ? "block" : "none";
-    if (!show) return;
-    el.adFreeLabel.textContent = t("adFreeLabel");
-    el.adFreeHint.textContent = t("adFreeHint");
-    el.adFreeBtn.textContent = t("adFreeBtn");
-    el.adFreeRestoreBtn.textContent = t("adFreeRestore");
-    var owned = Monet.isAdFree();
-    el.adFreeBtn.style.display = owned ? "none" : "block";
-    el.adFreeRestoreBtn.style.display = owned ? "none" : "inline-block";
-    el.adFreeStatus.textContent = owned ? t("adFreeOwned") : "";
+  function fill(text){ return String(text).replace(/%d/g, FREE_PLAYERS); }
+  // Tutto ciò che dipende da prova gratis e sblocco si ridisegna qui.
+  function refreshAccessUi(){
+    var limited = Access.limited(), buyText = t("unlockBtn") + " · " + Access.price();
+    el.unlockBlock.style.display = Access.available() ? "block" : "none";
+    el.unlockLabel.textContent = t("unlockLabel");
+    el.unlockHint.textContent = limited ? t("unlockHint") : t("unlockOwned");
+    el.unlockBtn.style.display = limited ? "" : "none";
+    el.unlockLinks.style.display = limited ? "" : "none";
+    el.unlockBtn.textContent = el.payBuyBtn.textContent = buyText;
+    el.unlockRestoreBtn.textContent = el.payRestoreBtn.textContent = t("unlockRestore");
+    el.unlockCodeBtn.textContent = el.payCodeBtn.textContent = t("unlockCode");
+    el.payBackBtn.textContent = t("payBack");
+
+    var n = Access.left();
+    el.freeLeft.style.display = limited ? "block" : "none";
+    el.freeLeft.textContent = matchType !== "solo" ? t(Access.matchUsed() ? "freeMatchUsed" : "freeMatch")
+      : n === 0 ? t("freeNone") : n === 1 ? t("freeOne") : t("freeMany").replace("%d", n);
+
+    if (el.payPanel.style.display !== "none"){
+      if (!limited){ closePay(); return; }
+      var solo = payReason === "solo";
+      el.payTitle.textContent = t(solo ? "paySoloTitle" : "payMultiTitle");
+      el.payText.textContent = fill(t(solo ? "paySoloText" : "payMultiText"));
+      el.payPerks.innerHTML = "";
+      t("payPerks").forEach(function(x){ var li = document.createElement("li"); li.textContent = x; el.payPerks.appendChild(li); });
+    }
+  }
+  var payReason = "solo", payNext = null;
+  // next = che cosa fare appena sbloccato, così si riprende da dove si era.
+  function openPay(reason, next){
+    payReason = reason; payNext = next;
+    el.payStatus.textContent = "";
+    updateScoreboard(); // toglie i punteggi della partita di prima
+    showPanel("pay");
+    refreshAccessUi();
+    window.scrollTo(0, 0);
+  }
+  function closePay(){
+    var next = payNext; payNext = null;
+    if (next) next(); else leaveMatch();
+  }
+  // Ritorna true se si può giocare; altrimenti mostra la schermata di sblocco.
+  function allowed(next){
+    if (!Access.limited()) return true;
+    if (matchType === "solo" ? Access.left() > 0 : !Access.matchUsed()) return true;
+    openPay(matchType === "solo" ? "solo" : "multi", next);
+    return false;
+  }
+  function bindStoreButton(btn, action, status, failText){
+    btn.addEventListener("click", function(){
+      status.textContent = "";
+      btn.disabled = true;
+      Access[action]().then(function(ok){
+        btn.disabled = false;
+        if (ok === false) status.textContent = t(failText);
+      });
+    });
   }
 
   function applyStaticLabels(){
@@ -1311,7 +1463,7 @@
     el.partySkipBtn.textContent = t("nobodyGot");
 
     el.footerNote.textContent = t("footer");
-    refreshAdFreeUi();
+    refreshAccessUi();
     if (IS_APP){
       el.includeIncompleteLabel.style.display = "none";
       el.includeIncompleteHint.style.display = "none";
@@ -1531,6 +1683,7 @@
   el.nextStepBtnText = function(){ el.nextStepBtn.textContent = contentMode === "career" ? t("nextStage") : t("nextClue"); };
 
   function updateMultiSetupCopy(){
+    refreshAccessUi();
     if (matchType === "solo"){
       el.multiSetup.style.display = "none";
       return;
@@ -1964,6 +2117,8 @@
     el.handoffPanel.style.display = which === "handoff" ? "block" : "none";
     el.leaderboardPanel.style.display = which === "leaderboard" ? "block" : "none";
     el.gamePanel.style.display = which === "game" ? "block" : "none";
+    el.payPanel.style.display = which === "pay" ? "block" : "none";
+    if (which === "setup") refreshAccessUi();
     el.backBtn.style.display = which === "setup" ? "none" : "block";
   }
 
@@ -2006,6 +2161,7 @@
     el.guessBtnRow.style.display = (isParty && revealMode !== "step") ? "none" : "flex";
     el.guessBtn.style.display = isParty ? "none" : "";
     el.skipRow.style.display = isParty ? "none" : "flex";
+    el.hintRow.style.display = isParty ? "none" : "flex";
     el.partyControls.style.display = isParty ? "block" : "none";
     if (isParty){
       partyActiveResponder = -1;
@@ -2024,17 +2180,16 @@
   }
 
   function startRound(){
-    Monet.beforeRound();
+    // Le partite in compagnia si controllano all'inizio, non a ogni round.
+    if (matchType === "solo" && !allowed(startRound)) return;
     state.pool = getPool();
     hideFeedback();
     el.guessInput.value = "";
     state.wrongGuesses = 0;
-    state.hintUsed = false;
+    state.hints = {};
+    state.current = null;
     state.resolved = false;
     el.reportPanel.style.display = "none"; // riguardava il giocatore di prima
-    el.extraHintText.style.display = "none";
-    el.hintBtn.disabled = false;
-    el.hintBtn.textContent = t("hintBtn");
     el.guessInput.disabled = false;
     el.guessBtn.disabled = false;
     el.skipBtn.disabled = false;
@@ -2046,11 +2201,12 @@
     showPanel("game");
     window.scrollTo(0, 0); // il round nuovo si legge dall'inizio
     updateScoreboard();
+    renderHints();
 
     if (state.pool.length === 0){
       el.stepList.innerHTML = '<li class="empty-state">' + t("emptyPool") + '</li>';
       el.stepCount.textContent = "";
-      el.guessInput.disabled = true; el.guessBtn.disabled = true; el.nextStepBtn.disabled = true; el.hintBtn.disabled = true; el.skipBtn.disabled = true;
+      el.guessInput.disabled = true; el.guessBtn.disabled = true; el.nextStepBtn.disabled = true; el.skipBtn.disabled = true;
       el.partySkipBtn.disabled = true;
       return;
     }
@@ -2063,9 +2219,11 @@
     state.current = available[idx];
     usedPlayerNames.add(state.current.name);
     markSeen(state.current);
+    if (matchType === "solo") Access.countPlayer(); else Access.countMatch();
     state.currentSteps = buildSteps(state.current);
     state.stepsShown = revealMode === "all" ? state.currentSteps.length : 1;
     renderSteps();
+    renderHints();
     if (revealMode === "step" && state.stepsShown >= state.currentSteps.length) el.nextStepBtn.disabled = true;
     if (repeatedCycle && state.pool.length > 1) el.stepCount.textContent += t("restart");
   }
@@ -2074,14 +2232,14 @@
     var base = 110;
     var stepsPenalty = revealMode === "step" ? (state.stepsShown - 1) * 12 : 0;
     var wrongPenalty = state.wrongGuesses * 15;
-    var hintPenalty = state.hintUsed ? 20 : 0;
+    var hintPenalty = HINTS.reduce(function(sum, h){ return sum + (state.hints[h.id] ? h.cost : 0); }, 0);
     return Math.max(10, base - stepsPenalty - wrongPenalty - hintPenalty);
   }
   function endRound(won, points){
     state.resolved = true;
+    renderHints();
     refreshReportLabel();
-    Monet.roundEnded();
-    el.guessInput.disabled = true; el.guessBtn.disabled = true; el.nextStepBtn.disabled = true; el.hintBtn.disabled = true; el.skipBtn.disabled = true;
+    el.guessInput.disabled = true; el.guessBtn.disabled = true; el.nextStepBtn.disabled = true; el.skipBtn.disabled = true;
     if (matchType === "turns"){
       if (won) matchPlayers[turnIndex].score += points;
       updateScoreboard();
@@ -2095,7 +2253,7 @@
       }
       updateScoreboard();
       el.newRoundBtn.style.display = "block";
-      el.newRoundBtn.textContent = t("nextPlayer");
+      el.newRoundBtn.textContent = Access.limited() && Access.left() === 0 ? t("goUnlimited") : t("nextPlayer");
     }
   }
   function submitGuess(){
@@ -2111,6 +2269,7 @@
       state.wrongGuesses += 1;
       if (matchType === "solo") state.streak = 0;
       showFeedback("wrong", t("wrongFeedback"));
+      renderHints();
       updateScoreboard();
     }
   }
@@ -2131,13 +2290,95 @@
       if (state.stepsShown >= state.currentSteps.length) el.nextStepBtn.disabled = true;
     }
   }
-  function useHint(){
-    if (!state.current || state.resolved || state.hintUsed) return;
-    state.hintUsed = true;
-    el.extraHintText.style.display = "block";
-    el.extraHintText.textContent = t("nationalityLine")(nationalityOf(state.current));
-    el.hintBtn.disabled = true;
-    el.hintBtn.textContent = t("hintUsed");
+  // Indizi a pagamento. Per cambiare quanto costano, o dopo quanti errori si
+  // sbloccano, basta cambiare questi numeri. L'ordine è quello dei pulsanti.
+  var HINTS = [
+    { id: "role", cost: 10, afterWrong: 0, label: "hintRole", btn: el.hintRoleBtn,
+      text: function(p){ var r = p.isGK ? "G" : p.role; return r ? t("roleLine")(r.split("").map(function(c){ return t("roleNames")[c]; }).join(t("roleOr"))) : ""; } }, // "MA" = centrocampista o attaccante
+    { id: "nationality", cost: 20, afterWrong: 0, label: "hintNationality", btn: el.hintNationalityBtn,
+      text: function(p){ var n = nationalityOf(p); return n ? t("nationalityLine")(n) : ""; } },
+    { id: "initial", cost: 40, afterWrong: 3, label: "hintInitial", btn: el.hintInitialBtn,
+      text: function(p){ var i = initialOf(p); return i ? t(i.single ? "knownAsLine" : "surnameLine")(i.letter) : ""; } }
+  ];
+
+  // Nomi in cui il cognome non è l'ultima parola (cognomi doppi, nomi lunghi):
+  // qui è scritta la parola da cui comincia. "" = conosciuto con un nome che
+  // non abbiamo, quindi niente indizio.
+  var SURNAME_STARTS = {
+    "Sidny Lopes Cabral": "Lopes", "Randal Kolo Muani": "Kolo", "Jørgen Strand Larsen": "Strand",
+    "Jirès Kembo Ekoko": "Kembo", "Romano Floriani Mussolini": "Floriani", "Emile Smith Rowe": "Smith",
+    "Esteban Matías Cambiasso Deleau": "Cambiasso", "Ben Brereton Díaz": "Brereton", "David Møller Wolfe": "Møller",
+    "Karl Etta Eyong": "Etta", "Andreas Skov Olsen": "Skov", "Marcus Holmgren Pedersen": "Holmgren",
+    "Albert Sambi Lokonga": "Sambi", "Eduardo Filipe Quaresma Coimbra Simões": "Quaresma", "Florent Sinama Pongolle": "Sinama",
+    "Dion Drena Beljo": "Drena", "Rafael Santos Borré": "Santos", "Jacob Bruun Larsen": "Bruun",
+    "Silas Katompa Mvumpa": "Katompa", "Bruno Martins Indi": "Martins", "Kojo Peprah Oppong": "Peprah",
+    "Karl Toko Ekambi": "Toko", "Lucas Martínez Quarta": "Martínez", "Ricardo Vaz Tê": "Vaz",
+    "Ramiro Funes Mori": "Funes", "Hans Nicolussi Caviglia": "Nicolussi", "Aaron Leya Iseka": "Leya",
+    "Daniel Heuer Fernandes": "Heuer", "Salis Abdul Samed": "Abdul", "Thomas Thiesson Kristensen": "Thiesson",
+    "Isaac Kiese Thelin": "Kiese", "Iñigo Ruiz de Galarreta": "Ruiz", "Didier Lamkel Zé": "Lamkel",
+    "Theodor Gebre Selassie": "Gebre", "Javier Garrido Behobide": "Garrido", "Lucas Evangelista Santana de Oliveira": "Evangelista",
+    "Didier Ya Konan": "Ya", "Pablo Martínez Andrés": "Martínez", "Urko González de Zárate": "González",
+    "Emil Konradsen Ceïde": "Konradsen", "Mathias Pereira Lage": "Pereira", "André Biyogo Poko": "Biyogo",
+    "Gustavo Enrique Giordano Amaro Assunção da Silva": "Assunção", "Aylton Boa Morte": "Boa", "Junior Dina Ebimbe": "Dina",
+    "Nicki Bille Nielsen": "Bille", "Rúben Micael Freitas da Ressureição": "Micael", "Jonathas de Jesus": "Jonathas",
+    "André Vilas Boas": "Vilas", "James Léa Siliki": "Léa", "Moïse Sahi Dion": "Sahi",
+    "Kevin Höög Jansson": "Höög", "Moustapha Bayal Sall": "Bayal", "Alberto de la Bella Madueno": "de",
+    "Juan Sánchez Miño": "Sánchez", "Noah Sarenren Bazee": "Sarenren", "Rafael de Andrade Bittencourt Pinheiro": "Bittencourt",
+    "Jacob Barrett Laursen": "Barrett", "Glodi Ngonda Muzinga": "Ngonda", "Joel Voelkerling Persson": "Voelkerling",
+    "Robert Åhman Persson": "Åhman", "Guy Ndy Assembé": "Ndy", "Roli Pereira de Sa": "Pereira",
+    "Daniel Estrada Agirrezabalaga": "Estrada", "Rafael Jesús Navarro Mazuecos": "Navarro", "Arnold Bouka Moutou": "Bouka",
+    "Jonathan Martins Pereira": "Martins", "Éric Tié Bi": "Tié", "Étienne Youté Kinkoué": "Youté",
+    "Kamil Jacek Glik": "Glik", "Benjamin Anthony Foster": "Foster", "Christopher Grant Wood": "Wood",
+    "Jason David Ian Puncheon": "Puncheon", "Roque Mesa Quevedo": "Mesa", "David Datro Fofana": "Fofana",
+    "Maximilian Bennet Kruse": "Kruse", "Guilherme Magdalena Siqueira": "Siqueira", "Philana Tinotenda Kadewere": "Kadewere",
+    "Préjuce Niguimbé Nakoulma": "Nakoulma", "Damien Vincent Denis Le Tallec": "Le", "Bruno Ecuele Manga": "Ecuele",
+    "Mark Irwin Robert Alexander McKenzie": "McKenzie", "Claudemir Jerônimo Barreto": "", "José Paulo Bezerra Maciel Júnior": "",
+    "Marcos Venancio de Albuquerque": "", "Pedro Maria Salgueiro Costa Pessoa Carvalho": "", "Lázaro Luan Scapolan": ""
+  };
+  var SURNAME_PARTICLES = /^(van|von|der|den|de|del|della|di|da|do|dos|das|du|des|la|las|le|lo|el|al|ben|ait|ould|san|santa|saint|st|ter|ten|mac)$/;
+
+  // L'iniziale deve portare a una risposta che il gioco accetta: "Van Dijk"
+  // dà V, "Son Heung-min" dà S, chi ha un nome solo ("Marquinhos") dà quello.
+  function initialOf(p){
+    var shown = displayNameOf(p), words = shown.split(" ").filter(Boolean), at;
+    var letter = function(w){ return compact(w).charAt(0).toUpperCase(); };
+    if (Object.prototype.hasOwnProperty.call(SURNAME_STARTS, shown)){
+      return SURNAME_STARTS[shown] ? { letter: letter(SURNAME_STARTS[shown]), single: false } : null;
+    }
+    // Senza nome pubblico c'è solo quello anagrafico: se è lungo, non si sa quale pezzo sia noto.
+    if (!p.displayName && words.length > 2) return null;
+    while (words.length > 1 && /^(junior|jr)$/.test(compact(words[words.length - 1]))) words.pop();
+    if (!words.length) return null;
+    if (words.length === 1) return { letter: letter(words[0]), single: true };
+    // Cognome scritto per primo (Corea, Cina): il nome anagrafico ha l'ordine opposto.
+    var legal = (p.name || "").split(" ");
+    if (words.length === 2 && legal.length === 2 && compact(words[0]) === compact(legal[1]) && compact(words[1]) === compact(legal[0])){
+      return { letter: letter(words[0]), single: false };
+    }
+    at = words.length - 1;
+    while (at > 1 && SURNAME_PARTICLES.test(compact(words[at - 1]))) at--;
+    return { letter: letter(words[at]), single: false };
+  }
+
+  function renderHints(){
+    var p = state.current, lines = [];
+    el.hintRow.setAttribute("aria-label", t("hintsLabel"));
+    HINTS.forEach(function(h){
+      var text = p ? h.text(p) : "", used = !!state.hints[h.id], missing = h.afterWrong - state.wrongGuesses;
+      if (used) lines.push(text);
+      h.btn.style.display = text ? "" : "none"; // dato che non abbiamo: niente pulsante
+      h.btn.disabled = used || state.resolved || missing > 0;
+      h.btn.firstChild.textContent = t(h.label);
+      h.btn.lastChild.textContent = used ? t("hintUsed") : (missing > 0 && !state.resolved ? t("hintAfter")(missing) : "−" + h.cost);
+    });
+    el.extraHintText.textContent = "";
+    lines.forEach(function(line){ var d = document.createElement("div"); d.textContent = line; el.extraHintText.appendChild(d); });
+    el.extraHintText.style.display = lines.length ? "block" : "none";
+  }
+  function useHint(h){
+    if (!state.current || state.resolved || state.hints[h.id] || state.wrongGuesses < h.afterWrong) return;
+    state.hints[h.id] = true;
+    renderHints();
   }
   function matchShouldEnd(done){
     if (done === undefined) done = roundsDone;
@@ -2210,7 +2451,7 @@
     refreshReportLabel();
     state.stepsShown = state.currentSteps.length;
     renderSteps();
-    el.nextStepBtn.disabled = true; el.hintBtn.disabled = true;
+    el.nextStepBtn.disabled = true;
     el.partySkipBtn.disabled = true;
     el.partyGuessRow.style.display = "none";
     el.partyGuessBtn.style.display = "none";
@@ -2244,7 +2485,9 @@
     });
   }
 
-  el.startBtn.addEventListener("click", function(){
+  el.startBtn.addEventListener("click", startMatch);
+  function startMatch(){
+    if (!allowed(startMatch)) return;
     usedPlayerNames.clear();
     if (matchType === "turns"){
       var namesT = getPlayerInputValues().map(function(n, i){ return n.trim() || ((lang === "it" ? "Giocatore " : "Player ") + (i + 1)); });
@@ -2262,13 +2505,13 @@
       matchPlayers = null;
       startRound();
     }
-  });
+  }
   el.handoffReadyBtn.addEventListener("click", startRound);
   el.newMatchBtn.addEventListener("click", function(){ matchPlayers = null; showPanel("setup"); });
   el.guessBtn.addEventListener("click", submitGuess);
   el.guessInput.addEventListener("keydown", function(e){ if (e.key === "Enter") submitGuess(); });
   el.nextStepBtn.addEventListener("click", nextStep);
-  el.hintBtn.addEventListener("click", useHint);
+  HINTS.forEach(function(h){ h.btn.addEventListener("click", function(){ useHint(h); }); });
   el.skipBtn.addEventListener("click", skipRound);
   el.partyGuessBtn.addEventListener("click", submitPartyGuess);
   el.partyGuessInput.addEventListener("keydown", function(e){ if (e.key === "Enter") submitPartyGuess(); });
@@ -2279,18 +2522,17 @@
     else startRound();
   });
 
-  el.adFreeBtn.addEventListener("click", function(){
-    el.adFreeStatus.textContent = "";
-    Monet.buy().then(function(ok){ if (!ok) el.adFreeStatus.textContent = t("adFreeError"); });
-  });
-  el.adFreeRestoreBtn.addEventListener("click", function(){
-    el.adFreeStatus.textContent = "";
-    Monet.restore().then(function(ok){ if (!ok) el.adFreeStatus.textContent = t("adFreeError"); });
-  });
+  bindStoreButton(el.payBuyBtn, "buy", el.payStatus, "unlockError");
+  bindStoreButton(el.payRestoreBtn, "restore", el.payStatus, "unlockNotFound");
+  bindStoreButton(el.payCodeBtn, "redeem", el.payStatus, "unlockError");
+  bindStoreButton(el.unlockBtn, "buy", el.unlockStatus, "unlockError");
+  bindStoreButton(el.unlockRestoreBtn, "restore", el.unlockStatus, "unlockNotFound");
+  bindStoreButton(el.unlockCodeBtn, "redeem", el.unlockStatus, "unlockError");
+  el.payBackBtn.addEventListener("click", function(){ payNext = null; leaveMatch(); });
 
   applyStaticLabels();
   updateDataSourceLabel();
-  Monet.init();
+  Access.init();
   loadRealData();
 })();
 </script>
