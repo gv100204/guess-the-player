@@ -4,104 +4,104 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0B1F16">
+<meta name="theme-color" content="#17432F">
 <title>Many Shirts – Football Career Quiz</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --green-dark: #0B1F16; --green: #163A2A; --green-light: #2D6A4F;
-    --paper: #F6F3E9; --ink: #14261F; --ink-soft: #46564C;
-    --gold: #C9A227; --gold-bright: #E4C34E; --red: #B8433A; --line: rgba(255,255,255,0.14);
-  }
-  :root:not([data-theme="light"]) {
-    --bg: var(--green-dark); --fg: #EFEAD8; --panel: #10281D; --panel-border: rgba(255,255,255,0.10);
-    --dossier-bg: #FBF9F1; --dossier-text: var(--ink); --muted: #A9BBAE;
-  }
-  :root[data-theme="light"] {
-    --bg: var(--paper); --fg: var(--ink); --panel: #FFFFFF; --panel-border: rgba(20,38,31,0.12);
-    --dossier-bg: #FFFFFF; --dossier-text: var(--ink); --muted: var(--ink-soft);
+    --green-dark: #0B1F16; --green: #17432F; --green-2: #1B4C36; --green-btn: #1F4D39; --ink: #14261F;
+    --cream: #FBF9F1; --gold: #E4C34E; --gold-soft: #F3E6B4; --red: #F09A93; --line: rgba(255,255,255,0.14);
+    --bg: var(--green-dark); --fg: #F4F1E4; --panel: #10281D; --panel-border: #35574A; --muted: #C0CFC4;
   }
   * { box-sizing: border-box; }
   html { color-scheme: dark; background: #0B1F16; }
   html, body { margin: 0; padding: 0; }
   body { background: var(--bg); color: var(--fg); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; min-height: 100vh; -webkit-tap-highlight-color: transparent; }
-  .wrap { max-width: 640px; margin: 0 auto; padding: calc(18px + env(safe-area-inset-top, 0px)) calc(16px + env(safe-area-inset-left, 0px)) calc(48px + env(safe-area-inset-bottom, 0px)) calc(16px + env(safe-area-inset-right, 0px)); }
-  .scoreboard { background: linear-gradient(180deg, var(--green) 0%, var(--green-dark) 100%); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; color: #EFEAD8; position: relative; overflow: hidden; }
-  .scoreboard::before { content: ""; position: absolute; inset: 0; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 2px, transparent 2px 34px); pointer-events: none; }
-  .sb-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; position: relative; }
-  .sb-title { font-family: 'Anton', 'Inter', sans-serif; font-size: 1.3rem; letter-spacing: 0.02em; margin: 0; line-height: 1.1; flex: 1; text-align: center; }
-  .settings-btn { background: rgba(255,255,255,0.08); border: 1px solid var(--line); color: #EFEAD8; border-radius: 9px; width: 38px; height: 38px; font-size: 1.05rem; cursor: pointer; flex-shrink: 0; }
-  .sb-sub { margin: 4px 0 14px; color: #B9CBBB; font-size: 0.85rem; position: relative; }
-  .sb-stats { display: flex; gap: 10px; position: relative; }
-  .sb-stat { flex: 1; background: rgba(255,255,255,0.07); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; text-align: center; }
-  .sb-stat .num { font-family: 'Anton', sans-serif; font-size: 1.3rem; color: var(--gold-bright); display: block; line-height: 1.1; }
-  .sb-stat .lbl { font-size: 0.66rem; color: #A9BBAE; text-transform: uppercase; letter-spacing: 0.06em; }
-  .turn-banner { position: relative; background: rgba(255,255,255,0.08); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin-top: 10px; font-size: 0.86rem; font-weight: 700; }
-  .turn-banner .rounds { font-weight: 500; color: #B9CBBB; font-size: 0.78rem; display: block; margin-top: 2px; }
-  .score-strip { display: flex; flex-wrap: wrap; gap: 8px; position: relative; margin-top: 10px; }
-  .score-strip .pchip { background: rgba(255,255,255,0.07); border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; font-size: 0.78rem; font-weight: 600; }
-  .score-strip .pchip.turn { background: var(--gold); color: #16261A; border-color: transparent; }
-  .panel { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 14px; padding: 16px; margin-top: 14px; }
-  .panel h2 { font-size: 0.95rem; margin: 0 0 10px; font-weight: 700; }
-  .panel p.hint { margin: -4px 0 12px; font-size: 0.8rem; color: var(--muted); }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 14px calc(16px + env(safe-area-inset-right, 0px)) calc(40px + env(safe-area-inset-bottom, 0px)) calc(16px + env(safe-area-inset-left, 0px)); }
+  /* Testata a tutta larghezza, a strisce come il prato. */
+  .scoreboard { background: repeating-linear-gradient(90deg, var(--green) 0 65px, var(--green-2) 65px 130px); color: #FFFFFF; }
+  .sb-in { position: relative; max-width: 640px; margin: 0 auto; padding: calc(12px + env(safe-area-inset-top, 0px)) calc(16px + env(safe-area-inset-right, 0px)) 16px calc(16px + env(safe-area-inset-left, 0px)); }
+  .shirt { display: block; flex: none; }
+  .shirt text { font-family: 'Anton', 'Inter', sans-serif; text-anchor: middle; }
+  .sb-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-top: 8px; }
+  .sb-hero > div { min-width: 0; flex: 1; }
+  .sb-hero .shirt { width: 108px; height: 99px; }
+  .sb-who { font-family: 'Anton', 'Inter', sans-serif; font-weight: 400; font-size: 2.6rem; line-height: 1.12; margin: 0; }
+  .sb-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 44px; }
+  .sb-title { font-family: 'Anton', 'Inter', sans-serif; font-size: 1.15rem; margin: 0; line-height: 1.1; flex: 1; text-align: center; }
+  .settings-btn { display: flex; align-items: center; justify-content: center; background: var(--green-dark); border: 0; color: #FFFFFF; border-radius: 12px; width: 44px; height: 44px; padding: 0; cursor: pointer; flex-shrink: 0; }
+  .sb-sub { margin: 4px 0 0; color: #DCE6DC; font-size: 0.9rem; line-height: 1.35; }
+  .sb-stats { display: flex; gap: 14px; margin-top: 6px; }
+  .sb-stat .num { font-family: 'Anton', 'Inter', sans-serif; font-size: 1.5rem; color: var(--gold); display: block; line-height: 1.2; }
+  .sb-stat .lbl { font-size: 0.86rem; color: #DCE6DC; }
+  .turn-banner { margin-top: 4px; font-size: 1rem; font-weight: 700; overflow-wrap: anywhere; }
+  .turn-banner .rounds { font-weight: 500; color: #DCE6DC; font-size: 0.86rem; display: block; margin-top: 2px; }
+  .score-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .score-strip .pchip { background: var(--green-dark); border-radius: 999px; padding: 5px 12px; font-size: 0.86rem; font-weight: 600; }
+  .score-strip .pchip.turn { background: var(--gold); color: var(--ink); border-color: transparent; }
+  .panel { background: var(--panel); border-radius: 16px; padding: 16px; margin-top: 14px; }
+  .wrap > .panel:first-child, #gamePanel, #setupPanel { margin-top: 0; }
+  #settingsPanel { margin-bottom: 18px; }
+  #gamePanel, #setupPanel { background: none; border-radius: 0; padding: 0; }
+  .panel h2 { font-size: 1rem; margin: 0 0 10px; font-weight: 800; }
+  .panel p.hint { margin: -4px 0 12px; font-size: 0.86rem; line-height: 1.4; color: var(--muted); }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip { border: 1px solid var(--panel-border); background: rgba(255,255,255,0.08); color: var(--fg); padding: 7px 13px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; cursor: pointer; user-select: none; }
-  .chip.active { background: var(--gold); color: #16261A; border-color: transparent; }
+  .chip { border: 0; background: var(--green-btn); color: #FFFFFF; min-height: 40px; padding: 8px 14px; border-radius: 999px; font-family: inherit; font-size: 0.88rem; font-weight: 600; cursor: pointer; user-select: none; }
+  .chip.active { background: var(--gold); color: var(--ink); border-color: transparent; }
   .chip:active { transform: scale(0.96); }
   .chip-row-actions { display: flex; gap: 8px; margin-top: 10px; }
-  .link-btn { background: none; border: none; color: var(--gold-bright); font-size: 0.76rem; font-weight: 700; cursor: pointer; padding: 4px 0; }
-  .segmented { display: flex; border: 1px solid var(--panel-border); border-radius: 10px; overflow: hidden; }
-  .segmented button { flex: 1; background: transparent; border: none; color: var(--fg); padding: 10px 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
-  .segmented button.active { background: var(--gold); color: #16261A; }
-  .field-label { font-size: 0.78rem; font-weight: 700; margin: 14px 0 8px; color: var(--muted); }
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--gold); color: #16261A; border: none; border-radius: 10px; padding: 13px 18px; font-size: 0.95rem; font-weight: 800; cursor: pointer; width: 100%; margin-top: 14px; }
+  .link-btn { background: none; border: none; color: var(--gold); font-family: inherit; font-size: 0.86rem; font-weight: 700; cursor: pointer; padding: 8px 0; }
+  .segmented { display: flex; gap: 4px; padding: 4px; background: var(--green-btn); border-radius: 14px; }
+  .segmented button { flex: 1 1 0; min-width: 0; min-height: 44px; background: transparent; border: none; border-radius: 10px; color: #FFFFFF; padding: 8px 4px; font-family: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+  .segmented button.active { background: var(--gold); color: var(--ink); }
+  .field-label { font-size: 0.88rem; font-weight: 700; margin: 16px 0 8px; color: var(--muted); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--gold); color: var(--ink); border: none; border-radius: 14px; min-height: 52px; padding: 10px 14px; font-family: inherit; font-size: 1rem; font-weight: 800; cursor: pointer; width: 100%; margin-top: 14px; }
   .btn:disabled { opacity: 0.45; }
   .btn:active { transform: scale(0.985); }
   .btn.secondary { background: transparent; color: var(--fg); border: 1px solid var(--panel-border); font-weight: 700; }
-  .btn-row { display: flex; gap: 10px; margin-top: 14px; }
+  .btn-row { display: flex; gap: 10px; margin-top: 10px; }
   .btn-row .btn { margin-top: 0; }
   .player-row { display: flex; gap: 8px; margin-bottom: 8px; }
-  .player-row input { flex: 1; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--panel-border); background: var(--panel); color: var(--fg); font-size: 16px; font-family: inherit; }
-  .player-row button { background: transparent; border: 1px solid var(--panel-border); color: var(--red); border-radius: 8px; width: 38px; font-size: 1rem; cursor: pointer; }
-  .dossier { background: var(--dossier-bg); color: var(--dossier-text); border-radius: 12px; padding: 16px; border: 1px solid rgba(0,0,0,0.06); }
-  .dossier-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
-  .dossier-head .tag { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); font-weight: 800; }
-  .dossier-head .count { font-size: 0.76rem; color: #7A8B7F; }
+  .player-row input { flex: 1; min-width: 0; min-height: 48px; padding: 10px 14px; border-radius: 14px; border: 2px solid #5C7A69; background: var(--green-dark); color: #FFFFFF; font-size: 16px; font-family: inherit; }
+  .player-row button { background: transparent; border: 2px solid var(--panel-border); color: var(--red); border-radius: 14px; width: 48px; font-size: 1rem; cursor: pointer; }
+  .dossier { background: var(--cream); color: var(--ink); border-radius: 16px; overflow: hidden; }
+  .dossier-head { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } /* solo per chi usa la lettura vocale */
   .step-list { list-style: none; margin: 0; padding: 0; }
-  .step-list li { padding: 11px 0; border-top: 1px solid rgba(0,0,0,0.07); display: flex; gap: 10px; }
-  .step-list li:first-child { border-top: none; }
-  .step-list li .yr { flex-shrink: 0; font-family: 'Anton', sans-serif; font-size: 0.8rem; color: var(--green-light); min-width: 78px; }
-  .step-list li .info b { display: block; font-size: 0.94rem; }
-  .step-list li .info span { font-size: 0.82rem; color: #6E7F73; }
-  .extra-hint { font-size: 0.9rem; font-weight: 700; line-height: 1.5; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(0,0,0,0.07); color: var(--green-light); }
-  .hint-row { display: flex; gap: 8px; margin-top: 14px; }
-  .hint-btn { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 8px 2px; border-radius: 12px; border: 1px solid var(--panel-border); background: transparent; color: var(--fg); font-family: inherit; cursor: pointer; }
-  .hint-btn b { display: block; font-size: 0.78rem; }
-  .hint-btn span { display: block; margin-top: 2px; font-size: 0.72rem; color: var(--gold-bright); }
-  .hint-btn:disabled { cursor: default; border-style: dashed; color: var(--muted); }
+  .step-list li { min-height: 62px; padding: 8px 16px; display: flex; align-items: center; gap: 14px; }
+  .step-list li.new { background: var(--gold-soft); }
+  .step-list li .yr { flex-shrink: 0; max-width: 34%; text-align: right; font-family: 'Anton', 'Inter', sans-serif; font-size: 1rem; line-height: 1.25; color: var(--green-btn); }
+  .step-list li .info { flex: 1; min-width: 0; }
+  .step-list li .info b { display: block; font-size: 1.15rem; line-height: 1.2; font-weight: 800; overflow-wrap: anywhere; }
+  .step-list li .info span { display: block; margin-top: 2px; font-size: 0.88rem; color: #46564C; }
+  .extra-hint { font-size: 0.95rem; font-weight: 700; line-height: 1.5; padding: 12px 16px; border-top: 2px dashed #C9BE93; color: #17432F; }
+  .hint-row { display: flex; gap: 8px; margin-top: 10px; }
+  .hint-btn { flex: 1 1 0; min-width: 0; min-height: 54px; padding: 6px 2px; border-radius: 14px; border: 1px solid transparent; background: var(--green-btn); color: #FFFFFF; font-family: inherit; cursor: pointer; }
+  .hint-btn b { display: block; font-size: 0.88rem; }
+  .hint-btn span { display: block; margin-top: 1px; font-size: 0.82rem; color: var(--gold); }
+  .hint-btn:disabled { cursor: default; border: 1px dashed #7F9487; background: transparent; color: var(--muted); }
   .hint-btn:disabled span { color: var(--muted); }
   .guess-row { display: flex; gap: 8px; margin-top: 4px; }
-  .guess-row input { flex: 1; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--panel-border); background: var(--panel); color: var(--fg); font-size: 16px; font-family: inherit; }
+  .guess-row input { flex: 1; min-width: 0; min-height: 52px; padding: 10px 16px; border-radius: 14px; border: 2px solid #5C7A69; background: var(--green-dark); color: #FFFFFF; font-size: 16px; font-family: inherit; }
+  .guess-row input::placeholder { color: #C0CFC4; opacity: 1; }
   .guess-row input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
-  .feedback { margin-top: 12px; padding: 12px 14px; border-radius: 10px; font-size: 0.9rem; font-weight: 600; display: none; }
+  .feedback { margin-top: 12px; padding: 12px 14px; border-radius: 14px; font-size: 0.9rem; font-weight: 600; display: none; }
   .feedback.show { display: block; }
-  .feedback.correct { background: rgba(45,106,79,0.18); color: #6FCF97; border: 1px solid rgba(111,207,151,0.3); }
   .feedback.wrong { background: rgba(184,67,58,0.15); color: #F09A93; border: 1px solid rgba(240,154,147,0.3); }
-  .feedback.reveal { background: rgba(201,162,39,0.15); color: var(--gold-bright); border: 1px solid rgba(201,162,39,0.3); }
+  .step-list li .info b:only-child { font-size: 1rem; font-weight: 700; line-height: 1.3; }
   .empty-state { text-align: center; padding: 30px 10px; color: var(--muted); font-size: 0.9rem; }
   /* 16px nei campi: sotto, l'iPhone ingrandisce la pagina al tocco. */
   .confirm-back { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; padding: 20px; }
   .confirm-box { max-width: 360px; width: 100%; max-height: 100%; overflow: auto; margin: 0; }
   .confirm-box p { margin: 0; font-size: 1rem; line-height: 1.45; }
-  .footer-note { text-align: center; font-size: 0.7rem; color: var(--muted); margin-top: 22px; }
+  .footer-note { text-align: center; font-size: 0.8rem; color: var(--muted); margin-top: 22px; }
   .handoff { text-align: center; padding: 26px 10px; }
   .handoff .who { font-family: 'Anton', sans-serif; font-size: 1.5rem; margin: 6px 0 4px; }
   .handoff .rounds { color: var(--muted); font-size: 0.85rem; margin-bottom: 16px; }
   .leaderboard-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 4px; border-top: 1px solid var(--panel-border); }
   .leaderboard-row:first-child { border-top: none; }
-  .leaderboard-row .pos { font-family: 'Anton', sans-serif; color: var(--gold-bright); width: 28px; }
+  .leaderboard-row .pos { font-family: 'Anton', sans-serif; color: var(--gold); width: 28px; }
   .leaderboard-row .name { flex: 1; font-weight: 700; }
   .leaderboard-row .pts { font-weight: 800; }
   .leaderboard-row.winner .name::after { content: " 🏆"; }
@@ -111,15 +111,36 @@
   .pay p { font-size: 0.92rem; line-height: 1.5; color: var(--muted); margin: 10px 0 0; }
   .pay ul { list-style: none; margin: 18px auto 4px; padding: 0; display: inline-block; text-align: left; font-size: 0.92rem; font-weight: 600; }
   .pay li { padding: 5px 0; display: flex; }
-  .pay li::before { content: "✓"; color: var(--gold-bright); font-weight: 800; margin-right: 10px; }
+  .pay li::before { content: "✓"; color: var(--gold); font-weight: 800; margin-right: 10px; }
   .pay-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 22px; margin-top: 8px; }
   .pay-links .link-btn { padding: 10px 4px; font-size: 0.82rem; }
+  #nextStepBtn { background: var(--cream); color: var(--ink); border: 0; }
+  #skipBtn, #reportBtn { background: none; border: 0; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+  #skipRow { margin-top: 4px; }
+  button:focus-visible, select:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 2px; }
+  /* Fine del round: la maglia col nome, e campo oro se la risposta è giusta. */
+  .result { display: none; text-align: center; margin-bottom: 14px; }
+  .result.show { display: block; }
+  .result .shirt { width: min(58vw, 250px); height: auto; margin: 0 auto; }
+  .result p { font-family: 'Anton', 'Inter', sans-serif; font-size: 1.7rem; line-height: 1.2; margin: 10px 0 0; overflow-wrap: anywhere; text-wrap: balance; }
+  .result .btn { margin-top: 14px; }
+  body.round-over #guessRow, body.round-over #guessBtnRow, body.round-over #hintRow, body.round-over #skipRow, body.round-over #partyControls { display: none !important; }
+  body.round-over .sb-hero .shirt, body.round-over .sb-who { display: none; }
+  body.won { background: var(--gold); }
+  body.won #gamePanel { --fg: var(--ink); --muted: #3B3A1C; --panel-border: #7A6A24; color: var(--ink); }
+  body.won #gamePanel .btn:not(.secondary) { background: var(--green-dark); color: #FFFFFF; }
+  body.won .footer-note { color: #3B3A1C; }
+  @media (prefers-reduced-motion: no-preference) {
+    body.won .result .shirt { animation: shirt-in 0.45s cubic-bezier(0.2, 1.4, 0.4, 1); }
+    @keyframes shirt-in { from { transform: translateY(-40px) scale(0.8); } }
+  }
   /* iPad e tablet: tutto più grande. I 1000px senza altezza minima servono ai
      tablet Android, dove la tastiera accorcia la pagina; nessun telefono ci arriva. */
   @media (min-width: 700px) and (min-height: 500px), (min-width: 1000px) {
     html { font-size: 120%; }
-    .wrap { max-width: 760px; padding-top: calc(28px + env(safe-area-inset-top, 0px)); }
-    .scoreboard { padding: 22px 26px; }
+    .wrap, .sb-in { max-width: 760px; }
+    .wrap { padding-top: 24px; }
+    .sb-hero .shirt { width: 160px; height: 147px; }
     .panel { padding: 24px; margin-top: 18px; }
     .settings-btn { width: 48px; height: 48px; }
     .chips { gap: 10px; }
@@ -127,39 +148,45 @@
     .segmented button { padding: 14px 8px; }
     .player-row button { width: 48px; }
     .player-row input, .guess-row input { padding: 14px 16px; font-size: 1rem; }
-    .dossier { padding: 22px; }
-    .step-list li .yr { min-width: 104px; }
+    .step-list li { min-height: 76px; }
     .confirm-box { max-width: 460px; }
   }
   /* In orizzontale: carriera a sinistra, risposta e pulsanti a destra. */
   @media (min-width: 1000px) and (orientation: landscape) {
-    .wrap { max-width: 1080px; }
+    .wrap, .sb-in { max-width: 1080px; }
     #setupPanel, #filtersPanel, #settingsPanel, #handoffPanel, #leaderboardPanel, #payPanel { max-width: 760px; margin-left: auto; margin-right: auto; }
-    #gamePanel:not([style*="none"]) { display: grid !important; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: repeat(10, auto) 1fr; column-gap: 24px; }
+    #gamePanel:not([style*="none"]) { display: grid !important; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: repeat(11, auto) 1fr; column-gap: 24px; }
     #gamePanel > * { grid-column: 2; }
     #gamePanel > #dossier { grid-column: 1; grid-row: 1 / -1; align-self: start; }
     #gamePanel > #guessRow { margin-top: 0 !important; }
+    .result .shirt { width: 230px; }
   }
 </style>
 </head>
 <body>
-<div class="wrap">
-
-  <div class="scoreboard" id="scoreboard">
-    <div class="sb-top">
-      <button class="settings-btn" id="backBtn" aria-label="Torna al menu" type="button" style="display:none;">←</button>
-      <p class="sb-title" id="sbTitle">MANY SHIRTS</p>
-      <button class="settings-btn" id="settingsBtn" aria-label="Impostazioni" type="button">⚙</button>
-    </div>
-    <p class="sb-sub" id="sbSub"></p>
-    <div class="sb-stats" id="soloStats">
-      <div class="sb-stat"><span class="num" id="sbScore">0</span><span class="lbl" id="lblPoints"></span></div>
-      <div class="sb-stat"><span class="num" id="sbStreak">0</span><span class="lbl" id="lblStreak"></span></div>
-      <div class="sb-stat"><span class="num" id="sbBest">0</span><span class="lbl" id="lblBest"></span></div>
-    </div>
-    <div class="turn-banner" id="turnBanner" style="display:none;"></div>
-    <div class="score-strip" id="scoreStrip" style="display:none;"></div>
+<div class="scoreboard" id="scoreboard"><div class="sb-in">
+  <div class="sb-top">
+    <button class="settings-btn" id="backBtn" aria-label="Torna al menu" type="button" style="display:none;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <p class="sb-title" id="sbTitle">MANY SHIRTS</p>
+    <button class="settings-btn" id="settingsBtn" aria-label="Impostazioni" type="button"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>
   </div>
+  <div class="sb-hero">
+    <div>
+      <p class="sb-who" id="sbWho"></p>
+      <p class="sb-sub" id="sbSub"></p>
+      <div class="sb-stats" id="soloStats">
+        <div class="sb-stat"><span class="num" id="sbScore">0</span><span class="lbl" id="lblPoints"></span></div>
+        <div class="sb-stat"><span class="num" id="sbStreak">0</span><span class="lbl" id="lblStreak"></span></div>
+        <div class="sb-stat"><span class="num" id="sbBest">0</span><span class="lbl" id="lblBest"></span></div>
+      </div>
+      <div class="turn-banner" id="turnBanner" style="display:none;"></div>
+    </div>
+    <svg class="shirt" aria-hidden="true" viewBox="0 0 48 44"><path d="M16 3 L5 8 Q3 9 2.4 11 L0.8 20 L10 23 L12 18 L12 40 Q12 42 14 42 L34 42 Q36 42 36 40 L36 18 L38 23 L47.2 20 L45.6 11 Q45 9 43 8 L32 3 C30 8 18 8 16 3Z" fill="#E4C34E"/><path d="M12 18 L12 40 Q12 42 14 42 L18 42 Q15 30 15.5 12Z" fill="rgba(0,0,0,0.18)"/><path d="M16 3 C18 8 30 8 32 3" fill="none" stroke="rgba(0,0,0,0.18)" stroke-width="1.6"/><text x="24" y="34" font-size="24" fill="#14261F">?</text></svg>
+  </div>
+  <div class="score-strip" id="scoreStrip" style="display:none;"></div>
+</div></div>
+
+<div class="wrap">
 
   <div class="panel" id="settingsPanel" style="display:none;">
     <h2 id="settingsTitle">Impostazioni</h2>
@@ -300,6 +327,11 @@
   </div>
 
   <div class="panel" id="gamePanel" style="display:none;">
+    <div class="result" id="result">
+      <div id="resultShirt"></div>
+      <p id="resultText" role="status"></p>
+      <button class="btn" id="newRoundBtn" type="button" style="display:none;"></button>
+    </div>
     <div class="dossier" id="dossier">
       <div class="dossier-head">
         <span class="tag" id="dossierTag"></span>
@@ -337,9 +369,7 @@
       </div>
     </div>
 
-    <button class="btn secondary" id="newRoundBtn" style="display:none;"></button>
-
-    <div class="feedback" id="feedback"></div>
+    <div class="feedback" id="feedback" role="status"></div>
 
     <button class="btn secondary" id="reportBtn" style="margin-top:14px; opacity:0.75; font-size:0.9em;"></button>
     <div id="reportPanel" style="display:none; margin-top:10px;">
@@ -378,7 +408,7 @@
 
   var UI = {
     it: {
-      title: "MANY SHIRTS",
+      title: "MANY SHIRTS", whoIsIt: "Chi è?",
       subCareer: "Leggi la carriera, squadra per squadra, e indovina chi è.",
       subPalmares: "Leggi il palmares, trofeo dopo trofeo, e indovina chi è.",
       points: "Punti", streak: "Serie", best: "Record",
@@ -453,7 +483,7 @@
       titleWithYear: function(n, y){ return "1 titolo: " + n + " (" + y + ")"; }
     },
     en: {
-      title: "MANY SHIRTS",
+      title: "MANY SHIRTS", whoIsIt: "Who is it?",
       subCareer: "Read the career, club by club, and guess who it is.",
       subPalmares: "Read the honours, one line at a time, and guess who it is.",
       points: "Points", streak: "Streak", best: "Best",
@@ -528,7 +558,7 @@
       titleWithYear: function(n, y){ return "1 title: " + n + " (" + y + ")"; }
     },
     fr: {
-      title: "MANY SHIRTS",
+      title: "MANY SHIRTS", whoIsIt: "C'est qui ?",
       subCareer: "Lis la carrière, club après club, et devine qui c'est.",
       subPalmares: "Lis le palmarès, trophée après trophée, et devine qui c'est.",
       points: "Points", streak: "Série", best: "Record",
@@ -603,7 +633,7 @@
       titleWithYear: function(n, y){ return "1 titre : " + n + " (" + y + ")"; }
     },
     es: {
-      title: "MANY SHIRTS",
+      title: "MANY SHIRTS", whoIsIt: "¿Quién es?",
       subCareer: "Lee la carrera, equipo por equipo, y adivina quién es.",
       subPalmares: "Lee el palmarés, trofeo tras trofeo, y adivina quién es.",
       points: "Puntos", streak: "Racha", best: "Récord",
@@ -678,7 +708,7 @@
       titleWithYear: function(n, y){ return "1 título: " + n + " (" + y + ")"; }
     },
     de: {
-      title: "MANY SHIRTS",
+      title: "MANY SHIRTS", whoIsIt: "Wer ist es?",
       subCareer: "Lies die Karriere, Verein für Verein, und errate, wer es ist.",
       subPalmares: "Lies die Titelliste, Trophäe für Trophäe, und errate, wer es ist.",
       points: "Punkte", streak: "Serie", best: "Rekord",
@@ -753,7 +783,7 @@
       titleWithYear: function(n, y){ return "1 Titel: " + n + " (" + y + ")"; }
     },
     pt: {
-      title: "MANY SHIRTS",
+      title: "MANY SHIRTS", whoIsIt: "Quem é?",
       subCareer: "Lê a carreira, clube a clube, e adivinha quem é.",
       subPalmares: "Lê o palmarés, troféu após troféu, e adivinha quem é.",
       points: "Pontos", streak: "Sequência", best: "Recorde",
@@ -1206,7 +1236,7 @@
 
   // ---- DOM refs ----
   var el = {};
-  ["settingsBtn","backBtn","settingsPanel","settingsTitle","langLabel","langSelect","closeSettingsBtn",
+  ["sbWho","result","resultShirt","resultText","settingsBtn","backBtn","settingsPanel","settingsTitle","langLabel","langSelect","closeSettingsBtn",
    "includeIncompleteLabel","includeIncompleteHint","includeIncompleteSegment",
    "showTrophyYearsLabel","showTrophyYearsHint","showTrophyYearsSegment","showTrophyYearsWrap",
    "sbTitle","sbSub","lblPoints","lblStreak","lblBest",
@@ -1404,6 +1434,7 @@
     el.showTrophyYearsSegment.querySelectorAll("button").forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-show") === (showTrophyYears ? "yes" : "no")); });
 
     el.sbTitle.textContent = t("title");
+    updateHeading(el.setupPanel.style.display !== "none");
     el.lblPoints.textContent = t("points");
     el.lblStreak.textContent = t("streak");
     el.lblBest.textContent = t("best");
@@ -2011,6 +2042,40 @@
     return n === 1 ? t("clueOne") : t("clueMany");
   }
 
+  // Maglia inventata, uguale per tutte le squadre: niente stemmi né divise vere.
+  var SHIRT_PATH = "M16 3 L5 8 Q3 9 2.4 11 L0.8 20 L10 23 L12 18 L12 40 Q12 42 14 42 L34 42 Q36 42 36 40 L36 18 L38 23 L47.2 20 L45.6 11 Q45 9 43 8 L32 3 C30 8 18 8 16 3Z";
+  function shirtSvg(o){
+    var number = String(o.number == null ? "" : o.number), name = o.name || "";
+    var size = name ? 17 : 15;
+    if (number.length > 3) size = 12;
+    var g = '<svg class="shirt" aria-hidden="true" width="' + o.width + '" height="' + Math.round(o.width * 44 / 48) + '" viewBox="0 0 48 44">' +
+      '<path d="' + SHIRT_PATH + '" fill="' + o.fill + '"/><path d="M12 18 L12 40 Q12 42 14 42 L18 42 Q15 30 15.5 12Z" fill="rgba(0,0,0,0.18)"/>' +
+      '<path d="M16 3 C18 8 30 8 32 3" fill="none" stroke="rgba(0,0,0,0.18)" stroke-width="1.6"/>';
+    if (name) g += '<text x="24" y="' + (number ? 15.5 : 23) + '" font-size="' + Math.min(number ? 5.5 : 8, 39 / name.length).toFixed(2) + '" fill="' + (o.nameInk || o.ink) + '">' +
+      name.replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</text>';
+    if (number) g += '<text x="24" y="31" font-size="' + size + '" fill="' + o.ink + '">' + number + '</text>';
+    return g + '</svg>';
+  }
+
+  // Fine del round: maglia col cognome (e i punti, se la risposta è giusta).
+  function showResult(won, text, points){
+    hideFeedback();
+    document.body.classList.add("round-over");
+    document.body.classList.toggle("won", won);
+    el.resultShirt.innerHTML = shirtSvg({ width: 250, name: shirtNameOf(state.current), number: won ? "+" + points : "",
+      fill: won ? "#17432F" : "#E4C34E", ink: won ? "#E4C34E" : "#14261F", nameInk: won ? "#FFFFFF" : "#14261F" });
+    el.resultText.textContent = text;
+    el.result.className = "result show";
+    renderSteps();
+    el.guessInput.blur(); // chiude la tastiera
+    window.scrollTo(0, 0);
+  }
+  function hideResult(){
+    document.body.classList.remove("round-over", "won");
+    el.result.className = "result";
+    el.resultText.textContent = "";
+  }
+
   var lastRendered = { player: null, n: 0 };
   function renderSteps(){
     el.stepList.innerHTML = "";
@@ -2018,8 +2083,13 @@
     for (var i = 0; i < upTo; i++){
       var s = state.currentSteps[i];
       var li = document.createElement("li");
-      li.innerHTML = '<span class="yr">' + s.left + '</span>' +
-        '<span class="info"><b>' + s.title + '</b>' + (s.sub ? '<span>' + s.sub + '</span>' : '') + '</span>';
+      // Evidenziata solo l'ultima scoperta, mentre si gioca passo dopo passo.
+      var isNew = revealMode === "step" && !state.resolved && i === upTo - 1;
+      if (isNew) li.className = "new";
+      li.innerHTML = shirtSvg({ width: 44, number: i + 1, fill: isNew ? "#C9A227" : "#1F4D39", ink: isNew ? "#14261F" : "#FFFFFF" }) +
+        '<span class="info"><b>' + s.title + '</b>' + (s.sub ? '<span>' + s.sub + '</span>' : '') + '</span>' +
+        // Nel palmares il nome del trofeo è già nel testo.
+        (contentMode === "career" ? '<span class="yr">' + s.left + '</span>' : '');
       el.stepList.appendChild(li);
     }
     // Contatore "N tappe su M" tolto su richiesta - non viene più mostrato.
@@ -2030,7 +2100,7 @@
     var same = lastRendered.player === state.current;
     var added = same && upTo > lastRendered.n;
     lastRendered = { player: state.current, n: upTo };
-    if (added && el.nextStepBtn && el.stepList.lastElementChild) {
+    if (added && !state.resolved && el.nextStepBtn && el.stepList.lastElementChild) {
       var smooth = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
       window.requestAnimationFrame(function(){
         try {
@@ -2106,6 +2176,12 @@
   });
   function hideFeedback(){ el.feedback.className = "feedback"; el.feedback.textContent = ""; }
 
+  // Nel menu il nome del gioco è scritto in grande; durante la partita c'è "Chi è?".
+  function updateHeading(inMenu){
+    el.sbTitle.style.visibility = inMenu ? "hidden" : "";
+    el.sbWho.textContent = inMenu ? t("title") : t("whoIsIt");
+    el.sbSub.style.display = inMenu ? "" : "none";
+  }
   function showPanel(which){
     el.setupPanel.style.display = which === "setup" ? "block" : "none";
     el.handoffPanel.style.display = which === "handoff" ? "block" : "none";
@@ -2113,6 +2189,8 @@
     el.gamePanel.style.display = which === "game" ? "block" : "none";
     el.payPanel.style.display = which === "pay" ? "block" : "none";
     if (which === "setup") refreshAccessUi();
+    if (which !== "game") hideResult();
+    updateHeading(which === "setup");
     el.backBtn.style.display = which === "setup" ? "none" : "block";
   }
 
@@ -2229,6 +2307,7 @@
     if (matchType === "solo" && !allowed(startRound)) return;
     state.pool = getPool();
     hideFeedback();
+    hideResult();
     el.guessInput.value = "";
     state.wrongGuesses = 0;
     state.hints = {};
@@ -2308,8 +2387,8 @@
     if (guessMatches(state.current, guess)){
       var points = computeScore();
       if (matchType === "solo"){ state.score += points; state.streak += 1; }
-      showFeedback("correct", t("correctFeedback")(displayNameOf(state.current), points));
       endRound(true, points);
+      showResult(true, t("correctFeedback")(displayNameOf(state.current), points), points);
     } else {
       state.wrongGuesses += 1;
       if (matchType === "solo") state.streak = 0;
@@ -2322,9 +2401,8 @@
     if (!state.current || state.resolved) return;
     if (matchType === "solo") state.streak = 0;
     state.stepsShown = state.currentSteps.length;
-    renderSteps();
-    showFeedback("reveal", t("revealFeedback")(displayNameOf(state.current), nationalityOf(state.current)));
     endRound(false, 0);
+    showResult(false, t("revealFeedback")(displayNameOf(state.current), nationalityOf(state.current)));
   }
   function nextStep(){
     if (!state.current || state.resolved || revealMode !== "step") return;
@@ -2388,21 +2466,32 @@
     var shown = displayNameOf(p), words = shown.split(" ").filter(Boolean), at;
     var letter = function(w){ return compact(w).charAt(0).toUpperCase(); };
     if (Object.prototype.hasOwnProperty.call(SURNAME_STARTS, shown)){
-      return SURNAME_STARTS[shown] ? { letter: letter(SURNAME_STARTS[shown]), single: false } : null;
+      return SURNAME_STARTS[shown] ? { letter: letter(SURNAME_STARTS[shown]), single: false, name: words.slice(words.indexOf(SURNAME_STARTS[shown])).join(" ") } : null;
     }
     // Senza nome pubblico c'è solo quello anagrafico: se è lungo, non si sa quale pezzo sia noto.
     if (!p.displayName && words.length > 2) return null;
     while (words.length > 1 && /^(junior|jr)$/.test(compact(words[words.length - 1]))) words.pop();
     if (!words.length) return null;
-    if (words.length === 1) return { letter: letter(words[0]), single: true };
+    if (words.length === 1) return { letter: letter(words[0]), single: true, name: words[0] };
     // Cognome scritto per primo (Corea, Cina): il nome anagrafico ha l'ordine opposto.
     var legal = (p.name || "").split(" ");
     if (words.length === 2 && legal.length === 2 && compact(words[0]) === compact(legal[1]) && compact(words[1]) === compact(legal[0])){
-      return { letter: letter(words[0]), single: false };
+      return { letter: letter(words[0]), single: false, name: words[0] };
     }
     at = words.length - 1;
     while (at > 1 && SURNAME_PARTICLES.test(compact(words[at - 1]))) at--;
-    return { letter: letter(words[at]), single: false };
+    return { letter: letter(words[at]), single: false, name: words.slice(at).join(" ") };
+  }
+  // Senza un cognome sicuro la maglia resta senza nome: quello intero è scritto sotto.
+  function shirtNameOf(p){
+    var i = initialOf(p);
+    if (!i) return "";
+    var words = i.name.split(" "), n = 1;
+    if (i.name.length > 16){ // troppo lungo per leggersi: solo il primo cognome
+      while (n < words.length && SURNAME_PARTICLES.test(compact(words[n - 1]))) n++;
+      words = words.slice(0, n);
+    }
+    return words.join(" ").toUpperCase();
   }
 
   function renderHints(){
@@ -2495,7 +2584,6 @@
     state.resolved = true;
     refreshReportLabel();
     state.stepsShown = state.currentSteps.length;
-    renderSteps();
     el.nextStepBtn.disabled = true;
     el.partySkipBtn.disabled = true;
     el.partyGuessRow.style.display = "none";
@@ -2503,9 +2591,9 @@
     el.partyPickerChips.querySelectorAll("button").forEach(function(b){ b.disabled = true; });
     if (awardIdx >= 0){
       matchPlayers[awardIdx].score += 1;
-      showFeedback("correct", t("partyCorrect")(matchPlayers[awardIdx].name, displayNameOf(state.current)));
+      showResult(true, t("partyCorrect")(matchPlayers[awardIdx].name, displayNameOf(state.current)), 1);
     } else {
-      showFeedback("reveal", t("partyReveal")(displayNameOf(state.current)));
+      showResult(false, t("partyReveal")(displayNameOf(state.current)));
     }
     updateScoreboard();
     el.newRoundBtn.style.display = "block";
