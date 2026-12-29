@@ -11860,21 +11860,11 @@
     },
     "2776": {
       "name": "John Ogochukwu Ogu",
-      "wikipediaTitle": "Jô (footballer, born 1988)",
+      "wikipediaTitle": "John Ogu",
       "verdict": "ok",
-      "missingFraction": 0.05,
-      "missing": [
-        {
-          "team": "Luverdense",
-          "from": 2008,
-          "to": 2008,
-          "position": "centrale",
-          "apps": null,
-          "goals": null
-        }
-      ],
-      "checkedAt": "2026-09-28T12:24:04.470Z",
-      "riparatoIl": "2026-12-29"
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "2777": {
       "name": "Isaac Success Ajayi",
@@ -16185,6 +16175,14 @@
       ],
       "checkedAt": "2026-09-25T14:00:48.236Z",
       "filledFromWikipediaAt": "2026-10-05T13:32:24.330Z"
+    },
+    "9576": {
+      "name": "Pedro Henryque Pereira dos Santos",
+      "wikipediaTitle": "Pedro Henryque Pereira dos Santos",
+      "verdict": "ok",
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "9602": {
       "name": "Patrick William Sá de Oliveira",
@@ -25969,6 +25967,14 @@
       "missingFraction": 0,
       "missing": [],
       "checkedAt": "2026-09-28T14:05:21.879Z"
+    },
+    "20924": {
+      "name": "Vagner José Dias Gonçalves",
+      "wikipediaTitle": "Vagner Gonçalves (Cape Verdean footballer)",
+      "verdict": "ok",
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "20925": {
       "name": "Vincent Marchetti",
@@ -42262,6 +42268,14 @@
       "missing": [],
       "checkedAt": "2026-10-04T20:33:04.864Z"
     },
+    "41182": {
+      "name": "Victor Emanuel Araújo Ferreira",
+      "wikipediaTitle": "Vitó Ferreira",
+      "verdict": "ok",
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
+    },
     "41183": {
       "name": "Filipe Augusto Carvalho Souza",
       "wikipediaTitle": "Filipe Augusto",
@@ -43135,6 +43149,14 @@
       "missingFraction": 0,
       "missing": [],
       "checkedAt": "2026-10-04T19:58:14.701Z"
+    },
+    "41328": {
+      "name": "Carlos dos Santos Rodrigues",
+      "wikipediaTitle": "Carlos Ponck",
+      "verdict": "ok",
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "41329": {
       "name": "Diego Fortunato Santos Queiroz",
@@ -63131,6 +63153,14 @@
       "missing": [],
       "checkedAt": "2026-10-04T18:02:29.815Z"
     },
+    "96651": {
+      "name": "Richard Ofori",
+      "wikipediaTitle": "Richard Ofori (defender)",
+      "verdict": "ok",
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
+    },
     "96654": {
       "name": "Pedro Manuel Mendes Ribeiro",
       "wikipediaTitle": "Pedro Ribeiro (footballer, born 1983)",
@@ -63555,101 +63585,11 @@
     },
     "102731": {
       "name": "Didier Yves Drogba Tébily",
-      "wikipediaTitle": "Didier Yves Drogba Tébily",
+      "wikipediaTitle": "Didier Drogba",
       "verdict": "ok",
-      "missingFraction": 0.92,
-      "missing": [
-        {
-          "team": "Universal",
-          "from": 2007,
-          "to": 2007,
-          "position": "centrale",
-          "apps": null,
-          "goals": 1
-        },
-        {
-          "team": "Atlético Mineiro",
-          "from": 2011,
-          "to": 2011,
-          "position": "centrale",
-          "apps": 2,
-          "goals": 0
-        },
-        {
-          "team": "CSA",
-          "from": 2016,
-          "to": 2016,
-          "position": "centrale",
-          "apps": 26,
-          "goals": 0
-        },
-        {
-          "team": "ABC",
-          "from": 2016,
-          "to": 2016,
-          "position": "centrale",
-          "apps": 1,
-          "goals": 0
-        },
-        {
-          "team": "CSA",
-          "from": 2016,
-          "to": 2020,
-          "position": "centrale",
-          "apps": 146,
-          "goals": 25
-        },
-        {
-          "team": "Santa Cruz",
-          "from": 2020,
-          "to": 2021,
-          "position": "centrale",
-          "apps": 45,
-          "goals": 6
-        },
-        {
-          "team": "Brasiliense",
-          "from": 2021,
-          "to": 2021,
-          "position": "centrale",
-          "apps": 26,
-          "goals": 3
-        },
-        {
-          "team": "CSA",
-          "from": 2021,
-          "to": 2022,
-          "position": "centrale",
-          "apps": 23,
-          "goals": 3
-        },
-        {
-          "team": "ASA",
-          "from": 2022,
-          "to": 2022,
-          "position": "centrale",
-          "apps": 6,
-          "goals": 0
-        },
-        {
-          "team": "Atlético Catarinense",
-          "from": 2023,
-          "to": 2023,
-          "position": "centrale",
-          "apps": 5,
-          "goals": 0
-        },
-        {
-          "team": "ASA",
-          "from": 2023,
-          "to": 2023,
-          "position": "finale",
-          "apps": 20,
-          "goals": 1
-        }
-      ],
-      "checkedAt": "2026-09-24T19:25:17.551Z",
-      "filledFromWikipediaAt": "2026-10-05T13:32:24.345Z"
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "102748": {
       "name": "Joe Cole",
@@ -70524,197 +70464,11 @@
     },
     "115219": {
       "name": "Walter Adrián Samuel Luján",
-      "wikipediaTitle": "Walter",
+      "wikipediaTitle": "Walter Samuel",
       "verdict": "ok",
-      "missingFraction": 0.96,
-      "missing": [
-        {
-          "team": "São José-RS",
-          "from": 2007,
-          "to": 2007,
-          "position": "iniziale",
-          "apps": 8,
-          "goals": 0
-        },
-        {
-          "team": "Porto",
-          "from": 2010,
-          "to": 2019,
-          "position": "centrale",
-          "apps": 19,
-          "goals": 7
-        },
-        {
-          "team": "Cruzeiro",
-          "from": 2012,
-          "to": 2012,
-          "position": "centrale",
-          "apps": 8,
-          "goals": 2
-        },
-        {
-          "team": "Goiás",
-          "from": 2012,
-          "to": 2013,
-          "position": "centrale",
-          "apps": 74,
-          "goals": 40
-        },
-        {
-          "team": "Fluminense",
-          "from": 2014,
-          "to": 2014,
-          "position": "centrale",
-          "apps": 44,
-          "goals": 8
-        },
-        {
-          "team": "Athletico Paranaense",
-          "from": 2015,
-          "to": 2016,
-          "position": "centrale",
-          "apps": 59,
-          "goals": 13
-        },
-        {
-          "team": "Goiás",
-          "from": 2016,
-          "to": 2017,
-          "position": "centrale",
-          "apps": 15,
-          "goals": 3
-        },
-        {
-          "team": "Atlético Goianiense",
-          "from": 2017,
-          "to": 2017,
-          "position": "centrale",
-          "apps": 25,
-          "goals": 5
-        },
-        {
-          "team": "Paysandu",
-          "from": 2018,
-          "to": 2018,
-          "position": "centrale",
-          "apps": 8,
-          "goals": 1
-        },
-        {
-          "team": "CSA",
-          "from": 2018,
-          "to": 2018,
-          "position": "centrale",
-          "apps": 15,
-          "goals": 2
-        },
-        {
-          "team": "Athletico Paranaense",
-          "from": 2020,
-          "to": 2021,
-          "position": "centrale",
-          "apps": 17,
-          "goals": 0
-        },
-        {
-          "team": "Vitória",
-          "from": 2021,
-          "to": 2021,
-          "position": "centrale",
-          "apps": 2,
-          "goals": 0
-        },
-        {
-          "team": "São Caetano",
-          "from": 2021,
-          "to": 2021,
-          "position": "centrale",
-          "apps": 6,
-          "goals": 0
-        },
-        {
-          "team": "Botafogo-SP",
-          "from": 2021,
-          "to": 2021,
-          "position": "centrale",
-          "apps": 11,
-          "goals": 3
-        },
-        {
-          "team": "Santa Cruz",
-          "from": 2022,
-          "to": 2022,
-          "position": "centrale",
-          "apps": 8,
-          "goals": 3
-        },
-        {
-          "team": "Amazonas",
-          "from": 2022,
-          "to": 2022,
-          "position": "centrale",
-          "apps": 2,
-          "goals": 0
-        },
-        {
-          "team": "Goiânia",
-          "from": 2022,
-          "to": 2022,
-          "position": "centrale",
-          "apps": 6,
-          "goals": 0
-        },
-        {
-          "team": "Afogados",
-          "from": 2023,
-          "to": 2023,
-          "position": "centrale",
-          "apps": 5,
-          "goals": 1
-        },
-        {
-          "team": "Pelotas",
-          "from": 2023,
-          "to": 2023,
-          "position": "centrale",
-          "apps": 4,
-          "goals": 0
-        },
-        {
-          "team": "São Borja",
-          "from": 2023,
-          "to": 2023,
-          "position": "centrale",
-          "apps": 1,
-          "goals": 0
-        },
-        {
-          "team": "Rolim de Moura",
-          "from": 2024,
-          "to": 2024,
-          "position": "centrale",
-          "apps": 1,
-          "goals": 0
-        },
-        {
-          "team": "Guarany-AL",
-          "from": 2025,
-          "to": 2025,
-          "position": "centrale",
-          "apps": 2,
-          "goals": 0
-        },
-        {
-          "team": "Tupy",
-          "from": 2025,
-          "to": 2025,
-          "position": "finale",
-          "apps": null,
-          "goals": 0
-        }
-      ],
-      "checkedAt": "2026-09-24T23:04:13.225Z",
-      "filledFromWikipediaAt": "2026-10-05T13:32:24.348Z"
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "115221": {
       "name": "Daniele Portanova",
@@ -72797,6 +72551,14 @@
       ],
       "checkedAt": "2026-09-28T13:42:04.535Z",
       "riparatoIl": "2026-12-29"
+    },
+    "116557": {
+      "name": "Jeferson Miguel da Silva",
+      "wikipediaTitle": "Jeferson Miguel da Silva",
+      "verdict": "ok",
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "116566": {
       "name": "Hugo Miguel Ribeiro Leal",
@@ -81320,21 +81082,11 @@
     },
     "208311": {
       "name": "Paulo Victor Ferreira de Jesus",
-      "wikipediaTitle": "Paulo Victor (footballer, born 2001)",
+      "wikipediaTitle": "Paulo Victor Ferreira de Jesus",
       "verdict": "ok",
-      "missingFraction": 0.13,
-      "missing": [
-        {
-          "team": "Internacional",
-          "from": 2021,
-          "to": 2024,
-          "position": "centrale",
-          "apps": 27,
-          "goals": 0
-        }
-      ],
-      "checkedAt": "2026-09-29T13:06:17.323Z",
-      "filledFromWikipediaAt": "2026-10-10T21:51:24.694Z"
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "214310": {
       "name": "Nathaniel Adjei",
@@ -86244,6 +85996,14 @@
       "missing": [],
       "checkedAt": "2026-09-29T07:10:18.035Z"
     },
+    "363216": {
+      "name": "Gonçalo Moura Oliveira",
+      "wikipediaTitle": "Gonçalo Moura Oliveira",
+      "verdict": "ok",
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
+    },
     "363691": {
       "name": "João Victor Tornich",
       "wikipediaTitle": "Alemão (footballer, born November 2002)",
@@ -87979,6 +87739,14 @@
       "missingFraction": 0,
       "missing": [],
       "checkedAt": "2026-09-29T16:15:18.658Z"
+    },
+    "484311": {
+      "name": "Alexandre Mussolo Sola",
+      "wikipediaTitle": "Alexandre Mussolo Sola",
+      "verdict": "ok",
+      "missingFraction": 0,
+      "missing": [],
+      "checkedAt": "2026-12-29T15:40:00.000Z"
     },
     "491248": {
       "name": "Jan Virgili Tenas",

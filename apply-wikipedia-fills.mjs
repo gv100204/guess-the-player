@@ -163,6 +163,13 @@ async function main() {
     const p = byId.get(id);
     if (!p) continue;
     const missing = entry.missing || [];
+    // Quasi tutta la pagina non combacia con le stagioni che abbiamo: di solito è
+    // un'altra persona (Drogba aveva la carriera di un giocatore brasiliano).
+    const ownSeasons = (p.seasonRecords || []).filter((r) => r.blockToYear == null && r.club && r.apps > 0).length;
+    if (missing.length > 0 && entry.missingFraction >= 0.8 && ownSeasons >= 5) {
+      console.log(`Da controllare a mano, forse è un omonimo: ${p.name} (${id}) -> ${entry.wikipediaTitle}`);
+      continue;
+    }
     let touchedThisPlayer = false;
     let allMissingResolved = true; // resta true solo se OGNI tappa mancante è stata aggiunta o era già presente
 
