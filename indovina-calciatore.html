@@ -860,19 +860,19 @@
   };
 
   var LEAGUE_LABELS = {
-    seriea: { it: "Serie A", en: "Serie A" },
-    pl: { it: "Premier League", en: "Premier League" },
-    laliga: { it: "Liga (Spagna)", en: "La Liga (Spain)" },
-    bundesliga: { it: "Bundesliga", en: "Bundesliga" },
-    ligue1: { it: "Ligue 1", en: "Ligue 1" },
-    liga_pt: { it: "Liga Portugal", en: "Primeira Liga (Portugal)" }
+    seriea: { it: "Serie A", en: "Serie A", fr: "Serie A", es: "Serie A", de: "Serie A", pt: "Serie A" },
+    pl: { it: "Premier League", en: "Premier League", fr: "Premier League", es: "Premier League", de: "Premier League", pt: "Premier League" },
+    laliga: { it: "Liga (Spagna)", en: "La Liga (Spain)", fr: "Liga (Espagne)", es: "LaLiga (España)", de: "La Liga (Spanien)", pt: "La Liga (Espanha)" },
+    bundesliga: { it: "Bundesliga", en: "Bundesliga", fr: "Bundesliga", es: "Bundesliga", de: "Bundesliga", pt: "Bundesliga" },
+    ligue1: { it: "Ligue 1", en: "Ligue 1", fr: "Ligue 1", es: "Ligue 1", de: "Ligue 1", pt: "Ligue 1" },
+    liga_pt: { it: "Liga Portugal", en: "Primeira Liga (Portugal)", fr: "Liga Portugal", es: "Liga Portugal", de: "Liga Portugal", pt: "Liga Portugal" }
     // Tolti per adesso: MLS, Süper Lig (Turchia), Saudi Pro League, Qatar
     // Stars League, Brasileirão, Ekstraklasa (Polonia).
   };
   // Le stesse etichette servono anche in modalità Palmares (competizioni vinte).
   var COMP_LABELS = Object.assign({
-    wc: { it: "Mondiali", en: "World Cup" },
-    intl: { it: "Europei / Copa América", en: "Euros / Copa América" }
+    wc: { it: "Mondiali", en: "World Cup", fr: "Coupe du monde", es: "Mundial", de: "Weltmeisterschaft", pt: "Mundial" },
+    intl: { it: "Europei / Copa América", en: "Euros / Copa América", fr: "Euro / Copa América", es: "Eurocopa / Copa América", de: "EM / Copa América", pt: "Europeu / Copa América" }
   }, LEAGUE_LABELS);
 
   function leagueLabel(id, lang){ return (LEAGUE_LABELS[id] && LEAGUE_LABELS[id][lang]) || id; }
