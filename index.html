@@ -1031,6 +1031,12 @@
   var roundsDone = 0;
   var totalRounds = 0;
   var usedPlayerNames = new Set();
+  // Giocatori già usciti su questo dispositivo, dal più vecchio al più recente.
+  // Resta salvato tra una partita e l'altra: senza, ogni partita nuova
+  // ripartiva dal mazzo intero e i giocatori di ieri potevano tornare subito.
+  var SEEN_KEY = "manyshirts_seen_players";
+  var seenPlayers = safeGet(SEEN_KEY);
+  if (!Array.isArray(seenPlayers)) seenPlayers = [];
 
   var state = { pool: [], current: null, currentSteps: [], stepsShown: 0, score: 0, streak: 0, best: 0, wrongGuesses: 0, hintUsed: false, resolved: false };
 
@@ -1697,6 +1703,24 @@
     return val % max;
   }
 
+  // Tra i giocatori disponibili tiene quelli mai usciti; se sono usciti tutti,
+  // la metà che non si vede da più tempo.
+  function leastSeen(players){
+    var order = new Map();
+    seenPlayers.forEach(function(id, i){ order.set(id, i); });
+    var unseen = players.filter(function(p){ return !order.has(p.id || p.name); });
+    if (unseen.length > 0) return unseen;
+    return players.slice()
+      .sort(function(a, b){ return order.get(a.id || a.name) - order.get(b.id || b.name); })
+      .slice(0, Math.ceil(players.length / 2));
+  }
+  function markSeen(p){
+    var id = p.id || p.name;
+    seenPlayers = seenPlayers.filter(function(x){ return x !== id; });
+    seenPlayers.push(id);
+    safeSet(SEEN_KEY, seenPlayers);
+  }
+
   // Nome da mostrare: quello pubblico/comune preso da Wikipedia
   // (displayName, es. "Pepe Reina") se lo abbiamo, altrimenti il nome
   // legale completo salvato nei dati grezzi (name).
@@ -1997,9 +2021,11 @@
     var available = state.pool.filter(function(p){ return !usedPlayerNames.has(p.name); });
     var repeatedCycle = false;
     if (available.length === 0){ usedPlayerNames.clear(); available = state.pool; repeatedCycle = true; }
+    available = leastSeen(available);
     var idx = secureRandomInt(available.length);
     state.current = available[idx];
     usedPlayerNames.add(state.current.name);
+    markSeen(state.current);
     state.currentSteps = buildSteps(state.current);
     state.stepsShown = revealMode === "all" ? state.currentSteps.length : 1;
     renderSteps();
