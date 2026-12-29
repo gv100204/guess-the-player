@@ -1814,6 +1814,9 @@
     return c.apps < 10 || c.goals / c.apps >= 0.5;
   }
 
+  // Nomi che la fonte dei dati scrive in modo diverso da quello vero.
+  var CLUB_NAMES = { "Cracovia Krakow": "Cracovia" };
+
   function buildSteps(p){
     if (contentMode === "career"){
       // L'anno di fine di una tappa è l'anno in cui finisce la stagione: chi
@@ -1839,7 +1842,7 @@
           var ym = String(c.years).match(/^(\d{4})(?:\s*[\u2013-]\s*(\d{4}))?$/);
           if (ym && (Number(ym[2] || ym[1]) > seasonNow || (c.current === true && Number(ym[2] || ym[1]) >= seasonNow))) yrs = ym[1] + "\u2013" + t("yearsPresent");
         }
-        return { left: yrs, title: String(c.club).replace(/\s*\(\s*\)/g, ""), sub: sub };
+        return { left: yrs, title: String(CLUB_NAMES[c.club] || c.club).replace(/\s*\(\s*\)/g, ""), sub: sub };
       });
     }
     // Ordine cronologico: il trofeo vinto per la prima volta più presto va
