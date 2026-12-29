@@ -1933,7 +1933,9 @@
   // (displayName, es. "Pepe Reina") se lo abbiamo, altrimenti il nome
   // legale completo salvato nei dati grezzi (name).
   function displayNameOf(p){
-    return (p && p.displayName) || (p && p.name) || "";
+    // La "ı" turca senza punto accanto a una "l" non si legge ("Yıldız" sembra
+    // "Yldiz"): si mostra "Yildiz". Le risposte accettate non cambiano.
+    return ((p && p.displayName) || (p && p.name) || "").replace(/ı/g, "i");
   }
 
   // La risposta scritta viene accettata se combacia con il nome legale
