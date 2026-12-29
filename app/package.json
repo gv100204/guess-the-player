@@ -11,7 +11,9 @@
     "@capacitor/android": "^8.5.3",
     "@capacitor/cli": "^8.5.3",
     "@capacitor/core": "^8.5.3",
-    "@capacitor/ios": "^8.5.3"
+    "@capacitor/ios": "^8.5.3",
+    "@capgo/native-purchases": "8.11.2",
+    "many-shirts-memoria": "file:memoria"
   },
   "devDependencies": {
     "@capacitor/assets": "^3.0.5"

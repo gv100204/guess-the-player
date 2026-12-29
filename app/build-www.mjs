@@ -26,10 +26,15 @@ let html = await fs.readFile(GAME_FILE, "utf-8");
 const marker = "<script>";
 const idx = html.indexOf(marker);
 if (idx < 0) throw new Error("Non trovo il tag <script> nel gioco.");
-const inject = '<script>window.MANYSHIRTS_DATA_BASE = "./data/";</script>\n';
+// --senza-limiti: app di prova in cui si gioca senza limiti e senza acquisti.
+const unlimited = args.includes("--senza-limiti");
+const inject = '<script>window.MANYSHIRTS_APP = true; window.MANYSHIRTS_DATA_BASE = "./data/";</script>\n' +
+  (unlimited ? "" : '<script src="store-adapter.js"></script>\n');
 html = html.slice(0, idx) + inject + html.slice(idx);
 await fs.writeFile(path.join(WWW, "index.html"), html, "utf-8");
+if (!unlimited) await fs.copyFile(path.join(here, "store-adapter.js"), path.join(WWW, "store-adapter.js"));
 console.log("Gioco copiato in www/index.html");
+console.log(unlimited ? "Senza limiti: solo per provare" : "Con prova gratis e sblocco");
 
 const manifestText = await getText("manifest.json");
 await fs.writeFile(path.join(DATA, "manifest.json"), manifestText, "utf-8");

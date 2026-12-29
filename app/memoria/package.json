@@ -1,0 +1,9 @@
+{
+  "name": "many-shirts-memoria",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Un solo testo che resta sul telefono anche se si disinstalla l'app",
+  "files": ["android", "ios", "Package.swift"],
+  "peerDependencies": { "@capacitor/core": "^8.0.0" },
+  "capacitor": { "ios": { "src": "ios" }, "android": { "src": "android" } }
+}
