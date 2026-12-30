@@ -9,11 +9,13 @@
 // "Aris" da solo può essere Salonicco o Limassol, quindi qui non è un alias
 // generale come CLUB_ALIASES. L'elenco viene dai casi in cui le due righe di
 // uno stesso giocatore hanno presenze e gol identici, controllati a mano.
-// Il primo nome di ogni riga è quello mostrato nel gioco.
+// Il primo nome di ogni riga è quello mostrato nel gioco. Se il club ha cambiato
+// nome nel tempo (RENAMED), vale quello che Wikipedia usa in quella carriera.
 // ---------------------------------------------------------------------------
 
 const SAME_CLUB = `
 Waasland-Beveren|SK Beveren
+Pergolettese|Pizzighettone
 Estrela da Amadora|Estrela|Estrela Amadora|Estrela Calheta
 FCSB|Steaua București
 Nea Salamina|Nea Salamis
@@ -369,8 +371,18 @@ Standard de Liège 16|Standard Liège II
 Pro Vasto|Vastese
 Sonora|Cimarrones
 Gaziantep BB|Gaziantep FK
-Pergolettese|Pizzighettone
 Harrisburg City Islanders|Penn`;
+
+// Primi nomi delle righe di SAME_CLUB in cui i nomi sono di epoche diverse.
+const RENAMED = new Set(`Pergolettese|FCSB|Odisha|Hebei China Fortune|WSG Tirol|Shanghai Port|Paris 13 Atletico|Dalian Professional|CF Montréal|Chania|Shenzhen FC
+Tianjin Jinmen Tiger|Akhisarspor|Morelia|Qingdao Hainiu|Costa Brava|Internacional de Bogotá|Shijiazhuang Ever Bright|Lion City Sailors
+Akhmat Grozny|Tianjin Tianhai|Fehérvár|Guangzhou City|Osmanlıspor|Qingdao West Coast|Bethlehem Steel|Almere City FC|Club NXT|Pafos|Zhejiang
+Gaziantep FK|Șelimbăr|RSCA Futures|Guizhou Hengfeng|AFC Eskilstuna|Monts d'Or Azergues|İstanbul Başakşehir|Muscelul Câmpulung
+Daejeon Hana Citizen|Wuhan Zall|Henan Songshan Longmen|Red Bull Bragantino|ATK|Guizhou Renhe|Yanbian Funde|Hammarby TFF|Urartu|Astra Giurgiu
+Viktoria Berlin|Bruk-Bet Termalica|Menemenspor|Illichivets Mariupol|Türkgücü München|Saburtalo Tbilisi|Al-Duhail|Keşla|Qingdao FC|Reus
+Jiangsu Suning|Athletico Marseille|Riteriai|TOP Oss|Santa Rita|J. Malucelli|Shijiazhuang Gongfu|Hapoel Nof HaGalil|SKA-Khabarovsk
+Orange County SC|Persikabo 1973|Malut United|Shandong Taishan|Ventura County|Chungnam Asan|Dalian Yingbo|Ulsan HD|Waasland-Beveren
+Royal Excel Mouscron|Guangxi Pingguo Haliao|Rockdale Ilinden|RWDM|San Marino|Interblock|Zenit`.split(/[|\n]/));
 
 export function createClubUnifier(normClub, clubsMatchLoose, isReserveOf) {
   const load = (text) => {
@@ -393,6 +405,11 @@ export function createClubUnifier(normClub, clubsMatchLoose, isReserveOf) {
   };
   // Stesso nome scritto con o senza accenti e sigle, oppure nella tabella.
   const isSame = (a, b) => normClub(a) === normClub(b) || shared(same, a, b) != null;
+  // Due sigle spagnole diverse sono due club diversi: SD Logroñés e UD Logroñés.
+  const sigla = (x) => /^(SD|UD|CD|AD) /.exec(x)?.[1];
+  const loose = (a, b) => clubsMatchLoose(normClub(a), normClub(b)) && !(sigla(a) && sigla(b) && sigla(a) !== sigla(b)); // "Trapani" e "Trapani 1905"
+  const shown = { "Argentinos JRS": "Argentinos Juniors", "U. Catolica": "Universidad Católica" };
+  const accents = (x) => (x.match(/[^\x00-\x7f]/g) || []).length;
 
   const isWikiBlock = (r) => r.blockToYear != null && r.source === "wikipedia";
   const totals = (rows) => rows.reduce((t, r) => [t[0] + (r.apps || 0), t[1] + (r.goals || 0)], [0, 0]);
@@ -401,14 +418,14 @@ export function createClubUnifier(normClub, clubsMatchLoose, isReserveOf) {
   // nome: true se è inutile. Le righe stagione per stagione valgono di più.
   function repeats(b, records, matches, line) {
     if (b.apps == null) return null;
-    const twins = records.filter((r) => r !== b && normClub(r.club) !== normClub(b.club) && matches(r.club, b.club));
+    const twins = records.filter((r) => r !== b && matches(r.club, b.club));
     const near = twins.filter((r) => r.season >= b.season - 1 && r.season <= b.blockToYear && (r.blockToYear ?? r.season) <= b.blockToYear + 1);
     // le stesse presenze e gli stessi gol, in tutto o in una parte continua
     for (let i = 0; b.apps > 0 && i < near.length; i++) for (let j = i + 1; j <= near.length; j++) {
       const [a, g] = totals(near.slice(i, j));
       if (a === b.apps && g === (b.goals || 0)) return near.slice(i, j);
     }
-    const rows = twins.filter((r) => r.blockToYear == null && r.apps > 0);
+    const rows = twins.filter((r) => r.blockToYear == null && r.apps > 0 && normClub(r.club) !== normClub(b.club));
     // le nostre righe coprono tutte le stagioni del blocco
     const has = new Set(rows.map((r) => r.season));
     let covered = true;
@@ -416,23 +433,34 @@ export function createClubUnifier(normClub, clubsMatchLoose, isReserveOf) {
     // o bastano da sole a spiegare il totale di quella riga di Wikipedia
     const own = line ? rows.filter((r) => r.season >= line.from - 1 && r.season <= line.to) : [];
     const explained = own.length > 0 && own[0].season <= b.season && totals(own)[0] >= b.apps;
-    if (explained || (covered && (!line || totals(own)[0] >= 0.8 * b.apps))) return rows;
+    // tappa aperta ("2022–"): il totale arriva fino a oggi, ma il blocco copre solo il primo anno (Vydra)
+    const open = line && line.from === line.to && line.to === b.blockToYear && rows.some((r) => r.season > line.to);
+    if (explained || (covered && open) || (covered && (!line || totals(own)[0] >= 0.8 * b.apps))) return rows;
     return null;
   }
 
   function unifyClubs(rec) {
     const all = rec.seasonRecords || [];
     const clubs = [...new Set(all.map((r) => r.club).filter(Boolean))];
-    if (clubs.length < 2) return rec;
     let hit = false;
     const wiki = rec.wikiEntries;
+    // Tra due grafie: prima quella con gli accenti, poi quella delle stagioni giocate ("1. FC Köln", non "1. Köln"), poi la più corta.
+    const ours = new Set(all.filter((r) => !r.source && r.apps > 0).map((r) => r.club));
+    const better = (x) => 2 * accents(x) + (ours.has(x) ? 1 : 0);
     const wikiTeams = Array.isArray(wiki) ? [...new Set(wiki.map((e) => e.team))] : [];
     const rename = new Map(), renameWiki = new Map();
     for (const a of clubs) {
       for (const b of clubs) {
         if (a === b || normClub(a) === normClub(b)) continue;
         const g = shared(same, a, b);
-        if (g) { rename.set(normClub(a), g); hit = true; }
+        if (g) {
+          const inWiki = RENAMED.has(g) ? wikiTeams.filter((t) => shared(same, t, a) === g) : [];
+          rename.set(normClub(a), inWiki.length === 1 ? inWiki[0] : g);
+          hit = true;
+        } else if (loose(a, b) && !rename.has(normClub(a))) {
+          rename.set(normClub(a), [a, b].sort((x, y) => better(y) - better(x) || x.length - y.length || (x < y ? -1 : 1))[0]);
+          hit = true;
+        }
         else if (shared(maybe, a, b)) hit = true;
       }
     }
@@ -445,10 +473,11 @@ export function createClubUnifier(normClub, clubsMatchLoose, isReserveOf) {
       const to = rename.get(normClub(twin)) || twin;
       if (normClub(to) !== normClub(t)) renameWiki.set(t, to);
     }
+    if (all.some(isWikiBlock)) hit = hit || all.some((b) => isWikiBlock(b) && all.some((r) => r !== b && r.apps > 0 && r.apps === b.apps && normClub(r.club) === normClub(b.club)));
     if (!hit && renameWiki.size === 0) return rec;
     const sorted = [...all].sort((x, y) => x.season - y.season);
     const drop = new Set(), added = [];
-    const anySame = (x, y) => shared(same, x, y) != null || shared(maybe, x, y) != null;
+    const anySame = (x, y) => normClub(x) === normClub(y) || loose(x, y) || shared(same, x, y) != null || shared(maybe, x, y) != null;
     for (const b of hit ? sorted : []) {
       if (!isWikiBlock(b)) continue;
       const line = (wiki || []).find((e) => normClub(e.team) === normClub(b.club) && e.apps === b.apps && e.from <= b.season && e.to >= b.season);
@@ -472,20 +501,19 @@ export function createClubUnifier(normClub, clubsMatchLoose, isReserveOf) {
     return {
       ...rec,
       unified: hit,
-      seasonRecords: all.filter((r) => !drop.has(r)).concat(added).map((r) => (nameOf(r.club) === r.club ? r : { ...r, club: nameOf(r.club), renamed: true })),
+      seasonRecords: all.filter((r) => !drop.has(r)).concat(added).map((r) => (r.club && rename.has(normClub(r.club)) ? { ...r, club: nameOf(r.club), renamed: true } : r)),
       wikiEntries: Array.isArray(wiki) ? wiki.map((e) => (renameWiki.has(e.team) ? { ...e, team: renameWiki.get(e.team) } : e)) : wiki
     };
   }
 
   // Nella stessa carriera un club si scrive sempre uguale ("Penarol" e "Peñarol").
-  const accents = (s) => (s.match(/[^\x00-\x7f]/g) || []).length;
   function sameSpelling(stints) {
     stints.forEach((s, i) => {
-      const twins = stints.filter((x) => normClub(x.club) === normClub(s.club) || clubsMatchLoose(normClub(x.club), normClub(s.club)));
+      const twins = stints.filter((x) => (normClub(x.club) === normClub(s.club) && !(sigla(x.club) && sigla(s.club) && sigla(x.club) !== sigla(s.club))) || loose(x.club, s.club));
       const best = twins.reduce((a, b) => (accents(b.club) > accents(a.club) || (accents(b.club) === accents(a.club) && (b.apps || 0) > (a.apps || 0)) ? b : a));
       s.showAs = best.club;
     });
-    stints.forEach((s) => { s.club = s.showAs; delete s.showAs; });
+    stints.forEach((s) => { s.club = shown[s.showAs] || s.showAs; delete s.showAs; });
     return stints;
   }
 

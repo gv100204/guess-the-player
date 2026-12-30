@@ -570,7 +570,7 @@ function dedupedSeasonRecords(rec){
   // club occupa quegli anni. Se invece le righe normali hanno più presenze
   // del blocco, è il blocco a essere ridondante e viene tolto.
   {
-    const drop = new Set();
+    const drop = new Set(), early = [];
     const rangeOf = (r) => [r.season, r.blockToYear ?? r.season];
     records.filter((r) => r.blockToYear != null).forEach((b) => {
       const nb = normClub(b.club);
@@ -590,11 +590,22 @@ function dedupedSeasonRecords(rec){
       if (b.apps != null && sumApps <= b.apps) {
         inside.forEach((r) => drop.add(r));
         b.stretch = inside.some((r) => r.renamed);
+        const played = inside.find((r) => r.league);
+        if (b.stretch && !b.league && played) { b.league = played.league; b.leagueRaw = played.leagueRaw; b.country = played.country; }
         b.keepTo = Math.max(...inside.map((r) => r.season)); // fin qui abbiamo righe nostre: non va accorciato prima
+        // La nostra ultima stagione finisce l'anno dopo: 74 presenze in due stagioni sono possibili, in una no (Bunjaku, Erfurt);
+        // e chi è rimasto nella squadra dopo l'ultimo mercato ci arriva all'anno dopo (Javi Martínez, Al Bidda).
+        if (b.stretch && (b.apps > 70 * Math.max(1, b.blockToYear - b.season) || inside.some((r) => r.source === "transfers" && r.season === b.keepTo))) b.blockToYear = Math.max(b.blockToYear, b.keepTo + 1);
       }
-      else drop.add(b);
+      else {
+        drop.add(b);
+        // Il club l'aveva già prima delle nostre righe: quegli anni non spariscono (Oliver Christensen, OB dal 2016).
+        const first = inside.reduce((x, r) => (r.season < x.season ? r : x));
+        const busy = records.some((r) => r !== b && r.season < first.season && (r.blockToYear ?? r.season) >= b.season);
+        if (first.renamed && first.season > b.season && !busy) early.push({ ...first, season: b.season, apps: 0, goals: 0 });
+      }
     });
-    if (drop.size > 0) records = records.filter((r) => !drop.has(r));
+    if (drop.size > 0) records = records.filter((r) => !drop.has(r)).concat(early);
   }
 
   // Wikipedia scrive l'anno in cui finisce la tappa ("Milan Futuro 2024-2025",
@@ -1016,7 +1027,7 @@ function finalizeCareer(rec) {
   for (let i = 0; i < stints.length - 1; ) {
     const a = stints[i], b = stints[i + 1];
     const aEnd = a.isBlock ? a.maxYear : a.maxYear + 1;
-    if ((a.isBlock || b.isBlock) && normClub(a.club) === normClub(b.club) && b.minYear <= aEnd) {
+    if ((a.isBlock || b.isBlock) && normClub(a.club) === normClub(b.club) && b.minYear <= aEnd + (b.apps ? 0 : 1)) { // la stagione nuova, ancora senza presenze, continua la tappa
       const blk = a.isBlock ? a : b;
       const other = a.isBlock ? b : a;
       // Se il blocco ha più presenze della riga normale, le comprende già
