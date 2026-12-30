@@ -517,7 +517,7 @@ function dedupedSeasonRecords(rec){
         apps: r.blockToYear != null && r.apps == null ? null : 0,
         goals: r.blockToYear != null && r.apps == null ? null : 0,
         blockToYear: r.blockToYear ?? null, source: r.source || null,
-        ...(r.afterLoan ? { afterLoan: r.afterLoan } : {})
+        ...(r.afterLoan ? { afterLoan: r.afterLoan } : {}), ...(r.renamed ? { renamed: true } : {})
       };
       byKey.set(key, existing);
     }
@@ -586,6 +586,7 @@ function dedupedSeasonRecords(rec){
       const sumApps = inside.reduce((x, r) => x + (r.apps || 0), 0);
       if (b.apps != null && sumApps <= b.apps) {
         inside.forEach((r) => drop.add(r));
+        b.stretch = inside.some((r) => r.renamed);
         b.keepTo = Math.max(...inside.map((r) => r.season)); // fin qui abbiamo righe nostre: non va accorciato prima
       }
       else drop.add(b);
@@ -617,8 +618,14 @@ function dedupedSeasonRecords(rec){
       // meglio il blocco intero (Jota, Celta B 2010-2012 con 4 presenze in prima squadra nel 2010).
       let reach = Math.max(b.season, cut);
       const after = records.filter((r) => r !== b && r.season >= b.season).sort((x, y) => x.season - y.season);
-      after.forEach((r) => { if (r.season <= reach) reach = Math.max(reach, r.blockToYear ?? r.season + 1); });
+      // Un club di una sola stagione, nello stesso anno del blocco, viene mostrato con un anno solo.
+      const oneYear = (r) => r.season === b.season && !records.some((x) => x !== r && normClub(x.club) === normClub(r.club) && (x.season > r.season || x.season === r.season - 1));
+      after.forEach((r) => { if (r.season <= reach + 1) reach = Math.max(reach, r.blockToYear ?? (oneYear(r) ? r.season : r.season + 1)); });
       if (reach >= b.blockToYear) b.blockToYear = Math.max(b.season, cut);
+    });
+    // Il blocco comprende una nostra stagione, scritta con l'altro nome del club, che finisce l'anno dopo: se quell'anno è libero, arriva fin lì.
+    records.filter((r) => r.stretch && r.keepTo === r.blockToYear).forEach((b) => {
+      if (records.some((r) => r.season > b.season) && !records.some((r) => r !== b && r.season <= b.blockToYear + 1 && (r.blockToYear ?? r.season + 1) > b.blockToYear)) b.blockToYear++;
     });
     // un blocco ridotto a un solo anno resta un blocco, ma senza "fine" separata
     records.forEach((r) => { if (r.blockToYear != null && r.blockToYear === r.season) r.blockToYear = r.season; });

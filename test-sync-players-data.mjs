@@ -1105,6 +1105,8 @@ main();
     assert.equal(S({ seasonRecords: [w(2010, 2012, "Aris", 20, 1), { season: 2014, club: "Aris Limassol", apps: 20, goals: 1 }] }).length, 2, "Aris Salonicco e Aris Limassol restano distinti");
     const jota = S({ seasonRecords: [w(2010, 2012, "Celta B", 68, 22), { season: 2010, club: "Celta Vigo", apps: 4, goals: 0 }], wikiEntries: [{ team: "Celta B", from: 2010, to: 2012, apps: 68, goals: 22 }, { team: "Celta", from: 2011, to: 2012, apps: 4, goals: 0 }] });
     assert.ok(jota.includes("2010–2012 Celta B 68/22"), "il taglio di un blocco non lascia anni vuoti");
+    const pin = S({ seasonRecords: [{ season: 2003, club: "Celta Vigo", apps: 6, goals: 0 }, w(2003, 2004, "Chievo", 6, 0), { season: 2005, club: "Sporting CP", apps: 4, goals: 0 }], wikiEntries: [{ team: "Chievo", from: 2003, to: 2004, apps: 6, goals: 0 }, { team: "Celta", from: 2004, to: 2004, apps: 6, goals: 0 }] });
+    assert.ok(pin.includes("2003–2004 Chievo 6/0"), "Pinilla: il 2004 non resta vuoto");
     const old = finalizeCareer({ id: 1, name: "X", seasonRecords: [{ season: 2020, club: "Cagliari", apps: 9, goals: 0 }], wikiEntries: [{ team: "Cagliari", from: 2021, to: 2021, apps: 9, goals: 0 }] });
     assert.ok(!old.at(-1).current, "chi ha smesso anni fa non ha una squadra attuale");
     console.log("  OK  lo stesso club scritto in due modi compare una volta sola");

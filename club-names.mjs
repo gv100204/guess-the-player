@@ -461,7 +461,7 @@ export function createClubUnifier(normClub, clubsMatchLoose) {
     const nameOf = (club) => (club && rename.get(normClub(club))) || club;
     return {
       ...rec,
-      seasonRecords: all.filter((r) => !drop.has(r)).concat(added).map((r) => (nameOf(r.club) === r.club ? r : { ...r, club: nameOf(r.club) })),
+      seasonRecords: all.filter((r) => !drop.has(r)).concat(added).map((r) => (nameOf(r.club) === r.club ? r : { ...r, club: nameOf(r.club), renamed: true })),
       wikiEntries: Array.isArray(wiki) ? wiki.map((e) => (renameWiki.has(e.team) ? { ...e, team: renameWiki.get(e.team) } : e)) : wiki
     };
   }
