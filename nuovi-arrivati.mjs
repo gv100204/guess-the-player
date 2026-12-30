@@ -53,7 +53,15 @@ async function cerca() {
   for (const p of raw) for (const k of new Set([plain(p.name), plain(p.displayName)])) if (k) byName.set(k, [...(byName.get(k) || []), p]);
   const out = [], seen = new Set();
   for (const [i, part] of chunks(titles, 50).entries()) {
-    const { query } = await wiki({ action: "query", prop: "revisions|pageviews", pvipdays: "60", rvprop: "content|ids", rvslots: "main", rvsection: "0", redirects: "1", titles: part.join("|") });
+    // Wikipedia dà le visite a gruppi: si continua finché ci sono tutte.
+    const base = { action: "query", prop: "revisions|pageviews", pvipdays: "60", rvprop: "content|ids", rvslots: "main", rvsection: "0", redirects: "1", titles: part.join("|") };
+    const got = new Map();
+    for (let more = {}; more; ) {
+      const j = await wiki({ ...base, ...more });
+      for (const p of j.query?.pages || []) got.set(p.title, { ...got.get(p.title), ...p });
+      more = j.continue || null;
+    }
+    const query = { pages: [...got.values()] };
     for (const p of query.pages) {
       const text = p.revisions?.[0]?.slots?.main?.content || "";
       if (!/\{\{\s*Infobox football biography/i.test(text) || seen.has(p.pageid) || have.has(p.title)) continue;
