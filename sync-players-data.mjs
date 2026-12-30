@@ -42,6 +42,7 @@
 import fs from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { execSync } from "node:child_process";
+import { applyConceded } from "./goals-conceded.mjs";
 
 // ---------------------------------------------------------------------------
 // Configurazione
@@ -1474,7 +1475,7 @@ function addGivenNames(players) {
   return players;
 }
 
-function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById, roleById) {
+function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById, roleById, concededById) {
   const result = [];
   playersMap.forEach((rec) => {
     if (totalApps(rec) < MIN_APPS_TO_INCLUDE) return;
@@ -1486,6 +1487,7 @@ function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, f
     const langEntry = fameLangById ? fameLangById.get(String(rec.id)) : null;
     const fameLang = fameLangOf(langEntry);
     const otherNames = otherNamesOf(rec, langEntry);
+    const career = finalizeCareer(wikiEntriesById && wikiEntriesById.has(String(rec.id)) ? { ...rec, wikiEntries: wikiEntriesById.get(String(rec.id)) } : rec);
     const role = rec.isGK ? null : roleById && roleById[String(rec.id)];
     result.push({
       id: slugify(rec.name) + "-" + rec.id, // l'id numerico evita collisioni tra omonimi veri
@@ -1495,7 +1497,7 @@ function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, f
       nationality: rec.nationality,
       isGK: rec.isGK,
       ...(["D", "M", "A", "DM", "MA"].includes(role) ? { role } : {}), // difensore, centrocampista, attaccante, o due ruoli; senza dato il gioco non offre l'indizio
-      career: finalizeCareer(wikiEntriesById && wikiEntriesById.has(String(rec.id)) ? { ...rec, wikiEntries: wikiEntriesById.get(String(rec.id)) } : rec),
+      career: rec.isGK && concededById ? applyConceded(career, concededById[String(rec.id)]?.spells) : career,
       careerComplete: !!rec.careerBackfilled, // false = carriera solo dai campionati tracciati, non ancora arricchita per intero
       trophies: rec.trophies || [],
       fame: typeof fameRaw === "number" && fameRaw > 0 ? fameRaw : null, // 0 visite = quasi certamente un reindirizzamento, non un giocatore ignoto: meglio "fama sconosciuta"
@@ -1787,6 +1789,8 @@ async function main() {
 
   // Ruoli letti da Wikipedia e Wikidata (wikipedia-roles.json): { roles: { id: "D"|"M"|"A"|"DM"|"MA" } }.
   const roleById = (await loadJsonIfExists("./wikipedia-roles.json", {})).roles || null;
+  // Gol subiti dei portieri da it.wikipedia: { id: { title, revision, spells: [{ team, from, to, apps, conceded }] } }.
+  const concededById = await loadJsonIfExists("./wikipedia-goals-conceded.json", null);
   if (roleById) console.log(`\nRuoli trovati per ${Object.keys(roleById).length} giocatori.`);
 
   // Carriere lette da Wikipedia (wikipedia-careers.jsonl): usate solo per
@@ -1807,7 +1811,7 @@ async function main() {
     // Nessun file: si usano solo le euristiche di prima.
   }
 
-  const finalPlayers = buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById, roleById);
+  const finalPlayers = buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, fameLangById, roleById, concededById);
   await writeOutputFiles(finalPlayers);
 
   const doneTotal = activeLeagues.length * (activeSeasons.to - activeSeasons.from + 1);

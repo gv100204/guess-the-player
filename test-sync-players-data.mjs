@@ -16,6 +16,7 @@
 
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
+import { applyConceded } from "./goals-conceded.mjs";
 
 process.env.SYNC_RATE_LIMIT_DELAY_MS = "0"; // nei test non serve rispettare i rate limit reali
 process.env.API_FOOTBALL_KEY = "fake-key-for-tests";
@@ -1072,6 +1073,20 @@ async function main() {
       process.chdir(originalCwd);
       await fs.rm(tmpDir, { recursive: true, force: true });
     }
+  });
+
+  await test("gol subiti dei portieri presi da Wikipedia solo se anni e presenze combaciano", () => {
+    const c = (years, club, apps, goals) => ({ years, club, apps, goals });
+    const w = (from, to, team, apps, conceded, alt) => ({ from, to, team, apps, conceded, ...(alt ? { alt } : {}) });
+    const show = (career, spells) => applyConceded(career, spells).map((x) => (x.gc ? x.goals : "-"));
+    // Sepe: play-off nella nota, zero gol subiti veri, Salernitana in due tappe
+    assert.deepEqual(show([c("2011–2013", "Pisa", 39, 0), c("2017–2018", "Napoli", 1, 0), c("2021–2025", "Salernitana", 51, 72)],
+      [w(2011, 2013, "Pisa", 35, 39, [{ apps: 39, conceded: 43 }]), w(2009, 2011, "Napoli", 1, 2), w(2016, 2018, "Napoli", 1, 0), w(2022, 2023, "Salernitana", 33, 51), w(2024, 2025, "Salernitana", 18, 22)]), [43, 0, 73]);
+    // Nome italiano della squadra: presenze identiche; presenze diverse: niente numero
+    assert.deepEqual(show([c("2012–2012", "Sevilla", 8, 0), c("2000–2003", "Real Madrid C", 62, 0)],
+      [w(2012, 2013, "Siviglia", 8, 11), w(2002, 2003, "Real Madrid C", 31, 30)]), [11, "-"]);
+    // Squadra B e prima squadra non si confondono
+    assert.deepEqual(show([c("2003–2005", "Real Madrid B", 41, 0)], [w(2003, 2005, "Real Madrid", 41, 29)]), ["-"]);
   });
 
   console.log(`\n${failures === 0 ? "Tutti i test passati." : failures + " test falliti."}`);
