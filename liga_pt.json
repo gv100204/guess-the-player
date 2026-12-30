@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T21:03:42.353Z",
+  "version": "2026-12-30T21:05:19.124Z",
   "players": [
     {
       "id": "bryan-cristante-778",
@@ -1030,6 +1030,9 @@
       "id": "edimar-curitiba-fraga-9452",
       "name": "Edimar Curitiba Fraga",
       "displayName": null,
+      "otherNames": [
+        "Edimar Fraga"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -1232,7 +1235,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 56,
+      "fameLang": {
+        "it": 21,
+        "fr": 0,
+        "de": 4,
+        "es": 14,
+        "pt": 174
+      }
     },
     {
       "id": "henrique-adriano-buss-10231",
@@ -2952,6 +2962,9 @@
       "id": "mauricio-dos-santos-nascimento-35142",
       "name": "Maurício dos Santos Nascimento",
       "displayName": null,
+      "otherNames": [
+        "Maurício"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -3170,7 +3183,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 187,
+      "fameLang": {
+        "it": 251,
+        "fr": 22,
+        "de": 8,
+        "es": 26,
+        "pt": 278
+      },
       "givenNames": [
         "dos"
       ]
@@ -3369,6 +3389,9 @@
       "id": "anderson-miguel-da-silva-41138",
       "name": "Ânderson Miguel da Silva",
       "displayName": null,
+      "otherNames": [
+        "Nenê"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -3528,7 +3551,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 570,
+      "fameLang": {
+        "it": 648,
+        "fr": 94,
+        "de": 32,
+        "es": 0,
+        "pt": 308
+      },
       "givenNames": [
         "miguel"
       ]
@@ -4354,7 +4384,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 5972,
+      "fameLang": {
+        "it": 2978,
+        "fr": 1439,
+        "de": 405,
+        "es": 540,
+        "pt": 412
+      }
     },
     {
       "id": "silvestre-manuel-goncalves-varela-50123",
@@ -8388,6 +8425,9 @@
       "id": "fernando-damian-tissone-rodrigues-41475",
       "name": "Fernando Damián Tissone Rodrigues",
       "displayName": null,
+      "otherNames": [
+        "Fernando Tissone"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -8529,7 +8569,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 374,
+      "fameLang": {
+        "it": 319,
+        "fr": 13,
+        "de": 12,
+        "es": 184,
+        "pt": 13
+      },
       "givenNames": [
         "damian"
       ]
@@ -9065,6 +9112,9 @@
       "id": "guilherme-magdalena-siqueira-104851",
       "name": "Guilherme Magdalena Siqueira",
       "displayName": null,
+      "otherNames": [
+        "Guilherme Siqueira"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "role": "D",
@@ -9158,7 +9208,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 576,
+      "fameLang": {
+        "it": 402,
+        "fr": 88,
+        "de": 25,
+        "es": 181,
+        "pt": 709
+      }
     },
     {
       "id": "per-billeskov-kr-ldrup-115299",
@@ -9519,6 +9576,9 @@
       "id": "manuel-marouan-da-costa-trindade-senoussi-2706",
       "name": "Manuel Marouan da Costa Trindade Senoussi",
       "displayName": null,
+      "otherNames": [
+        "Manuel da Costa"
+      ],
       "nationality": "Morocco",
       "isGK": false,
       "career": [
@@ -9667,7 +9727,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 903,
+      "fameLang": {
+        "it": 157,
+        "fr": 1128,
+        "de": 30,
+        "es": 91,
+        "pt": 65
+      }
     },
     {
       "id": "vitor-hugo-gomes-da-silva-41335",
@@ -14613,6 +14680,10 @@
       "id": "edinaldo-gomes-pereira-47330",
       "name": "Edinaldo Gomes Pereira",
       "displayName": null,
+      "otherNames": [
+        "Naldo",
+        "Naldo Pereira"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -14825,7 +14896,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 250,
+      "fameLang": {
+        "it": 111,
+        "fr": 37,
+        "de": 36,
+        "es": 141,
+        "pt": 101
+      }
     },
     {
       "id": "nelson-augusto-tomar-marcos-105003",
@@ -35401,6 +35479,9 @@
       "id": "ederzito-antonio-macedo-lopes-492",
       "name": "Éderzito António Macedo Lopes",
       "displayName": null,
+      "otherNames": [
+        "Éder"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "role": "A",
@@ -35538,7 +35619,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 10252,
+      "fameLang": {
+        "it": 1194,
+        "fr": 2504,
+        "de": 501,
+        "es": 1435,
+        "pt": 2664
+      },
       "givenNames": [
         "antonio"
       ]
@@ -51967,6 +52055,9 @@
       "id": "nivaldo-batista-santana-111438",
       "name": "Nivaldo Batista Santana",
       "displayName": null,
+      "otherNames": [
+        "Nivaldo"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -52161,7 +52252,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 47,
+      "fameLang": {
+        "it": 6,
+        "fr": 62,
+        "de": 0,
+        "es": 23,
+        "pt": 0
+      }
     },
     {
       "id": "jonas-goncalves-oliveira-580",
@@ -55701,6 +55799,9 @@
       "id": "paulo-afonso-santos-junior-96609",
       "name": "Paulo Afonso Santos Júnior",
       "displayName": null,
+      "otherNames": [
+        "Paulão"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -55788,7 +55889,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 1218,
+      "fameLang": {
+        "it": 109,
+        "fr": 114,
+        "de": 38,
+        "es": 385,
+        "pt": 0
+      }
     },
     {
       "id": "yacine-nasr-eddine-brahimi-388",
@@ -63279,6 +63387,10 @@
       "id": "aderllan-leandro-de-jesus-santos-44419",
       "name": "Aderllan Leandro de Jesus Santos",
       "displayName": null,
+      "otherNames": [
+        "Aderlan Santos",
+        "Aderllan Santos"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -63401,7 +63513,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 145,
+      "fameLang": {
+        "it": 19,
+        "fr": 14,
+        "de": 5,
+        "es": 61,
+        "pt": 167
+      },
       "givenNames": [
         "leandro"
       ]
@@ -91380,6 +91499,9 @@
       "id": "zaydou-dine-youssouf-1272",
       "name": "Zaydou-Dine Youssouf",
       "displayName": null,
+      "otherNames": [
+        "Zaydou Youssouf"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -91431,7 +91553,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 628,
+      "fameLang": {
+        "it": 48,
+        "fr": 636,
+        "de": 9,
+        "es": 45,
+        "pt": 0
+      }
     },
     {
       "id": "james-edward-manfred-lea-siliki-2213",
@@ -103268,6 +103397,9 @@
       "id": "miguel-antonio-teixeira-ferreira-pedro-96573",
       "name": "Miguel António Teixeira Ferreira Pedro",
       "displayName": null,
+      "otherNames": [
+        "Miguel Pedro"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -103373,7 +103505,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 39,
+      "fameLang": {
+        "it": 6,
+        "fr": 13,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      },
       "givenNames": [
         "antonio"
       ]
@@ -106319,7 +106458,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 30,
+      "fameLang": {
+        "it": 0,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      },
       "givenNames": [
         "artur"
       ]
@@ -106523,7 +106669,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 38,
+      "fameLang": {
+        "it": 0,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      },
       "givenNames": [
         "alexandre"
       ]
@@ -109942,6 +110095,9 @@
       "id": "cassio-albuquerque-dos-anjos-44389",
       "name": "Cássio Albuquerque dos Anjos",
       "displayName": null,
+      "otherNames": [
+        "Cássio"
+      ],
       "nationality": "Brazil",
       "isGK": true,
       "career": [
@@ -110083,7 +110239,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 146,
+      "fameLang": {
+        "it": 9,
+        "fr": 11,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "wanderson-souza-carneiro-49934",
@@ -111009,6 +111172,9 @@
       "id": "paulo-daniel-fernandes-tavares-87881",
       "name": "Paulo Daniel Fernandes Tavares",
       "displayName": null,
+      "otherNames": [
+        "Paulo Tavares"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -111105,7 +111271,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 506,
+      "fameLang": {
+        "it": 7,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      },
       "givenNames": [
         "daniel"
       ]
@@ -113224,6 +113397,9 @@
       "id": "valdomiro-duarte-de-macedo-114547",
       "name": "Valdomiro Duarte de Macedo",
       "displayName": null,
+      "otherNames": [
+        "Valdomiro"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -113347,7 +113523,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 23,
+      "fameLang": {
+        "it": 0,
+        "fr": 3,
+        "de": 4,
+        "es": 0,
+        "pt": 53
+      }
     },
     {
       "id": "ozeia-de-paulo-maciel-114605",
@@ -119364,6 +119547,10 @@
       "id": "carlos-alexandre-de-souza-silva-48996",
       "name": "Carlos Alexandre de Souza Silva",
       "displayName": null,
+      "otherNames": [
+        "Carlão",
+        "Carlos Alexandre Souza Silva"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -119513,7 +119700,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 48,
+      "fameLang": {
+        "it": 5,
+        "fr": 6,
+        "de": 4,
+        "es": 11,
+        "pt": 0
+      },
       "givenNames": [
         "alexandre"
       ]
@@ -122080,6 +122274,9 @@
       "id": "fabio-junior-dos-santos-116757",
       "name": "Fábio Júnior dos Santos",
       "displayName": null,
+      "otherNames": [
+        "Fábio Júnior"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -122274,10 +122471,14 @@
           ]
         }
       ],
-      "fame": null,
-      "givenNames": [
-        "junior"
-      ]
+      "fame": 52,
+      "fameLang": {
+        "it": 0,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 35
+      }
     },
     {
       "id": "jardel-nivaldo-vieira-564",
@@ -128701,6 +128902,9 @@
       "id": "javier-antonio-cohene-mereles-116533",
       "name": "Javier Antonio Cohene Mereles",
       "displayName": null,
+      "otherNames": [
+        "Javier Cohene"
+      ],
       "nationality": "Palestine",
       "isGK": false,
       "career": [
@@ -128788,7 +128992,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 73,
+      "fameLang": {
+        "it": 5,
+        "fr": 4,
+        "de": 0,
+        "es": 58,
+        "pt": 4
+      },
       "givenNames": [
         "antonio"
       ]
@@ -129308,7 +129519,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 34,
+      "fameLang": {
+        "it": 6,
+        "fr": 0,
+        "de": 0,
+        "es": 6,
+        "pt": 0
+      }
     },
     {
       "id": "helder-fernando-ferreira-de-castro-116682",
@@ -131474,6 +131692,9 @@
       "id": "john-ogochukwu-ogu-2776",
       "name": "John Ogochukwu Ogu",
       "displayName": "John Ogu",
+      "otherNames": [
+        "John Ugochukwu"
+      ],
       "nationality": "Nigeria",
       "isGK": false,
       "role": "M",
@@ -131572,7 +131793,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 366,
+      "fameLang": {
+        "it": 14,
+        "fr": 16,
+        "de": 6,
+        "es": 12,
+        "pt": 5
+      },
       "givenNames": [
         "ogochukwu"
       ]
@@ -132988,6 +133216,9 @@
       "id": "luis-carlos-eneas-da-conceicao-lima-15501",
       "name": "Luis Carlos Eneas da Conceição Lima",
       "displayName": null,
+      "otherNames": [
+        "Luís Carlos Lima"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -133145,7 +133376,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 30,
+      "fameLang": {
+        "it": 6,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      },
       "givenNames": [
         "carlos"
       ]
@@ -134136,6 +134374,9 @@
       "id": "luiz-carlos-martins-moreira-41526",
       "name": "Luíz Carlos Martins Moreira",
       "displayName": null,
+      "otherNames": [
+        "Luíz Carlos"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -134248,10 +134489,14 @@
           ]
         }
       ],
-      "fame": null,
-      "givenNames": [
-        "carlos"
-      ]
+      "fame": 78,
+      "fameLang": {
+        "it": 12,
+        "fr": 0,
+        "de": 0,
+        "es": 15,
+        "pt": 0
+      }
     },
     {
       "id": "miguel-fernando-pereira-rodrigues-41610",
@@ -135612,7 +135857,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 60,
+      "fameLang": {
+        "it": 9,
+        "fr": 0,
+        "de": 2,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "vitor-emanuel-cruz-da-silva-46798",
@@ -136582,6 +136834,9 @@
       "id": "william-augusto-alves-conserva-80252",
       "name": "William Augusto Alves Conserva",
       "displayName": null,
+      "otherNames": [
+        "William Alves"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -136804,7 +137059,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 52,
+      "fameLang": {
+        "it": 4,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 131
+      }
     },
     {
       "id": "halisson-bruno-melo-dos-santos-90020",
@@ -136951,7 +137213,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 36,
+      "fameLang": {
+        "it": 0,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      },
       "givenNames": [
         "bruno"
       ]
@@ -138240,6 +138509,9 @@
       "id": "reiner-ferreira-correa-gomes-102789",
       "name": "Reiner Ferreira Correa Gomes",
       "displayName": null,
+      "otherNames": [
+        "Reiner Ferreira"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -138406,7 +138678,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 35,
+      "fameLang": {
+        "it": 5,
+        "fr": 13,
+        "de": 4,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "nuno-henrique-goncalves-nogueira-104408",
@@ -143961,6 +144240,9 @@
       "id": "miguel-alexandre-jesus-rosa-41790",
       "name": "Miguel Alexandre Jesus Rosa",
       "displayName": null,
+      "otherNames": [
+        "Miguel Rosa"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "career": [
@@ -144084,7 +144366,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 73,
+      "fameLang": {
+        "it": 9,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 17
+      },
       "givenNames": [
         "alexandre"
       ]
@@ -144474,6 +144763,9 @@
       "id": "christopher-paolo-cesar-hurtado-huertas-50007",
       "name": "Christopher Paolo César Hurtado Huertas",
       "displayName": null,
+      "otherNames": [
+        "Paolo Hurtado"
+      ],
       "nationality": "Peru",
       "isGK": false,
       "career": [
@@ -144615,7 +144907,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 250,
+      "fameLang": {
+        "it": 22,
+        "fr": 21,
+        "de": 8,
+        "es": 1206,
+        "pt": 14
+      },
       "givenNames": [
         "paolo"
       ]
@@ -146111,6 +146410,9 @@
       "id": "jose-anilton-junior-116512",
       "name": "José Anilton Júnior",
       "displayName": null,
+      "otherNames": [
+        "Anilton Júnior"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -146198,12 +146500,23 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 22,
+      "fameLang": {
+        "it": 3,
+        "fr": 4,
+        "de": 0,
+        "es": 0,
+        "pt": 15
+      }
     },
     {
       "id": "leandro-dos-santos-de-jesus-116530",
       "name": "Leandro dos Santos de Jesus",
       "displayName": null,
+      "otherNames": [
+        "Makelele",
+        "Leandro Makelele"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -146327,7 +146640,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 61,
+      "fameLang": {
+        "it": 5,
+        "fr": 33,
+        "de": 0,
+        "es": 8,
+        "pt": 246
+      },
       "givenNames": [
         "dos"
       ]
@@ -147842,6 +148162,9 @@
       "id": "marcelo-augusto-ferreira-teixeira-41095",
       "name": "Marcelo Augusto Ferreira Teixeira",
       "displayName": null,
+      "otherNames": [
+        "Marcelo Goiano"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -147938,7 +148261,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 60,
+      "fameLang": {
+        "it": 9,
+        "fr": 8,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "nuno-miguel-ribeiro-cruz-jeronimo-sequeira-41097",
@@ -163496,7 +163826,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 48,
+      "fameLang": {
+        "it": 4,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "bakary-bouba-sare-104054",
@@ -168388,7 +168725,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 266,
+      "fameLang": {
+        "it": 15,
+        "fr": 21,
+        "de": 0,
+        "es": 20,
+        "pt": 0
+      },
       "givenNames": [
         "dos"
       ]
@@ -176614,7 +176958,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 49,
+      "fameLang": {
+        "it": 4,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      },
       "givenNames": [
         "emanuel"
       ]

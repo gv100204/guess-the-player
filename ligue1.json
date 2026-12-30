@@ -1,10 +1,13 @@
 {
-  "version": "2026-12-30T21:03:42.353Z",
+  "version": "2026-12-30T21:05:19.124Z",
   "players": [
     {
       "id": "kamil-jacek-glik-97",
       "name": "Kamil Jacek Glik",
       "displayName": null,
+      "otherNames": [
+        "Kamil Glik"
+      ],
       "nationality": "Poland",
       "isGK": false,
       "role": "D",
@@ -111,7 +114,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 2942,
+      "fameLang": {
+        "it": 1770,
+        "fr": 836,
+        "de": 214,
+        "es": 266,
+        "pt": 79
+      }
     },
     {
       "id": "keita-balde-diao-213",
@@ -6912,6 +6922,9 @@
       "id": "mickael-ciani-87220",
       "name": "Mickaël Ciani",
       "displayName": null,
+      "otherNames": [
+        "Michaël Ciani"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -7016,7 +7029,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 373,
+      "fameLang": {
+        "it": 245,
+        "fr": 1113,
+        "de": 13,
+        "es": 41,
+        "pt": 18
+      }
     },
     {
       "id": "mapou-yanga-mbiwa-87259",
@@ -10238,7 +10258,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 96,
+      "fameLang": {
+        "it": 60,
+        "fr": 309,
+        "de": 0,
+        "es": 13,
+        "pt": 0
+      }
     },
     {
       "id": "landry-bonnefoi-1653",
@@ -16011,6 +16038,9 @@
       "id": "mousse-thierry-doubai-tape-113674",
       "name": "Moussé 'Thierry' Doubaï Tapé",
       "displayName": null,
+      "otherNames": [
+        "Thierry Doubaï"
+      ],
       "nationality": "Côte d'Ivoire",
       "isGK": false,
       "career": [
@@ -16080,7 +16110,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 54,
+      "fameLang": {
+        "it": 31,
+        "fr": 96,
+        "de": 30,
+        "es": 7,
+        "pt": 0
+      }
     },
     {
       "id": "mauro-cetto-113845",
@@ -47292,7 +47329,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 90036,
+      "fameLang": {
+        "it": 8985,
+        "fr": 26144,
+        "de": 6775,
+        "es": 11394,
+        "pt": 5446
+      },
       "givenNames": [
         "yves"
       ]
@@ -55489,7 +55533,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 714,
+      "fameLang": {
+        "it": 31,
+        "fr": 452,
+        "de": 18,
+        "es": 26,
+        "pt": 5
+      }
     },
     {
       "id": "yoan-gouffran-50179",
@@ -56035,7 +56086,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 1140,
+      "fameLang": {
+        "it": 119,
+        "fr": 304,
+        "de": 54,
+        "es": 96,
+        "pt": 28
+      }
     },
     {
       "id": "itay-menachem-shechter-105805",
@@ -61883,6 +61941,9 @@
       "id": "ederzito-antonio-macedo-lopes-492",
       "name": "Éderzito António Macedo Lopes",
       "displayName": null,
+      "otherNames": [
+        "Éder"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "role": "A",
@@ -62020,7 +62081,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 10252,
+      "fameLang": {
+        "it": 1194,
+        "fr": 2504,
+        "de": 501,
+        "es": 1435,
+        "pt": 2664
+      },
       "givenNames": [
         "antonio"
       ]
@@ -71920,7 +71988,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 3136,
+      "fameLang": {
+        "it": 356,
+        "fr": 2086,
+        "de": 10,
+        "es": 184,
+        "pt": 113
+      }
     },
     {
       "id": "sergio-rico-gonzalez-19014",
@@ -81147,6 +81222,9 @@
       "id": "carlens-jean-fedlaire-ruby-arcus-20850",
       "name": "Carlens Jean Fedlaire Ruby Arcus",
       "displayName": null,
+      "otherNames": [
+        "Carlens Arcus"
+      ],
       "nationality": "Haiti",
       "isGK": false,
       "career": [
@@ -81234,7 +81312,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 2973,
+      "fameLang": {
+        "it": 106,
+        "fr": 858,
+        "de": 40,
+        "es": 350,
+        "pt": 130
+      },
       "givenNames": [
         "jean"
       ]
@@ -83014,6 +83099,9 @@
       "id": "david-datro-fofana-291476",
       "name": "David Datro Fofana",
       "displayName": null,
+      "otherNames": [
+        "Datro Fofana"
+      ],
       "nationality": "Côte d'Ivoire",
       "isGK": false,
       "role": "A",
@@ -83144,7 +83232,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 10572,
+      "fameLang": {
+        "it": 278,
+        "fr": 1638,
+        "de": 172,
+        "es": 367,
+        "pt": 0
+      }
     },
     {
       "id": "ethan-chidiebere-nwaneri-313236",
@@ -92623,7 +92718,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 743,
+      "fameLang": {
+        "it": 236,
+        "fr": 4561,
+        "de": 13,
+        "es": 159,
+        "pt": 0
+      }
     },
     {
       "id": "fabio-alexandre-da-silva-coentrao-41176",
@@ -93305,6 +93407,9 @@
       "id": "paulo-afonso-santos-junior-96609",
       "name": "Paulo Afonso Santos Júnior",
       "displayName": null,
+      "otherNames": [
+        "Paulão"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -93392,7 +93497,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 1218,
+      "fameLang": {
+        "it": 109,
+        "fr": 114,
+        "de": 38,
+        "es": 385,
+        "pt": 0
+      }
     },
     {
       "id": "yacine-nasr-eddine-brahimi-388",
@@ -97547,7 +97659,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 632,
+      "fameLang": {
+        "it": 42,
+        "fr": 2355,
+        "de": 23,
+        "es": 46,
+        "pt": 16
+      }
     },
     {
       "id": "claudio-benoit-beauvue-21648",
@@ -105985,6 +106104,9 @@
       "id": "philana-tinotenda-kadewere-3084",
       "name": "Philana Tinotenda Kadewere",
       "displayName": null,
+      "otherNames": [
+        "Tino Kadewere"
+      ],
       "nationality": "Zimbabwe",
       "isGK": false,
       "career": [
@@ -106089,7 +106211,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 1167,
+      "fameLang": {
+        "it": 83,
+        "fr": 1033,
+        "de": 14,
+        "es": 58,
+        "pt": 0
+      }
     },
     {
       "id": "abner-vinicius-da-silva-santos-9700",
@@ -109372,6 +109501,9 @@
       "id": "abdulai-juma-bah-449509",
       "name": "Abdulai Juma Bah",
       "displayName": null,
+      "otherNames": [
+        "Juma Bah"
+      ],
       "nationality": "Sierra Leone",
       "isGK": false,
       "career": [
@@ -109441,7 +109573,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 4267,
+      "fameLang": {
+        "it": 353,
+        "fr": 872,
+        "de": 225,
+        "es": 523,
+        "pt": 0
+      }
     },
     {
       "id": "thiago-ezequiel-almada-6067",
@@ -111104,6 +111243,9 @@
       "id": "luiz-gustavo-dias-1909",
       "name": "Luiz Gustavo Dias",
       "displayName": null,
+      "otherNames": [
+        "Luiz Gustavo"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -111269,10 +111411,14 @@
           ]
         }
       ],
-      "fame": null,
-      "givenNames": [
-        "gustavo"
-      ]
+      "fame": 5054,
+      "fameLang": {
+        "it": 673,
+        "fr": 1854,
+        "de": 1221,
+        "es": 1001,
+        "pt": 3497
+      }
     },
     {
       "id": "beninwende-yann-jonathan-pitroipa-20613",
@@ -111925,6 +112071,9 @@
       "id": "damien-vincent-denis-le-tallec-21581",
       "name": "Damien Vincent Denis Le Tallec",
       "displayName": null,
+      "otherNames": [
+        "Damien Le Tallec"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -112039,7 +112188,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 647,
+      "fameLang": {
+        "it": 51,
+        "fr": 687,
+        "de": 78,
+        "es": 33,
+        "pt": 0
+      },
       "givenNames": [
         "vincent"
       ]
@@ -127829,7 +127985,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 92,
+      "fameLang": {
+        "it": 16,
+        "fr": 349,
+        "de": 0,
+        "es": 20,
+        "pt": 8
+      }
     },
     {
       "id": "moussa-sow-61981",
@@ -139770,7 +139933,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 55,
+      "fameLang": {
+        "it": 8,
+        "fr": 83,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "jean-louis-leca-20651",
@@ -140487,6 +140657,9 @@
       "id": "jacques-alaixys-ciganek-romao-22012",
       "name": "Jacques-Alaixys Cigánek Romao",
       "displayName": null,
+      "otherNames": [
+        "Alaixys Romao"
+      ],
       "nationality": "Togo",
       "isGK": false,
       "career": [
@@ -140583,7 +140756,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 913,
+      "fameLang": {
+        "it": 85,
+        "fr": 1152,
+        "de": 34,
+        "es": 53,
+        "pt": 16
+      }
     },
     {
       "id": "livio-nabab-24264",
@@ -143555,6 +143735,9 @@
       "id": "tongo-hamed-doumbia-44065",
       "name": "Tongo Hamed Doumbia",
       "displayName": null,
+      "otherNames": [
+        "Tongo Doumbia"
+      ],
       "nationality": "Mali",
       "isGK": false,
       "career": [
@@ -143686,7 +143869,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 281,
+      "fameLang": {
+        "it": 15,
+        "fr": 128,
+        "de": 0,
+        "es": 15,
+        "pt": 5
+      }
     },
     {
       "id": "ouwo-moussa-maazou-44772",
@@ -149354,7 +149544,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 88,
+      "fameLang": {
+        "it": 8,
+        "fr": 98,
+        "de": 7,
+        "es": 9,
+        "pt": 4
+      }
     },
     {
       "id": "marco-da-silva-108557",
@@ -158378,7 +158575,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 165,
+      "fameLang": {
+        "it": 40,
+        "fr": 1541,
+        "de": 9,
+        "es": 18,
+        "pt": 0
+      }
     },
     {
       "id": "jimmy-cabot-20633",
@@ -181862,6 +182066,9 @@
       "id": "zaydou-dine-youssouf-1272",
       "name": "Zaydou-Dine Youssouf",
       "displayName": null,
+      "otherNames": [
+        "Zaydou Youssouf"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -181913,7 +182120,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 628,
+      "fameLang": {
+        "it": 48,
+        "fr": 636,
+        "de": 9,
+        "es": 45,
+        "pt": 0
+      }
     },
     {
       "id": "thomas-didillon-1405",
@@ -187449,6 +187663,9 @@
       "id": "prejuce-niguimbe-nakoulma-50049",
       "name": "Préjuce Niguimbé Nakoulma",
       "displayName": null,
+      "otherNames": [
+        "Préjuce Nakoulma"
+      ],
       "nationality": "Burkina Faso",
       "isGK": false,
       "career": [
@@ -187599,7 +187816,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 236,
+      "fameLang": {
+        "it": 21,
+        "fr": 259,
+        "de": 18,
+        "es": 15,
+        "pt": 5
+      }
     },
     {
       "id": "matteo-ahlinvi-87321",
@@ -189242,6 +189466,9 @@
       "id": "vagner-jose-dias-goncalves-20924",
       "name": "Vagner José Dias Gonçalves",
       "displayName": "Vagner Gonçalves",
+      "otherNames": [
+        "Vagner Dias"
+      ],
       "nationality": "Cape Verde",
       "isGK": false,
       "career": [
@@ -189329,7 +189556,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 98,
+      "fameLang": {
+        "it": 14,
+        "fr": 245,
+        "de": 21,
+        "es": 0,
+        "pt": 0
+      },
       "givenNames": [
         "jose"
       ]
@@ -194146,6 +194380,9 @@
       "id": "souleyman-keli-doumbia-2198",
       "name": "Souleyman Keli Doumbia",
       "displayName": null,
+      "otherNames": [
+        "Souleyman Doumbia"
+      ],
       "nationality": "Côte d'Ivoire",
       "isGK": false,
       "career": [
@@ -194242,7 +194479,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 237,
+      "fameLang": {
+        "it": 53,
+        "fr": 180,
+        "de": 15,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "timothe-ralph-olivier-nkada-zogo-2217",
@@ -198937,7 +199181,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 420,
+      "fameLang": {
+        "it": 33,
+        "fr": 1517,
+        "de": 24,
+        "es": 24,
+        "pt": 7
+      }
     },
     {
       "id": "sidy-sarr-20642",
@@ -224113,6 +224364,9 @@
       "id": "mark-irwin-robert-alexander-mckenzie-50735",
       "name": "Mark Irwin Robert Alexander McKenzie",
       "displayName": null,
+      "otherNames": [
+        "Mark McKenzie"
+      ],
       "nationality": "USA",
       "isGK": false,
       "career": [
@@ -224182,7 +224436,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 13423,
+      "fameLang": {
+        "it": 289,
+        "fr": 896,
+        "de": 151,
+        "es": 563,
+        "pt": 0
+      }
     },
     {
       "id": "thelonius-bair-51293",

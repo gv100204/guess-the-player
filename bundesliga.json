@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T21:03:42.353Z",
+  "version": "2026-12-30T21:05:19.124Z",
   "players": [
     {
       "id": "arturo-erasmo-vidal-pardo-151",
@@ -35475,6 +35475,9 @@
       "id": "simeon-alexander-jackson-45018",
       "name": "Simeon Alexander Jackson",
       "displayName": null,
+      "otherNames": [
+        "Simeon Jackson"
+      ],
       "nationality": "Canada",
       "isGK": false,
       "career": [
@@ -35634,7 +35637,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 1139,
+      "fameLang": {
+        "it": 9,
+        "fr": 11,
+        "de": 13,
+        "es": 17,
+        "pt": 0
+      },
       "givenNames": [
         "alexander"
       ]
@@ -45209,6 +45219,9 @@
       "id": "daniel-williams-19054",
       "name": "Daniel Williams",
       "displayName": null,
+      "otherNames": [
+        "Danny Williams"
+      ],
       "nationality": "USA",
       "isGK": false,
       "role": "M",
@@ -45270,7 +45283,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 468,
+      "fameLang": {
+        "it": 16,
+        "fr": 27,
+        "de": 164,
+        "es": 23,
+        "pt": 0
+      }
     },
     {
       "id": "elias-kachunga-19058",
@@ -46847,6 +46867,10 @@
       "id": "andrii-yarmolenko-18834",
       "name": "Andrii Yarmolenko",
       "displayName": null,
+      "otherNames": [
+        "Andrij Jarmolenko",
+        "Andriy Yarmolenko"
+      ],
       "nationality": "Ukraine",
       "isGK": false,
       "role": "MA",
@@ -46920,7 +46944,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 6327,
+      "fameLang": {
+        "it": 686,
+        "fr": 649,
+        "de": 409,
+        "es": 553,
+        "pt": 202
+      }
     },
     {
       "id": "maximilian-meyer-18851",
@@ -56967,6 +56998,9 @@
       "id": "david-datro-fofana-291476",
       "name": "David Datro Fofana",
       "displayName": null,
+      "otherNames": [
+        "Datro Fofana"
+      ],
       "nationality": "Côte d'Ivoire",
       "isGK": false,
       "role": "A",
@@ -57097,7 +57131,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 10572,
+      "fameLang": {
+        "it": 278,
+        "fr": 1638,
+        "de": 172,
+        "es": 367,
+        "pt": 0
+      }
     },
     {
       "id": "mahmoud-dahoud-14",
@@ -75899,7 +75940,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 180845,
+      "fameLang": {
+        "it": 21080,
+        "fr": 54585,
+        "de": 13340,
+        "es": 69296,
+        "pt": 7428
+      }
     },
     {
       "id": "baptiste-santamaria-21153",
@@ -82964,7 +83012,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 299,
+      "fameLang": {
+        "it": 24,
+        "fr": 16,
+        "de": 89,
+        "es": 18,
+        "pt": 7
+      }
     },
     {
       "id": "anis-ben-hatira-28430",
@@ -83427,6 +83482,9 @@
       "id": "eduardo-goncalves-de-oliveira-99593",
       "name": "Eduardo Goncalves de Oliveira",
       "displayName": null,
+      "otherNames": [
+        "Edu"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -83617,7 +83675,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 238,
+      "fameLang": {
+        "it": 74,
+        "fr": 21,
+        "de": 184,
+        "es": 48,
+        "pt": 107
+      }
     },
     {
       "id": "karim-haggui-105202",
@@ -86083,6 +86148,9 @@
       "id": "maximilian-bennet-kruse-25329",
       "name": "Maximilian Bennet Kruse",
       "displayName": null,
+      "otherNames": [
+        "Max Kruse"
+      ],
       "nationality": "Germany",
       "isGK": false,
       "role": "A",
@@ -86198,7 +86266,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 2252,
+      "fameLang": {
+        "it": 145,
+        "fr": 182,
+        "de": 15559,
+        "es": 271,
+        "pt": 58
+      }
     },
     {
       "id": "thomas-kraft-25336",
@@ -86568,6 +86643,9 @@
       "id": "raffael-caetano-de-araujo-25642",
       "name": "Raffael Caetano de Araújo",
       "displayName": null,
+      "otherNames": [
+        "Raffael"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -86673,7 +86751,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 665,
+      "fameLang": {
+        "it": 81,
+        "fr": 99,
+        "de": 774,
+        "es": 59,
+        "pt": 453
+      }
     },
     {
       "id": "ibrahima-traore-25647",
@@ -86858,7 +86943,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 69,
+      "fameLang": {
+        "it": 8,
+        "fr": 9,
+        "de": 274,
+        "es": 10,
+        "pt": 0
+      }
     },
     {
       "id": "sascha-molders-26138",
@@ -88809,6 +88901,9 @@
       "id": "luiz-gustavo-dias-1909",
       "name": "Luiz Gustavo Dias",
       "displayName": null,
+      "otherNames": [
+        "Luiz Gustavo"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -88974,10 +89069,14 @@
           ]
         }
       ],
-      "fame": null,
-      "givenNames": [
-        "gustavo"
-      ]
+      "fame": 5054,
+      "fameLang": {
+        "it": 673,
+        "fr": 1854,
+        "de": 1221,
+        "es": 1001,
+        "pt": 3497
+      }
     },
     {
       "id": "cicero-santos-10069",
@@ -92247,7 +92346,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 457,
+      "fameLang": {
+        "it": 22,
+        "fr": 69,
+        "de": 55,
+        "es": 24,
+        "pt": 10
+      }
     },
     {
       "id": "martin-lanig-114922",
@@ -98797,6 +98903,9 @@
       "id": "igor-albert-rinck-de-diver-camargo-8945",
       "name": "Igor Albert Rinck de Diver Camargo",
       "displayName": null,
+      "otherNames": [
+        "Igor de Camargo"
+      ],
       "nationality": "Belgium",
       "isGK": false,
       "career": [
@@ -98982,7 +99091,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 336,
+      "fameLang": {
+        "it": 32,
+        "fr": 364,
+        "de": 158,
+        "es": 32,
+        "pt": 85
+      },
       "givenNames": [
         "albert"
       ]
@@ -104764,6 +104880,9 @@
       "id": "phillipp-klement-24825",
       "name": "Phillipp Klement",
       "displayName": null,
+      "otherNames": [
+        "Philipp Klement"
+      ],
       "nationality": "Germany",
       "isGK": false,
       "career": [
@@ -104878,7 +104997,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 65,
+      "fameLang": {
+        "it": 9,
+        "fr": 11,
+        "de": 291,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "sebastian-polter-24861",
@@ -114623,6 +114749,9 @@
       "id": "stephan-markus-cabizares-schrock-114957",
       "name": "Stephan Markus Cabizares Schröck",
       "displayName": null,
+      "otherNames": [
+        "Stephan Schröck"
+      ],
       "nationality": "Philippines",
       "isGK": false,
       "career": [
@@ -114757,7 +114886,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 964,
+      "fameLang": {
+        "it": 25,
+        "fr": 16,
+        "de": 164,
+        "es": 35,
+        "pt": 8
+      },
       "givenNames": [
         "markus"
       ]
@@ -172917,6 +173053,9 @@
       "id": "a-amaimouni-535046",
       "name": "A. Amaimouni",
       "displayName": null,
+      "otherNames": [
+        "Ayoube Amaimouni"
+      ],
       "nationality": null,
       "isGK": false,
       "career": [
@@ -172941,7 +173080,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 6736,
+      "fameLang": {
+        "it": 444,
+        "fr": 3668,
+        "de": 1600,
+        "es": 1122,
+        "pt": 0
+      }
     },
     {
       "id": "martin-gabriel-belaid-adeline-278408",

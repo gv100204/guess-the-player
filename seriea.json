@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T21:03:42.353Z",
+  "version": "2026-12-30T21:05:19.124Z",
   "players": [
     {
       "id": "stefan-savic-39",
@@ -422,6 +422,9 @@
       "id": "kamil-jacek-glik-97",
       "name": "Kamil Jacek Glik",
       "displayName": null,
+      "otherNames": [
+        "Kamil Glik"
+      ],
       "nationality": "Poland",
       "isGK": false,
       "role": "D",
@@ -528,7 +531,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 2942,
+      "fameLang": {
+        "it": 1770,
+        "fr": 836,
+        "de": 214,
+        "es": 266,
+        "pt": 79
+      }
     },
     {
       "id": "arturo-erasmo-vidal-pardo-151",
@@ -19689,6 +19699,9 @@
       "id": "edimar-curitiba-fraga-9452",
       "name": "Edimar Curitiba Fraga",
       "displayName": null,
+      "otherNames": [
+        "Edimar Fraga"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -19891,7 +19904,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 56,
+      "fameLang": {
+        "it": 21,
+        "fr": 0,
+        "de": 4,
+        "es": 14,
+        "pt": 174
+      }
     },
     {
       "id": "maicon-douglas-sisenando-9638",
@@ -22537,6 +22557,10 @@
       "id": "alejandro-damian-gonzalez-hernandez-11598",
       "name": "Alejandro Damián González Hernández",
       "displayName": null,
+      "otherNames": [
+        "Alejandro González",
+        "Alejandro Damián González"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -22730,7 +22754,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 61,
+      "fameLang": {
+        "it": 72,
+        "fr": 0,
+        "de": 4,
+        "es": 194,
+        "pt": 15
+      },
       "givenNames": [
         "damian"
       ]
@@ -45950,7 +45981,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 111,
+      "fameLang": {
+        "it": 1863,
+        "fr": 9,
+        "de": 9,
+        "es": 0,
+        "pt": 5
+      }
     },
     {
       "id": "francesco-fedato-31314",
@@ -46133,7 +46171,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 46,
+      "fameLang": {
+        "it": 950,
+        "fr": 6,
+        "de": 7,
+        "es": 12,
+        "pt": 0
+      }
     },
     {
       "id": "luca-garritano-31334",
@@ -51575,6 +51620,9 @@
       "id": "mauricio-dos-santos-nascimento-35142",
       "name": "Maurício dos Santos Nascimento",
       "displayName": null,
+      "otherNames": [
+        "Maurício"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -51793,7 +51841,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 187,
+      "fameLang": {
+        "it": 251,
+        "fr": 22,
+        "de": 8,
+        "es": 26,
+        "pt": 278
+      },
       "givenNames": [
         "dos"
       ]
@@ -53168,6 +53223,9 @@
       "id": "anderson-miguel-da-silva-41138",
       "name": "Ânderson Miguel da Silva",
       "displayName": null,
+      "otherNames": [
+        "Nenê"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -53327,7 +53385,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 570,
+      "fameLang": {
+        "it": 648,
+        "fr": 94,
+        "de": 32,
+        "es": 0,
+        "pt": 308
+      },
       "givenNames": [
         "miguel"
       ]
@@ -56450,7 +56515,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 5972,
+      "fameLang": {
+        "it": 2978,
+        "fr": 1439,
+        "de": 405,
+        "es": 540,
+        "pt": 412
+      }
     },
     {
       "id": "sebastian-anders-fredrik-eriksson-47993",
@@ -62482,6 +62554,9 @@
       "id": "mickael-ciani-87220",
       "name": "Mickaël Ciani",
       "displayName": null,
+      "otherNames": [
+        "Michaël Ciani"
+      ],
       "nationality": "France",
       "isGK": false,
       "career": [
@@ -62586,7 +62661,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 373,
+      "fameLang": {
+        "it": 245,
+        "fr": 1113,
+        "de": 13,
+        "es": 41,
+        "pt": 18
+      }
     },
     {
       "id": "mapou-yanga-mbiwa-87259",
@@ -65319,7 +65401,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 105,
+      "fameLang": {
+        "it": 570,
+        "fr": 9,
+        "de": 0,
+        "es": 0,
+        "pt": 6
+      }
     },
     {
       "id": "marco-storari-91376",
@@ -70467,7 +70556,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 302,
+      "fameLang": {
+        "it": 1229,
+        "fr": 60,
+        "de": 12,
+        "es": 37,
+        "pt": 34
+      }
     },
     {
       "id": "antonio-cassano-115145",
@@ -92164,6 +92260,10 @@
       "id": "ali-adnan-kadhim-al-tameemi-51277",
       "name": "Ali Adnan Kadhim Al Tameemi",
       "displayName": null,
+      "otherNames": [
+        "Ali Adnan Kadhim",
+        "Ali Adnan"
+      ],
       "nationality": "Iraq",
       "isGK": false,
       "career": [
@@ -92278,7 +92378,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 1249,
+      "fameLang": {
+        "it": 633,
+        "fr": 67,
+        "de": 73,
+        "es": 50,
+        "pt": 19
+      }
     },
     {
       "id": "daniel-pavlovic-68419",
@@ -92809,7 +92916,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 96,
+      "fameLang": {
+        "it": 60,
+        "fr": 309,
+        "de": 0,
+        "es": 13,
+        "pt": 0
+      }
     },
     {
       "id": "archimede-morleo-91334",
@@ -92893,7 +93007,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 49,
+      "fameLang": {
+        "it": 388,
+        "fr": 7,
+        "de": 0,
+        "es": 0,
+        "pt": 4
+      }
     },
     {
       "id": "manuel-rolando-iturra-urrutia-95590",
@@ -96015,6 +96136,9 @@
       "id": "fernando-damian-tissone-rodrigues-41475",
       "name": "Fernando Damián Tissone Rodrigues",
       "displayName": null,
+      "otherNames": [
+        "Fernando Tissone"
+      ],
       "nationality": "Argentina",
       "isGK": false,
       "career": [
@@ -96156,7 +96280,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 374,
+      "fameLang": {
+        "it": 319,
+        "fr": 13,
+        "de": 12,
+        "es": 184,
+        "pt": 13
+      },
       "givenNames": [
         "damian"
       ]
@@ -99205,7 +99336,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 12377,
+      "fameLang": {
+        "it": 4697,
+        "fr": 1516,
+        "de": 1032,
+        "es": 7385,
+        "pt": 519
+      },
       "givenNames": [
         "adrian"
       ]
@@ -100064,6 +100202,9 @@
       "id": "angelo-mariano-de-almeida-115281",
       "name": "Ângelo Mariano De Almeida",
       "displayName": null,
+      "otherNames": [
+        "Ângelo"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -100210,7 +100351,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 43,
+      "fameLang": {
+        "it": 486,
+        "fr": 0,
+        "de": 0,
+        "es": 0,
+        "pt": 43
+      },
       "givenNames": [
         "mariano"
       ]
@@ -100508,7 +100656,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 94,
+      "fameLang": {
+        "it": 904,
+        "fr": 8,
+        "de": 10,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "massimo-paci-115285",
@@ -110372,6 +110527,10 @@
       "id": "henry-damian-gimenez-baez-51894",
       "name": "Henry Damián Giménez Báez",
       "displayName": null,
+      "otherNames": [
+        "Henry Giménez",
+        "Henry Damián Giménez"
+      ],
       "nationality": "Uruguay",
       "isGK": false,
       "career": [
@@ -110504,7 +110663,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null,
+      "fame": 36,
+      "fameLang": {
+        "it": 142,
+        "fr": 6,
+        "de": 5,
+        "es": 97,
+        "pt": 0
+      },
       "givenNames": [
         "damian"
       ]
@@ -116667,6 +116833,9 @@
       "id": "gustavo-franchin-schiavolin-77900",
       "name": "Gustavo Franchin Schiavolin",
       "displayName": null,
+      "otherNames": [
+        "Gustavo Schiavolin"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -116851,7 +117020,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 34,
+      "fameLang": {
+        "it": 21,
+        "fr": 0,
+        "de": 15,
+        "es": 7,
+        "pt": 116
+      }
     },
     {
       "id": "almen-abdi-82028",
@@ -123107,6 +123283,9 @@
       "id": "mousse-thierry-doubai-tape-113674",
       "name": "Moussé 'Thierry' Doubaï Tapé",
       "displayName": null,
+      "otherNames": [
+        "Thierry Doubaï"
+      ],
       "nationality": "Côte d'Ivoire",
       "isGK": false,
       "career": [
@@ -123176,7 +123355,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 54,
+      "fameLang": {
+        "it": 31,
+        "fr": 96,
+        "de": 30,
+        "es": 7,
+        "pt": 0
+      }
     },
     {
       "id": "mauro-cetto-113845",
@@ -127601,6 +127787,10 @@
       "id": "edinaldo-gomes-pereira-47330",
       "name": "Edinaldo Gomes Pereira",
       "displayName": null,
+      "otherNames": [
+        "Naldo",
+        "Naldo Pereira"
+      ],
       "nationality": "Brazil",
       "isGK": false,
       "career": [
@@ -127813,7 +128003,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 250,
+      "fameLang": {
+        "it": 111,
+        "fr": 37,
+        "de": 36,
+        "es": 141,
+        "pt": 101
+      }
     },
     {
       "id": "mathias-ranegie-47952",
@@ -127968,7 +128165,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 198,
+      "fameLang": {
+        "it": 97,
+        "fr": 15,
+        "de": 14,
+        "es": 8,
+        "pt": 5
+      }
     },
     {
       "id": "mervan-celik-48019",
@@ -172334,6 +172538,9 @@
       "id": "kenneth-nlata-sema-2860",
       "name": "Kenneth Nlata Sema",
       "displayName": null,
+      "otherNames": [
+        "Ken Sema"
+      ],
       "nationality": "Sweden",
       "isGK": false,
       "role": "MA",
@@ -172421,7 +172628,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 4667,
+      "fameLang": {
+        "it": 377,
+        "fr": 291,
+        "de": 110,
+        "es": 287,
+        "pt": 169
+      }
     },
     {
       "id": "szymon-piotr-zurkowski-3014",
@@ -174128,6 +174342,11 @@
       "id": "giorgos-kiriakopoulos-26828",
       "name": "Giorgos Kiriakopoulos",
       "displayName": null,
+      "otherNames": [
+        "Geōrgios Kyriakopoulos",
+        "Yórgos Kyriakópoulos",
+        "Giorgos Kyriakopoulos"
+      ],
       "nationality": "Greece",
       "isGK": false,
       "career": [
@@ -174206,7 +174425,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 1401,
+      "fameLang": {
+        "it": 854,
+        "fr": 45,
+        "de": 57,
+        "es": 55,
+        "pt": 0
+      }
     },
     {
       "id": "stefano-turati-30519",
@@ -236390,7 +236616,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 865,
+      "fameLang": {
+        "it": 2924,
+        "fr": 166,
+        "de": 0,
+        "es": 0,
+        "pt": 0
+      }
     },
     {
       "id": "jan-zio-kowski-384543",

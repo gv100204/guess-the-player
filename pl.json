@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T21:03:42.353Z",
+  "version": "2026-12-30T21:05:19.124Z",
   "players": [
     {
       "id": "stefan-savic-39",
@@ -10579,7 +10579,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 5972,
+      "fameLang": {
+        "it": 2978,
+        "fr": 1439,
+        "de": 405,
+        "es": 540,
+        "pt": 412
+      }
     },
     {
       "id": "gokhan-inler-49854",
@@ -18322,6 +18329,9 @@
       "id": "manuel-marouan-da-costa-trindade-senoussi-2706",
       "name": "Manuel Marouan da Costa Trindade Senoussi",
       "displayName": null,
+      "otherNames": [
+        "Manuel da Costa"
+      ],
       "nationality": "Morocco",
       "isGK": false,
       "career": [
@@ -18470,7 +18480,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 903,
+      "fameLang": {
+        "it": 157,
+        "fr": 1128,
+        "de": 30,
+        "es": 91,
+        "pt": 65
+      }
     },
     {
       "id": "alexandre-rodrigues-da-silva-9972",
@@ -35018,6 +35035,9 @@
       "id": "kenneth-nlata-sema-2860",
       "name": "Kenneth Nlata Sema",
       "displayName": null,
+      "otherNames": [
+        "Ken Sema"
+      ],
       "nationality": "Sweden",
       "isGK": false,
       "role": "MA",
@@ -35105,7 +35125,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 4667,
+      "fameLang": {
+        "it": 377,
+        "fr": 291,
+        "de": 110,
+        "es": 287,
+        "pt": 169
+      }
     },
     {
       "id": "nicolas-martin-dominguez-6056",
@@ -56952,7 +56979,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 13122,
+      "fameLang": {
+        "it": 308,
+        "fr": 371,
+        "de": 112,
+        "es": 184,
+        "pt": 92
+      }
     },
     {
       "id": "stephen-carr-115936",
@@ -57627,6 +57661,9 @@
       "id": "benjamin-watson-19303",
       "name": "Benjamin Watson",
       "displayName": null,
+      "otherNames": [
+        "Ben Watson"
+      ],
       "nationality": "England",
       "isGK": false,
       "role": "M",
@@ -57715,7 +57752,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 3896,
+      "fameLang": {
+        "it": 65,
+        "fr": 37,
+        "de": 23,
+        "es": 33,
+        "pt": 0
+      }
     },
     {
       "id": "wayne-routledge-19332",
@@ -59460,7 +59504,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 90036,
+      "fameLang": {
+        "it": 8985,
+        "fr": 26144,
+        "de": 6775,
+        "es": 11394,
+        "pt": 5446
+      },
       "givenNames": [
         "yves"
       ]
@@ -61345,6 +61396,10 @@
       "id": "benjamin-anthony-foster-18791",
       "name": "Benjamin Anthony Foster",
       "displayName": null,
+      "otherNames": [
+        "Benjamin Foster",
+        "Ben Foster"
+      ],
       "nationality": "England",
       "isGK": true,
       "career": [
@@ -61466,7 +61521,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 18706,
+      "fameLang": {
+        "it": 263,
+        "fr": 282,
+        "de": 360,
+        "es": 290,
+        "pt": 127
+      },
       "givenNames": [
         "anthony"
       ]
@@ -72598,6 +72660,9 @@
       "id": "christopher-grant-wood-18931",
       "name": "Christopher Grant Wood",
       "displayName": null,
+      "otherNames": [
+        "Chris Wood"
+      ],
       "nationality": "New Zealand",
       "isGK": false,
       "role": "A",
@@ -72757,7 +72822,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 44078,
+      "fameLang": {
+        "it": 1852,
+        "fr": 1953,
+        "de": 594,
+        "es": 4080,
+        "pt": 2236
+      }
     },
     {
       "id": "joe-bennett-18987",
@@ -77766,7 +77838,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 1741,
+      "fameLang": {
+        "it": 23,
+        "fr": 17,
+        "de": 15,
+        "es": 18,
+        "pt": 0
+      }
     },
     {
       "id": "patrick-john-miguel-van-aanholt-18845",
@@ -86710,6 +86789,9 @@
       "id": "jason-david-ian-puncheon-19052",
       "name": "Jason David Ian Puncheon",
       "displayName": null,
+      "otherNames": [
+        "Jason Puncheon"
+      ],
       "nationality": "England",
       "isGK": false,
       "role": "MA",
@@ -86888,7 +86970,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 3416,
+      "fameLang": {
+        "it": 50,
+        "fr": 48,
+        "de": 23,
+        "es": 33,
+        "pt": 0
+      },
       "givenNames": [
         "david"
       ]
@@ -99173,7 +99262,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 4229,
+      "fameLang": {
+        "it": 36,
+        "fr": 22,
+        "de": 28,
+        "es": 34,
+        "pt": 11
+      }
     },
     {
       "id": "yohan-cabaye-90488",
@@ -107641,7 +107737,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 714,
+      "fameLang": {
+        "it": 31,
+        "fr": 452,
+        "de": 18,
+        "es": 26,
+        "pt": 5
+      }
     },
     {
       "id": "arouna-kone-50102",
@@ -109016,7 +109119,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 1140,
+      "fameLang": {
+        "it": 119,
+        "fr": 304,
+        "de": 54,
+        "es": 96,
+        "pt": 28
+      }
     },
     {
       "id": "itay-menachem-shechter-105805",
@@ -109199,6 +109309,11 @@
       "id": "giorgios-karagounis-114780",
       "name": "Giorgios Karagounis",
       "displayName": null,
+      "otherNames": [
+        "Giōrgos Karagkounīs",
+        "Yórgos Karagoúnis",
+        "Giorgos Karagounis"
+      ],
       "nationality": "Greece",
       "isGK": false,
       "role": "M",
@@ -109251,7 +109366,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 5921,
+      "fameLang": {
+        "it": 1214,
+        "fr": 497,
+        "de": 373,
+        "es": 632,
+        "pt": 266
+      }
     },
     {
       "id": "mladen-petric-114793",
@@ -121919,7 +122041,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 1533,
+      "fameLang": {
+        "it": 73,
+        "fr": 332,
+        "de": 31,
+        "es": 66,
+        "pt": 21
+      }
     },
     {
       "id": "alexander-chuka-iwobi-1455",
@@ -126981,7 +127110,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 3086,
+      "fameLang": {
+        "it": 14,
+        "fr": 17,
+        "de": 9,
+        "es": 15,
+        "pt": 0
+      }
     },
     {
       "id": "oluwaseyi-babajide-ojo-22010",
@@ -129876,6 +130012,9 @@
       "id": "ederzito-antonio-macedo-lopes-492",
       "name": "Éderzito António Macedo Lopes",
       "displayName": null,
+      "otherNames": [
+        "Éder"
+      ],
       "nationality": "Portugal",
       "isGK": false,
       "role": "A",
@@ -130013,7 +130152,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 10252,
+      "fameLang": {
+        "it": 1194,
+        "fr": 2504,
+        "de": 501,
+        "es": 1435,
+        "pt": 2664
+      },
       "givenNames": [
         "antonio"
       ]
@@ -151405,6 +151551,9 @@
       "id": "roque-mesa-quevedo-2053",
       "name": "Roque Mesa Quevedo",
       "displayName": null,
+      "otherNames": [
+        "Roque Mesa"
+      ],
       "nationality": "Spain",
       "isGK": false,
       "role": "M",
@@ -151555,7 +151704,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 1427,
+      "fameLang": {
+        "it": 46,
+        "fr": 41,
+        "de": 12,
+        "es": 535,
+        "pt": 0
+      }
     },
     {
       "id": "callum-james-hudson-odoi-2298",
@@ -154799,6 +154955,9 @@
       "id": "daniel-williams-19054",
       "name": "Daniel Williams",
       "displayName": null,
+      "otherNames": [
+        "Danny Williams"
+      ],
       "nationality": "USA",
       "isGK": false,
       "role": "M",
@@ -154860,7 +155019,14 @@
       ],
       "careerComplete": true,
       "trophies": [],
-      "fame": null
+      "fame": 468,
+      "fameLang": {
+        "it": 16,
+        "fr": 27,
+        "de": 164,
+        "es": 23,
+        "pt": 0
+      }
     },
     {
       "id": "laurent-depoitre-19056",
@@ -160809,6 +160975,10 @@
       "id": "andrii-yarmolenko-18834",
       "name": "Andrii Yarmolenko",
       "displayName": null,
+      "otherNames": [
+        "Andrij Jarmolenko",
+        "Andriy Yarmolenko"
+      ],
       "nationality": "Ukraine",
       "isGK": false,
       "role": "MA",
@@ -160882,7 +161052,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 6327,
+      "fameLang": {
+        "it": 686,
+        "fr": 649,
+        "de": 409,
+        "es": 553,
+        "pt": 202
+      }
     },
     {
       "id": "maximilian-meyer-18851",
@@ -180805,7 +180982,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 3221,
+      "fameLang": {
+        "it": 153,
+        "fr": 175,
+        "de": 99,
+        "es": 168,
+        "pt": 96
+      }
     },
     {
       "id": "kristoffer-vassbakk-ajer-1119",
@@ -195403,6 +195587,9 @@
       "id": "david-datro-fofana-291476",
       "name": "David Datro Fofana",
       "displayName": null,
+      "otherNames": [
+        "Datro Fofana"
+      ],
       "nationality": "Côte d'Ivoire",
       "isGK": false,
       "role": "A",
@@ -195533,7 +195720,14 @@
           ]
         }
       ],
-      "fame": null
+      "fame": 10572,
+      "fameLang": {
+        "it": 278,
+        "fr": 1638,
+        "de": 172,
+        "es": 367,
+        "pt": 0
+      }
     },
     {
       "id": "jack-luca-hinshelwood-305730",
@@ -212363,7 +212557,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 90013,
+      "fameLang": {
+        "it": 5313,
+        "fr": 7354,
+        "de": 3752,
+        "es": 6322,
+        "pt": 2707
+      },
       "givenNames": [
         "george"
       ]
@@ -212480,7 +212681,14 @@
           ]
         }
       ],
-      "fame": null,
+      "fame": 122233,
+      "fameLang": {
+        "it": 5893,
+        "fr": 8823,
+        "de": 3175,
+        "es": 7263,
+        "pt": 3289
+      },
       "givenNames": [
         "james"
       ]
