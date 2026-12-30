@@ -1096,3 +1096,17 @@ async function main() {
 }
 
 main();
+  {
+    const S = (rec) => finalizeCareer({ id: 1, name: "X", ...rec }).map((c) => `${c.years} ${c.club} ${c.apps}/${c.goals}`);
+    const w = (season, blockToYear, club, apps, goals) => ({ season, blockToYear, club, apps, goals, source: "wikipedia" });
+    assert.deepEqual(S({ seasonRecords: [{ season: 2019, club: "Johor Darul Takzim FC", apps: 46, goals: 1 }, w(2019, 2020, "Johor Darul Ta'zim", 46, 1)] }), ["2019–2020 Johor Darul Ta'zim 46/1"]);
+    assert.deepEqual(S({ seasonRecords: [{ season: 2009, club: "Penarol", apps: 16, goals: 1 }, w(2006, 2007, "Peñarol", 29, 6), w(2007, 2008, "Monterrey", 32, 3)] }).map((x) => x.split(" ")[1]), ["Peñarol", "Monterrey", "Peñarol"]);
+    assert.equal(S({ seasonRecords: [w(2010, 2011, "Lazio", 20, 1), { season: 2011, club: "Torino", apps: 20, goals: 1 }] }).length, 2, "club diversi con gli stessi numeri restano due tappe");
+    assert.equal(S({ seasonRecords: [w(2010, 2012, "Aris", 20, 1), { season: 2014, club: "Aris Limassol", apps: 20, goals: 1 }] }).length, 2, "Aris Salonicco e Aris Limassol restano distinti");
+    const jota = S({ seasonRecords: [w(2010, 2012, "Celta B", 68, 22), { season: 2010, club: "Celta Vigo", apps: 4, goals: 0 }], wikiEntries: [{ team: "Celta B", from: 2010, to: 2012, apps: 68, goals: 22 }, { team: "Celta", from: 2011, to: 2012, apps: 4, goals: 0 }] });
+    assert.ok(jota.includes("2010–2012 Celta B 68/22"), "il taglio di un blocco non lascia anni vuoti");
+    const old = finalizeCareer({ id: 1, name: "X", seasonRecords: [{ season: 2020, club: "Cagliari", apps: 9, goals: 0 }], wikiEntries: [{ team: "Cagliari", from: 2021, to: 2021, apps: 9, goals: 0 }] });
+    assert.ok(!old.at(-1).current, "chi ha smesso anni fa non ha una squadra attuale");
+    console.log("  OK  lo stesso club scritto in due modi compare una volta sola");
+  }
+

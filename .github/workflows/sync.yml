@@ -29,6 +29,7 @@ on:
       - "wikipedia-roles.json"
       - "wikipedia-goals-conceded.json"
       - "goals-conceded.mjs"
+      - "club-names.mjs"
       - "indovina-calciatore.html"
       - "sync-players-data.mjs"
       - "check-data-quality.mjs"

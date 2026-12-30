@@ -43,6 +43,7 @@ import fs from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { execSync } from "node:child_process";
 import { applyConceded } from "./goals-conceded.mjs";
+import { createClubUnifier } from "./club-names.mjs";
 
 // ---------------------------------------------------------------------------
 // Configurazione
@@ -483,6 +484,8 @@ function clubsMatchLoose(a, b) {
   return a === b || clubCore(a) === clubCore(b);
 }
 
+const clubNames = createClubUnifier(normClub, clubsMatchLoose);
+
 const UNKNOWN_CLUB = "Squadra sconosciuta";
 
 function dedupedSeasonRecords(rec){
@@ -581,7 +584,10 @@ function dedupedSeasonRecords(rec){
       }
       const inside = insideOf();
       const sumApps = inside.reduce((x, r) => x + (r.apps || 0), 0);
-      if (b.apps != null && sumApps <= b.apps) inside.forEach((r) => drop.add(r));
+      if (b.apps != null && sumApps <= b.apps) {
+        inside.forEach((r) => drop.add(r));
+        b.keepTo = Math.max(...inside.map((r) => r.season)); // fin qui abbiamo righe nostre: non va accorciato prima
+      }
       else drop.add(b);
     });
     if (drop.size > 0) records = records.filter((r) => !drop.has(r));
@@ -601,11 +607,18 @@ function dedupedSeasonRecords(rec){
       records.forEach((r) => {
         if (r === b || normClub(r.club) === nb) return;
         if (r.season < b.season || r.season > b.blockToYear) return;
+        if (b.keepTo != null && (r.blockToYear ?? r.season) < b.keepTo) return;
         const ir = wikiIndex(r);
         if (ir == null || ir <= ib) return;
         if (cut == null || r.season < cut) cut = r.season;
       });
-      if (cut != null) b.blockToYear = Math.max(b.season, cut);
+      if (cut == null) return;
+      // Se dopo il taglio nessun club copre gli anni tolti, resterebbe un vuoto:
+      // meglio il blocco intero (Jota, Celta B 2010-2012 con 4 presenze in prima squadra nel 2010).
+      let reach = Math.max(b.season, cut);
+      const after = records.filter((r) => r !== b && r.season >= b.season).sort((x, y) => x.season - y.season);
+      after.forEach((r) => { if (r.season <= reach) reach = Math.max(reach, r.blockToYear ?? r.season + 1); });
+      if (reach >= b.blockToYear) b.blockToYear = Math.max(b.season, cut);
     });
     // un blocco ridotto a un solo anno resta un blocco, ma senza "fine" separata
     records.forEach((r) => { if (r.blockToYear != null && r.blockToYear === r.season) r.blockToYear = r.season; });
@@ -804,7 +817,7 @@ const CLUB_SUFFIXES = /^( (wanderers|city|town|county|united|utd|albion|rovers|h
 const CLUB_PREFIXES = /^((1|f c|fc|fsv|sc|sv|vfl|vfb|tsv|ac|as|cf|cd|ud|rc|ssc|us|afc) )+$/;
 function isSameClubName(a, b) {
   const x = normClub(a), y = normClub(b);
-  if (clubsMatchLoose(x, y)) return true;
+  if (clubsMatchLoose(x, y) || clubNames.isSame(a, b)) return true;
   const [short, long] = x.length < y.length ? [x, y] : [y, x];
   return (long.startsWith(short + " ") && CLUB_SUFFIXES.test(long.slice(short.length)))
     || (long.endsWith(" " + short) && CLUB_PREFIXES.test(long.slice(0, long.length - short.length)));
@@ -881,6 +894,7 @@ function addReturnSpell(stints, wikiEntries) {
 }
 
 function finalizeCareer(rec) {
+  rec = clubNames.unifyClubs(rec);
   const records = dedupedSeasonRecords(rec);
   let stints = [];
   const ambiguousSeenInSeason = new Map(); // quante tappe ambigue dello stesso anno abbiamo già aperto
@@ -1005,6 +1019,8 @@ function finalizeCareer(rec) {
     if (s.isBlock && s.apps > 70 * Math.max(1, s.maxYear - s.minYear)) { s.apps = null; s.goals = null; }
   });
 
+  clubNames.sameSpelling(stints);
+
   // Anno di inizio/fine "mostrati" per ogni tappa normale (non blocco):
   // di norma inizio=minYear, fine=maxYear+1 (il vero confine stagionale).
   // Una tappa rimasta in un vero pareggio (vedi sopra) è un caso a parte:
@@ -1044,7 +1060,7 @@ function finalizeCareer(rec) {
   // Frosinone in prestito). Il nome può differire un po' tra le fonti
   // (Shaqiri: "FC Basel 1893" e "FC Basel"): basta che uno contenga l'altro.
   let lastIsCurrent = false;
-  if (Array.isArray(rec.wikiEntries) && stints.length > 0) {
+  if (Array.isArray(rec.wikiEntries) && stints.length > 0 && displayed[stints.length - 1].end >= SEASON_RANGE.to - 1) { // chi ha smesso anni fa non ha una squadra attuale
     const b = normClub(stints[stints.length - 1].club);
     const same = rec.wikiEntries.filter((e) => clubsMatchLoose(normClub(e.team), b));
     const wl = same[same.length - 1];
