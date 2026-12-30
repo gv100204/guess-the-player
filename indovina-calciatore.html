@@ -81,6 +81,9 @@
   .hint-btn { flex: 1 1 0; min-width: 0; min-height: 54px; padding: 6px 2px; border-radius: 14px; border: 1px solid transparent; background: var(--green-btn); color: #FFFFFF; font-family: inherit; cursor: pointer; }
   .hint-btn b { display: block; font-size: 0.88rem; }
   .hint-btn span { display: block; margin-top: 1px; font-size: 0.82rem; color: var(--gold); }
+  .hint-row.four { gap: 5px; } /* nel palmares c'è anche "Squadra": quattro pulsanti anche sui telefoni stretti */
+  .hint-row.four b { font-size: clamp(0.66rem, 3.2vw, 0.88rem); }
+  .hint-row.four span { font-size: clamp(0.66rem, 3vw, 0.82rem); }
   .hint-btn:disabled { cursor: default; border: 1px dashed #7F9487; background: transparent; color: var(--muted); }
   .hint-btn:disabled span { color: var(--muted); }
   .guess-row { display: flex; gap: 8px; margin-top: 4px; }
@@ -169,6 +172,7 @@
   body.fixed.compact .step-list li:first-child:not(.new) { padding-top: 6px; }
   body.fixed.compact .step-list li:not(.new) .shirt { width: 26px; height: 24px; }
   body.fixed.compact .step-list li:not(.new) .shirt text { font-size: 18px; }
+  body.fixed.compact .step-list li:not(.new) .cup { width: 34px; height: 31px; } /* più grande della maglia: dentro c'è "×2" */
   body.fixed.compact .step-list li:not(.new) .info { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
   body.fixed.compact .step-list li:not(.new) .info b { flex: 1 1 auto; min-width: 0; font-size: 0.94rem; line-height: 1.15; font-weight: 700; }
   body.fixed.compact .step-list li:not(.new) .long { display: none; }
@@ -406,6 +410,7 @@
     <div class="hint-row" id="hintRow" role="group">
       <button class="hint-btn" type="button" id="hintRoleBtn"><b></b><span></span></button>
       <button class="hint-btn" type="button" id="hintNationalityBtn"><b></b><span></span></button>
+      <button class="hint-btn" type="button" id="hintTeamBtn"><b></b><span></span></button>
       <button class="hint-btn" type="button" id="hintInitialBtn"><b></b><span></span></button>
     </div>
     <div class="btn-row" id="skipRow">
@@ -513,7 +518,7 @@
       stageOne: "tappa", stageMany: "tappe", clueOne: "indizio", clueMany: "indizi", outOf: "su",
       guessPlaceholder: "Scrivi il nome del calciatore...",
       guess: "Indovina", nextStage: "Prossima tappa", nextClue: "Prossimo indizio",
-      hintsLabel: "Indizi", hintRole: "Ruolo", hintNationality: "Nazionalità", hintInitial: "Iniziale", hintUsed: "usato",
+      hintsLabel: "Indizi", hintRole: "Ruolo", hintNationality: "Nazionalità", hintTeam: "Squadra", teamLine: function(l, c){ return "Ha giocato in " + l + " con: " + c; }, hintInitial: "Iniziale", hintUsed: "usato",
       hintAfter: function(n){ return n === 1 ? "tra 1 errore" : "tra " + n + " errori"; },
       roleLine: function(x){ return "Ruolo: " + x; }, roleNames: { G: "portiere", D: "difensore", M: "centrocampista", A: "attaccante" }, roleOr: " o ",
       surnameLine: function(x){ return "Il cognome inizia per " + x; }, knownAsLine: function(x){ return "Il nome con cui è conosciuto inizia per " + x; },
@@ -589,7 +594,7 @@
       stageOne: "stage", stageMany: "stages", clueOne: "clue", clueMany: "clues", outOf: "of",
       guessPlaceholder: "Type the player's name...",
       guess: "Guess", nextStage: "Next stage", nextClue: "Next clue",
-      hintsLabel: "Hints", hintRole: "Position", hintNationality: "Nationality", hintInitial: "Initial", hintUsed: "used",
+      hintsLabel: "Hints", hintRole: "Position", hintNationality: "Nationality", hintTeam: "Team", teamLine: function(l, c){ return "Played in " + l + " for: " + c; }, hintInitial: "Initial", hintUsed: "used",
       hintAfter: function(n){ return n === 1 ? "after 1 more miss" : "after " + n + " misses"; },
       roleLine: function(x){ return "Position: " + x; }, roleNames: { G: "goalkeeper", D: "defender", M: "midfielder", A: "forward" }, roleOr: " or ",
       surnameLine: function(x){ return "The surname starts with " + x; }, knownAsLine: function(x){ return "The name they are known by starts with " + x; },
@@ -665,7 +670,7 @@
       stageOne: "étape", stageMany: "étapes", clueOne: "indice", clueMany: "indices", outOf: "sur",
       guessPlaceholder: "Écris le nom du footballeur...",
       guess: "Deviner", nextStage: "Étape suivante", nextClue: "Indice suivant",
-      hintsLabel: "Indices", hintRole: "Poste", hintNationality: "Nationalité", hintInitial: "Initiale", hintUsed: "utilisé",
+      hintsLabel: "Indices", hintRole: "Poste", hintNationality: "Nationalité", hintTeam: "Équipe", teamLine: function(l, c){ return "A joué en " + l + " avec : " + c; }, hintInitial: "Initiale", hintUsed: "utilisé",
       hintAfter: function(n){ return n === 1 ? "dans 1 erreur" : "dans " + n + " erreurs"; },
       roleLine: function(x){ return "Poste : " + x; }, roleNames: { G: "gardien", D: "défenseur", M: "milieu", A: "attaquant" }, roleOr: " ou ",
       surnameLine: function(x){ return "Le nom de famille commence par " + x; }, knownAsLine: function(x){ return "Le nom sous lequel il est connu commence par " + x; },
@@ -741,7 +746,7 @@
       stageOne: "etapa", stageMany: "etapas", clueOne: "pista", clueMany: "pistas", outOf: "de",
       guessPlaceholder: "Escribe el nombre del futbolista...",
       guess: "Adivinar", nextStage: "Siguiente etapa", nextClue: "Siguiente pista",
-      hintsLabel: "Pistas", hintRole: "Posición", hintNationality: "Nacionalidad", hintInitial: "Inicial", hintUsed: "usada",
+      hintsLabel: "Pistas", hintRole: "Posición", hintNationality: "Nacionalidad", hintTeam: "Equipo", teamLine: function(l, c){ return "Jugó en " + l + " con: " + c; }, hintInitial: "Inicial", hintUsed: "usada",
       hintAfter: function(n){ return n === 1 ? "tras 1 fallo más" : "tras " + n + " fallos"; },
       roleLine: function(x){ return "Posición: " + x; }, roleNames: { G: "portero", D: "defensa", M: "centrocampista", A: "delantero" }, roleOr: " o ",
       surnameLine: function(x){ return "El apellido empieza por " + x; }, knownAsLine: function(x){ return "El nombre por el que se le conoce empieza por " + x; },
@@ -817,7 +822,7 @@
       stageOne: "Station", stageMany: "Stationen", clueOne: "Hinweis", clueMany: "Hinweise", outOf: "von",
       guessPlaceholder: "Schreib den Namen des Fußballers...",
       guess: "Raten", nextStage: "Nächste Station", nextClue: "Nächster Hinweis",
-      hintsLabel: "Hinweise", hintRole: "Position", hintNationality: "Nationalität", hintInitial: "Initiale", hintUsed: "benutzt",
+      hintsLabel: "Hinweise", hintRole: "Position", hintNationality: "Nationalität", hintTeam: "Verein", teamLine: function(l, c){ return "Spielte in der " + l + " für: " + c; }, hintInitial: "Initiale", hintUsed: "benutzt",
       hintAfter: function(n){ return n === 1 ? "nach 1 Fehler" : "nach " + n + " Fehlern"; },
       roleLine: function(x){ return "Position: " + x; }, roleNames: { G: "Torwart", D: "Abwehrspieler", M: "Mittelfeldspieler", A: "Stürmer" }, roleOr: " oder ",
       surnameLine: function(x){ return "Der Nachname beginnt mit " + x; }, knownAsLine: function(x){ return "Der Name, unter dem er bekannt ist, beginnt mit " + x; },
@@ -893,7 +898,7 @@
       stageOne: "etapa", stageMany: "etapas", clueOne: "pista", clueMany: "pistas", outOf: "de",
       guessPlaceholder: "Escreve o nome do futebolista...",
       guess: "Adivinhar", nextStage: "Etapa seguinte", nextClue: "Pista seguinte",
-      hintsLabel: "Pistas", hintRole: "Posição", hintNationality: "Nacionalidade", hintInitial: "Inicial", hintUsed: "usada",
+      hintsLabel: "Pistas", hintRole: "Posição", hintNationality: "Nacionalidade", hintTeam: "Equipa", teamLine: function(l, c){ return "Jogou em " + l + " por: " + c; }, hintInitial: "Inicial", hintUsed: "usada",
       hintAfter: function(n){ return n === 1 ? "após mais 1 erro" : "após " + n + " erros"; },
       roleLine: function(x){ return "Posição: " + x; }, roleNames: { G: "guarda-redes", D: "defesa", M: "médio", A: "avançado" }, roleOr: " ou ",
       surnameLine: function(x){ return "O apelido começa por " + x; }, knownAsLine: function(x){ return "O nome por que é conhecido começa por " + x; },
@@ -1312,7 +1317,7 @@
    "setupPanel","handoffPanel","passPhoneLabel","handoffName","handoffRounds","handoffReadyBtn",
    "leaderboardPanel","leaderboardTitle","leaderboardList","newMatchBtn",
    "gamePanel","dossierTag","stepList","stepCount","extraHintText",
-   "guessRow","guessBtnRow","hintRow","hintRoleBtn","hintNationalityBtn","hintInitialBtn","skipRow","guessInput","guessBtn","nextStepBtn","skipBtn",
+   "guessRow","guessBtnRow","hintRow","hintRoleBtn","hintNationalityBtn","hintTeamBtn","hintInitialBtn","skipRow","guessInput","guessBtn","nextStepBtn","skipBtn",
    "partyControls","partyWhoLabel","partyPickerChips","partyGuessRow","partyGuessInput","partyGuessBtn","partySkipBtn",
    "newRoundBtn","feedback","soloStats","turnBanner","scoreStrip","sbScore","sbStreak","sbBest","footerNote","dataSourceLabel",
    "reportBtn","reportPanel","reportPlayerLabel","reportText","reportSendBtn","reportCancelBtn","reportStatus",
@@ -1938,12 +1943,33 @@
     return Math.log10(fameFor(p) + 1) + TROPHY_BONUS_PER_POINT * trophyPoints(p);
   }
 
+  // Nel palmares conta anche se i trofei aiutano a capire chi è. Trofei "noti":
+  // campionati e coppe principali dei sei Paesi del gioco e grandi coppe
+  // internazionali. Niente supercoppe, amichevoli, giovanili o seconde divisioni.
+  var KNOWN_CUPS = {
+    England: ["FA Cup", "League Cup"], Spain: ["Copa del Rey"], Italy: ["Coppa Italia"], Germany: ["DFB Pokal"],
+    France: ["Coupe de France", "Coupe de la Ligue"], Portugal: ["Taça de Portugal", "Taça da Liga"]
+  };
+  function isKnownTrophy(tr){
+    return !!MAJOR_TROPHY_POINTS[tr.comp] || tr.comp === "liga_pt" || tr.comp === "UEFA Conference League" ||
+      (KNOWN_CUPS[tr.country] || []).indexOf(tr.comp) !== -1;
+  }
+  function readableHonours(p){
+    return p.trophies.length >= 2 && p.trophies.some(isKnownTrophy);
+  }
+
   function applyDifficulty(pool, level){
     if (level !== "easy" && level !== "medium" && level !== "hard") return pool;
     var ranked = pool.filter(function(p){ return fameFor(p) !== null; })
       .sort(function(a, b){ return difficultyScore(b) - difficultyScore(a); }); // dal più noto al meno noto
     var cut1 = Math.round(ranked.length / 3);
     var cut2 = Math.round(ranked.length * 2 / 3);
+    if (contentMode === "palmares"){
+      // Chi ha un solo trofeo, o solo trofei minori, è difficile anche se è famoso.
+      if (level === "easy") return ranked.slice(0, cut1).filter(readableHonours);
+      if (level === "medium") return ranked.slice(cut1, cut2).filter(readableHonours);
+      return ranked.filter(function(p, i){ return i >= cut2 || !readableHonours(p); });
+    }
     if (level === "easy") return ranked.slice(0, cut1);
     if (level === "medium") return ranked.slice(cut1, cut2);
     return ranked.slice(cut2);
@@ -2063,6 +2089,8 @@
   // Nomi che la fonte dei dati scrive in modo diverso da quello vero.
   var CLUB_NAMES = { "Cracovia Krakow": "Cracovia" };
 
+  function clubNameOf(c){ return String(CLUB_NAMES[c.club] || c.club).replace(/\s*\(\s*\)/g, ""); }
+
   function buildSteps(p){
     if (contentMode === "career"){
       // L'anno di fine di una tappa è l'anno in cui finisce la stagione: chi
@@ -2090,7 +2118,7 @@
           var ym = String(c.years).match(/^(\d{4})(?:\s*[\u2013-]\s*(\d{4}))?$/);
           if (ym && (Number(ym[2] || ym[1]) > seasonNow || (c.current === true && Number(ym[2] || ym[1]) >= seasonNow))) yrs = ym[1] + "\u2013" + t("yearsPresent");
         }
-        return { left: yrs, title: String(CLUB_NAMES[c.club] || c.club).replace(/\s*\(\s*\)/g, ""), sub: sub, brief: brief };
+        return { left: yrs, title: clubNameOf(c), sub: sub, brief: brief };
       });
     }
     // Ordine cronologico: il trofeo vinto per la prima volta più presto va
@@ -2101,13 +2129,12 @@
       return earliestYear(a) - earliestYear(b);
     });
     return sortedTrophies.map(function(tr){
-      var name = compLabel(tr.comp, lang);
-      if (tr.country) name = name + " (" + tr.country + ")"; // competizione non riconosciuta: il paese la disambigua (es. "Super Cup" esiste in più nazioni)
+      var name = trophyName(tr);
       var title;
       if (tr.count > 1) title = t("championMulti")(tr.count, name);
       else if (showTrophyYears && tr.seasons && tr.seasons[0]) title = t("titleWithYear")(name, tr.seasons[0]);
       else title = t("champion")(name);
-      return { left: name, title: title, sub: "" };
+      return { left: name, title: title, sub: "", count: tr.count };
     });
   }
   function stepWord(n){
@@ -2127,6 +2154,17 @@
     if (name) g += '<text x="24" y="' + (number ? 15.5 : 23) + '" font-size="' + Math.min(number ? 5.5 : 8, 39 / name.length).toFixed(2) + '" fill="' + (o.nameInk || o.ink) + '">' +
       name.replace(/&/g, "&amp;").replace(/</g, "&lt;") + '</text>';
     if (number) g += '<text x="24" y="31" font-size="' + size + '" fill="' + o.ink + '">' + number + '</text>';
+    return g + '</svg>';
+  }
+
+  // Palmares: una coppa per riga. Il numero dentro dice quante volte il trofeo è
+  // stato vinto, e c'è solo da due in su; non è il numero della riga.
+  function cupSvg(o){
+    var g = '<svg class="shirt cup" aria-hidden="true" width="' + o.width + '" height="' + Math.round(o.width * 44 / 48) + '" viewBox="0 0 48 44">' +
+      '<path d="M11 7 H4.5 C4 16 8 22 15 23 M37 7 H43.5 C44 16 40 22 33 23" fill="none" stroke="' + o.fill + '" stroke-width="3.2" stroke-linecap="round"/>' +
+      '<path d="M9 2 H39 V13 C39 24 33 30 26.5 31.5 V36 H33 Q35 36 35 38 V42 H13 V38 Q13 36 15 36 H21.5 V31.5 C15 30 9 24 9 13Z" fill="' + o.fill + '"/>' +
+      '<path d="M9 2 H14 C14 14 15 24 21.5 31.5 C15 30 9 24 9 13Z" fill="rgba(0,0,0,0.18)"/>';
+    if (o.count > 1) g += '<text x="24" y="22" font-size="' + (o.count > 9 ? 13 : 16) + '" fill="' + o.ink + '">x' + o.count + '</text>';
     return g + '</svg>';
   }
 
@@ -2194,7 +2232,7 @@
       // Evidenziata solo l'ultima scoperta, mentre si gioca passo dopo passo.
       var isNew = revealMode === "step" && !state.resolved && i === upTo - 1;
       if (isNew) li.className = "new";
-      li.innerHTML = shirtSvg({ width: 44, number: i + 1, fill: isNew ? "#C9A227" : "#1F4D39", ink: isNew ? "#14261F" : "#FFFFFF" }) +
+      li.innerHTML = (contentMode === "career" ? shirtSvg : cupSvg)({ width: 44, number: i + 1, count: s.count, fill: isNew ? "#C9A227" : "#1F4D39", ink: isNew ? "#14261F" : "#FFFFFF" }) +
         '<span class="info"><b>' + s.title + '</b>' + (s.sub ? '<span class="long">' + s.sub + '</span><span class="brief">' + s.brief + '</span>' : '') + '</span>' +
         // Nel palmares il nome del trofeo è già nel testo.
         (contentMode === "career" ? '<span class="yr">' + s.left + '</span>' : '');
@@ -2381,7 +2419,9 @@
     "Oman": "OM", "Indonesia": "ID", "Tanzania": "TZ", "Grenada": "GD", "Kazakhstan": "KZ", "Liechtenstein": "LI",
     "Saudi Arabia": "SA", "Eritrea": "ER", "Dominican Republic": "DO", "Puerto Rico": "PR", "Niger": "NE", "Réunion": "RE",
     "Mauritius": "MU", "Laos": "LA", "Chad": "TD", "Jordan": "JO", "Seychelles": "SC", "Latvia": "LV",
-    "Bolivia": "BO", "São Tomé e Príncipe": "ST", "Liberia": "LR", "Uganda": "UG"
+    "Bolivia": "BO", "São Tomé e Príncipe": "ST", "Liberia": "LR", "Uganda": "UG",
+    "Qatar": "QA", "United Arab Emirates": "AE", "Malaysia": "MY", "Kuwait": "KW", "Thailand": "TH", "India": "IN",
+    "Singapore": "SG", "San Marino": "SM", "Bahrain": "BH", "Andorra": "AD", "Djibouti": "DJ", "Lebanon": "LB", "Maldives": "MV"
   };
   // Nazionali che non hanno un codice, o il cui nome tradotto in automatico è poco usato.
   var COUNTRY_NAMES = {
@@ -2393,9 +2433,77 @@
     "Congo": { it: "Congo", fr: "Congo", es: "Congo", de: "Kongo", pt: "Congo" },
     "Palestine": { it: "Palestina", fr: "Palestine", es: "Palestina", de: "Palästina", pt: "Palestina" },
     "Tahiti": { it: "Tahiti", fr: "Tahiti", es: "Tahití", de: "Tahiti", pt: "Taiti" },
+    "Hong Kong": { it: "Hong Kong", en: "Hong Kong", fr: "Hong Kong", es: "Hong Kong", de: "Hongkong", pt: "Hong Kong" },
+    "Serbia And Montenegro": { it: "Serbia e Montenegro", en: "Serbia and Montenegro", fr: "Serbie-et-Monténégro", es: "Serbia y Montenegro", de: "Serbien und Montenegro", pt: "Sérvia e Montenegro" },
     CI: { en: "Ivory Coast", es: "Costa de Marfil", de: "Elfenbeinküste", pt: "Costa do Marfim" },
     CV: { de: "Kap Verde" }
   };
+  // I trofei scrivono gli stessi paesi in altri modi ("Saudi-Arabia", "Holland").
+  var COUNTRY_ALIASES = {
+    "Holland": "Netherlands", "United States": "USA", "China Pr": "China PR", "Cote Divoire": "Ivory Coast", "Congo Dr": "Congo DR",
+    "Bosnia Herzegovina": "Bosnia and Herzegovina", "Macedonia Fyr": "North Macedonia", "Reunion": "Réunion"
+  };
+  function placeName(name){
+    if (!COUNTRY_CODES[name] && !COUNTRY_NAMES[name]) name = name.replace(/-/g, " ");
+    return countryName(COUNTRY_ALIASES[name] || name);
+  }
+
+  // Nomi dei trofei nella lingua del gioco: solo quelli internazionali e quelli
+  // generici ("Cup" + paese). Gli altri restano col loro nome originale.
+  function sixNames(it, en, fr, es, de, pt){ return { it: it, en: en, fr: fr, es: es, de: de, pt: pt }; }
+  var WORLD_CUP = sixNames("Coppa del Mondo", "World Cup", "Coupe du monde", "Copa del Mundo", "Weltmeisterschaft", "Campeonato do Mundo"),
+    EUROS = sixNames("Campionato europeo", "European Championship", "Championnat d'Europe", "Eurocopa", "Europameisterschaft", "Campeonato da Europa"),
+    COPA_AMERICA = sixNames("Copa América", "Copa América", "Copa América", "Copa América", "Copa América", "Copa América"),
+    AFRICA_CUP = sixNames("Coppa d'Africa", "Africa Cup of Nations", "Coupe d'Afrique des nations", "Copa Africana de Naciones", "Afrika-Cup", "Taça das Nações Africanas"),
+    INTERCONTINENTAL = sixNames("Coppa Intercontinentale", "Intercontinental Cup", "Coupe intercontinentale", "Copa Intercontinental", "Interkontinentalpokal", "Taça Intercontinental"),
+    LIBERTADORES = sixNames("Copa Libertadores", "Copa Libertadores", "Copa Libertadores", "Copa Libertadores", "Copa Libertadores", "Copa Libertadores"),
+    RECOPA = sixNames("Recopa Sudamericana", "Recopa Sudamericana", "Recopa Sudamericana", "Recopa Sudamericana", "Recopa Sudamericana", "Recopa Sul-Americana"),
+    CONFEDERATIONS = sixNames("Confederations Cup", "Confederations Cup", "Coupe des confédérations", "Copa Confederaciones", "Konföderationen-Pokal", "Taça das Confederações"),
+    OLYMPICS = sixNames("Olimpiadi", "Olympic Games", "Jeux olympiques", "Juegos Olímpicos", "Olympische Spiele", "Jogos Olímpicos");
+  function youthEuros(n){ return sixNames("Campionato europeo Under " + n, "European U" + n + " Championship", "Championnat d'Europe U" + n, "Europeo sub-" + n, "U" + n + "-Europameisterschaft", "Campeonato da Europa sub-" + n); }
+  function youthWorldCup(n){ return sixNames("Coppa del Mondo Under " + n, "U" + n + " World Cup", "Coupe du monde U" + n, "Mundial sub-" + n, "U" + n + "-Weltmeisterschaft", "Mundial sub-" + n); }
+  var TROPHY_NAMES = {
+    "FIFA World Cup": WORLD_CUP, "World Cup": WORLD_CUP,
+    "UEFA European Championship": EUROS, "European Championship": EUROS,
+    "CONMEBOL Copa America": COPA_AMERICA, "Copa America": COPA_AMERICA,
+    "CAF Africa Cup of Nations": AFRICA_CUP, "Africa Cup of Nations": AFRICA_CUP,
+    "FIFA Intercontinental Cup": INTERCONTINENTAL, "Inter Continental Cup": INTERCONTINENTAL,
+    "CONMEBOL Libertadores": LIBERTADORES, "Copa Libertadores": LIBERTADORES,
+    "CONMEBOL Recopa": RECOPA, "Recopa Sudamericana": RECOPA,
+    "CONMEBOL Sudamericana": sixNames("Copa Sudamericana", "Copa Sudamericana", "Copa Sudamericana", "Copa Sudamericana", "Copa Sudamericana", "Copa Sul-Americana"),
+    "FIFA Confederations Cup": CONFEDERATIONS, "Confederations Cup": CONFEDERATIONS,
+    "Olympics Men": OLYMPICS, "Olympics": OLYMPICS,
+    "FIFA Club World Cup": sixNames("Coppa del Mondo per club", "Club World Cup", "Coupe du monde des clubs", "Mundial de Clubes", "Klub-Weltmeisterschaft", "Mundial de Clubes"),
+    "UEFA Super Cup": sixNames("Supercoppa UEFA", "UEFA Super Cup", "Supercoupe de l'UEFA", "Supercopa de la UEFA", "UEFA Super Cup", "Supertaça Europeia"),
+    "UEFA Nations League": sixNames("UEFA Nations League", "UEFA Nations League", "Ligue des nations de l'UEFA", "Liga de Naciones de la UEFA", "UEFA Nations League", "Liga das Nações da UEFA"),
+    "UEFA U21 Championship": youthEuros(21), "UEFA U19 Championship": youthEuros(19), "UEFA U17 Championship": youthEuros(17),
+    "FIFA U20 World Cup": youthWorldCup(20), "U20 World Cup": youthWorldCup(20), "FIFA U17 World Cup": youthWorldCup(17)
+  };
+  // Questi esistono in tanti paesi: accanto si scrive sempre quale.
+  var GENERIC_TROPHY_NAMES = {
+    "Super Cup": sixNames("Supercoppa", "Super Cup", "Supercoupe", "Supercopa", "Supercup", "Supertaça"),
+    "Cup": sixNames("Coppa nazionale", "National cup", "Coupe nationale", "Copa nacional", "Nationaler Pokal", "Taça nacional")
+  };
+  var REGION_NAMES = {
+    "Europe": sixNames("Europa", "Europe", "Europe", "Europa", "Europa", "Europa"),
+    "Africa": sixNames("Africa", "Africa", "Afrique", "África", "Afrika", "África"),
+    "Asia": sixNames("Asia", "Asia", "Asie", "Asia", "Asien", "Ásia"),
+    "Oceania": sixNames("Oceania", "Oceania", "Océanie", "Oceanía", "Ozeanien", "Oceânia"),
+    "South America": sixNames("Sud America", "South America", "Amérique du Sud", "Sudamérica", "Südamerika", "América do Sul"),
+    "N/C America": sixNames("Nord e Centro America", "North and Central America", "Amérique du Nord et centrale", "Norte y Centroamérica", "Nord- und Mittelamerika", "América do Norte e Central")
+  };
+  // Il paese è già nel nome.
+  var SAYS_COUNTRY = ["Coppa Italia", "Coupe de France", "Taça de Portugal", "Copa Argentina", "Liga Profesional Argentina", "Copa Chile", "Copa Colombia"];
+  function trophyName(tr){
+    if (TROPHY_NAMES[tr.comp]) return TROPHY_NAMES[tr.comp][lang];
+    var generic = tr.country && GENERIC_TROPHY_NAMES[tr.comp];
+    var name = generic ? generic[lang] : compLabel(tr.comp, lang);
+    // "World" non aggiunge niente, e chi ha la confederazione nel nome dice già dove si gioca.
+    if (!tr.country || tr.country === "World" || SAYS_COUNTRY.indexOf(tr.comp) !== -1 || /^(UEFA|FIFA|CONMEBOL|CAF|AFC|OFC|CONCACAF)\b/i.test(tr.comp)) return name;
+    var region = REGION_NAMES[tr.country.replace("Nc-America", "N/C America").replace("South-America", "South America")];
+    return name + " (" + (region ? region[lang] : placeName(tr.country)) + ")";
+  }
+
   var countryTranslators = {};
   function countryName(name){
     var code = COUNTRY_CODES[name], own = COUNTRY_NAMES[code || name];
@@ -2531,9 +2639,24 @@
       text: function(p){ var r = p.isGK ? "G" : p.role; return r ? t("roleLine")(r.split("").map(function(c){ return t("roleNames")[c]; }).join(t("roleOr"))) : ""; } }, // "MA" = centrocampista o attaccante
     { id: "nationality", cost: 20, afterWrong: 0, label: "hintNationality", btn: el.hintNationalityBtn,
       text: function(p){ var n = nationalityOf(p); return n ? t("nationalityLine")(n) : ""; } },
+    { id: "team", cost: 30, afterWrong: 0, label: "hintTeam", btn: el.hintTeamBtn,
+      text: function(p){ var c = teamHintOf(p); return c ? t("teamLine")(leagueLabel(c.league, lang), clubNameOf(c)) : ""; } },
     { id: "initial", cost: 40, afterWrong: 3, label: "hintInitial", btn: el.hintInitialBtn,
       text: function(p){ var i = initialOf(p); return i ? t(i.single ? "knownAsLine" : "surnameLine")(i.letter) : ""; } }
   ];
+
+  // Solo nel palmares (nella carriera le squadre si vedono già): la squadra di
+  // un campionato selezionato in cui ha più presenze. Con più campionati
+  // selezionati si guardano tutti insieme e vince sempre quella con più presenze.
+  function teamHintOf(p){
+    if (contentMode !== "palmares") return null;
+    var best = null;
+    p.career.forEach(function(c){
+      if (!selectedLeagues.has(c.league) || !(c.apps >= threshold)) return;
+      if (!best || c.apps > best.apps) best = c;
+    });
+    return best;
+  }
 
   // Nomi in cui il cognome non è l'ultima parola (cognomi doppi, nomi lunghi):
   // qui è scritta la parola da cui comincia. "" = conosciuto con un nome che
@@ -2608,6 +2731,7 @@
   function renderHints(){
     var p = state.current, lines = [];
     el.hintRow.setAttribute("aria-label", t("hintsLabel"));
+    el.hintRow.classList.toggle("four", contentMode === "palmares");
     HINTS.forEach(function(h){
       var text = p ? h.text(p) : "", used = !!state.hints[h.id], missing = h.afterWrong - state.wrongGuesses;
       if (used) lines.push(text);
