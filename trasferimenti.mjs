@@ -101,7 +101,13 @@ export function updatePlayer(rec, wiki, rows, { season, clubs = null }) {
     const last = mine.reduce((a, b) => ((b.blockToYear ?? b.season) >= (a.blockToYear ?? a.season) ? b : a));
     if (last.blockToYear != null) {
       if (last.season < row.from - 1) return;
-      if (row.apps != null) { last.apps = row.apps; last.goals = row.goals || 0; }
+      // Tappa aperta scritta con il solo anno d'inizio ("2024"): dura fino a
+      // oggi, se dopo non c'è nient'altro. Altrimenti il totale di più stagioni
+      // finirebbe in un anno solo e verrebbe scartato come impossibile.
+      const alone = !R.seasonRecords.some((r) => r !== last && (r.blockToYear ?? r.season) > last.season);
+      if (row.open && last.season < season && last.blockToYear <= season && alone) last.blockToYear = season + 1;
+      const years = Math.max(1, Math.max(last.blockToYear, row.open ? 0 : row.to) - last.season);
+      if (row.apps != null && row.apps <= 70 * years) { last.apps = row.apps; last.goals = row.goals || 0; }
       if (!row.open && row.to > last.blockToYear) last.blockToYear = row.to;
       return;
     }

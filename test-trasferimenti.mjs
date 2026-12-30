@@ -54,4 +54,8 @@ test("pagina di un omonimo: non si tocca niente", () => {
   const r = run(R("Torino", 2023, 2025, 30), [W("Torino", 2023, 2023, 90), W("Lecce", 2020, 2023, 50)], [["2015–2019", "[[Santos FC|Santos]]", "90", "0"], ["2027–", G, "1", "0"]]);
   assert.equal(r.eventi.length, 0); assert.match(r.dubbi[0], /non corrisponde/);
 });
+test("tappa aperta con il solo anno d'inizio: arriva a oggi e tiene le presenze", () => {
+  const r = run([...R("Torino", 2020, 2023, 30), { season: 2024, blockToYear: 2024, club: "Genoa", league: null, apps: 60, goals: 0, source: "wikipedia" }], [W("Torino", 2020, 2024, 120), W("Genoa", 2024, 2024, 60)], [["2020–2024", T, "120", "0"], ["2024–", G, "85", "0"]]);
+  assert.equal(r.dopo.at(-1), "2024–2027 Genoa (85) attuale");
+});
 console.log(`\nTutte le ${n} prove passate.`);

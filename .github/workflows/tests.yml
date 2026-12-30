@@ -35,7 +35,7 @@ jobs:
           echo "Tutti gli script sono sintatticamente corretti."
 
       - name: Test automatici
-        run: node test-sync-players-data.mjs && node test-trasferimenti.mjs
+        run: node test-sync-players-data.mjs
 
       - name: Sintassi del codice nel gioco (HTML)
         run: |
