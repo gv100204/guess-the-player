@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T21:50:58.469Z",
+  "version": "2026-12-30T22:03:24.829Z",
   "players": [
     {
       "id": "stefan-savic-39",
@@ -1082,7 +1082,7 @@
       "career": [
         {
           "years": "2005–2006",
-          "club": "Pergolettese",
+          "club": "Pizzighettone",
           "league": null,
           "leagueRaw": "Serie C",
           "country": null,
@@ -5894,7 +5894,7 @@
       "role": "A",
       "career": [
         {
-          "years": "2009–2012",
+          "years": "2009–2011",
           "club": "Lyon",
           "league": "ligue1",
           "leagueRaw": null,
@@ -5903,7 +5903,7 @@
           "goals": 0
         },
         {
-          "years": "2012",
+          "years": "2011–2012",
           "club": "Bologna",
           "league": "seriea",
           "leagueRaw": null,
@@ -5948,20 +5948,11 @@
           "goals": 1
         },
         {
-          "years": "2015",
+          "years": "2015–2016",
           "club": "Baniyas SC",
           "league": null,
           "leagueRaw": "Pro League",
           "country": "United-Arab-Emirates",
-          "apps": 23,
-          "goals": 11
-        },
-        {
-          "years": "2015–2016",
-          "club": "Baniyas SC",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 23,
           "goals": 11
         },
@@ -9293,24 +9284,15 @@
           "goals": 41
         },
         {
-          "years": "2025",
-          "club": "Argentinos Juniors",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 2,
-          "goals": 3,
-          "gc": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Argentinos Juniors",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
-          "current": true
+          "apps": 2,
+          "goals": 3,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -10271,7 +10253,7 @@
         },
         {
           "years": "2022–2024",
-          "club": "U. Catolica",
+          "club": "Universidad Católica",
           "league": null,
           "leagueRaw": "Primera División",
           "country": "Chile",
@@ -18594,7 +18576,7 @@
       "career": [
         {
           "years": "2011–2012",
-          "club": "AFC Eskilstuna",
+          "club": "Väsby United",
           "league": null,
           "leagueRaw": "Ettan",
           "country": null,
@@ -26809,21 +26791,12 @@
           "goals": 4
         },
         {
-          "years": "2025",
-          "club": "Chievo",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 15,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Chievo",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 15,
           "goals": 0,
           "current": true
         }
@@ -27300,7 +27273,7 @@
           "goals": 0
         },
         {
-          "years": "2008",
+          "years": "2008–2009",
           "club": "Gloria Bistrita",
           "league": null,
           "leagueRaw": "Liga I",
@@ -27309,8 +27282,8 @@
           "goals": 0
         },
         {
-          "years": "2008–2014",
-          "club": "FCSB",
+          "years": "2009–2014",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -29824,11 +29797,11 @@
       "career": [
         {
           "years": "2005–2008",
-          "club": "Arsenal Sarandi",
+          "club": "Arsenal de Sarandí",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
           "country": null,
-          "apps": 77,
+          "apps": 63,
           "goals": 12
         },
         {
@@ -30048,22 +30021,13 @@
           "goals": 12
         },
         {
-          "years": "2025",
-          "club": "Koper",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 29,
-          "goals": 10
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Koper",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 29,
+          "goals": 10,
           "current": true
         }
       ],
@@ -31953,9 +31917,9 @@
       "career": [
         {
           "years": "2003–2007",
-          "club": "FC Zurich",
+          "club": "Zürich",
           "league": null,
-          "leagueRaw": "Super League",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 111,
           "goals": 9
@@ -32016,7 +31980,7 @@
         },
         {
           "years": "2017–2018",
-          "club": "CF Montréal",
+          "club": "Montreal Impact",
           "league": null,
           "leagueRaw": "Major League Soccer",
           "country": "USA",
@@ -32034,7 +31998,7 @@
         },
         {
           "years": "2020–2023",
-          "club": "FC Zurich",
+          "club": "Zürich",
           "league": null,
           "leagueRaw": "Super League",
           "country": "Switzerland",
@@ -35882,7 +35846,7 @@
         },
         {
           "years": "2007",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -44247,11 +44211,11 @@
           "goals": 0
         },
         {
-          "years": "2020–2022",
+          "years": "2020–2024",
           "club": "San Fernando CD",
           "league": null,
-          "leagueRaw": "Primera División RFEF - Group 2",
-          "country": "Spain",
+          "leagueRaw": "Storico",
+          "country": null,
           "apps": 122,
           "goals": 22
         },
@@ -48649,17 +48613,8 @@
           "goals": 0
         },
         {
-          "years": "2021",
-          "club": "Monopoli",
-          "league": null,
-          "leagueRaw": "Serie C - Girone C",
-          "country": "Italy",
-          "apps": 11,
-          "goals": 0
-        },
-        {
           "years": "2021–2024",
-          "club": "Monopoli",
+          "club": "SS Monopoli",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -52653,7 +52608,7 @@
           "years": "2007–2010",
           "club": "AEK Athens FC",
           "league": null,
-          "leagueRaw": "Super League 1",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 20,
           "goals": 2
@@ -53638,8 +53593,8 @@
         {
           "years": "2011–2014",
           "club": "Robur Siena",
-          "league": null,
-          "leagueRaw": "Serie B",
+          "league": "seriea",
+          "leagueRaw": null,
           "country": null,
           "apps": 28,
           "goals": 1
@@ -58594,9 +58549,9 @@
         {
           "years": "2016–2021",
           "club": "Leganes",
-          "league": null,
-          "leagueRaw": "Segunda División",
-          "country": "Spain",
+          "league": "laliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 155,
           "goals": 1
         },
@@ -61802,7 +61757,7 @@
         },
         {
           "years": "2014–2016",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -62393,7 +62348,7 @@
         },
         {
           "years": "2018–2020",
-          "club": "CF Montréal",
+          "club": "Montreal Impact",
           "league": null,
           "leagueRaw": "Major League Soccer",
           "country": "USA",
@@ -68541,7 +68496,7 @@
           "goals": 0
         },
         {
-          "years": "2003–2005",
+          "years": "2003–2006",
           "club": "Brescia",
           "league": null,
           "leagueRaw": "Storico",
@@ -68588,9 +68543,9 @@
         {
           "years": "2013–2018",
           "club": "Cesena",
-          "league": null,
-          "leagueRaw": "Serie B",
-          "country": "Italy",
+          "league": "seriea",
+          "leagueRaw": null,
+          "country": null,
           "apps": 48,
           "goals": 0
         },
@@ -82540,7 +82495,7 @@
           "league": null,
           "leagueRaw": "Primera División",
           "country": null,
-          "apps": 23,
+          "apps": 24,
           "goals": 24
         },
         {
@@ -82589,11 +82544,11 @@
           "goals": 0
         },
         {
-          "years": "2024",
+          "years": "2024–2025",
           "club": "Universidad Católica",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Primera División",
+          "country": "Chile",
           "apps": 12,
           "goals": 2
         },
@@ -83396,22 +83351,13 @@
           "goals": 2
         },
         {
-          "years": "2025",
-          "club": "Cavese",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 28,
-          "goals": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Cavese",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 28,
+          "goals": 1,
           "current": true
         }
       ],
@@ -87344,22 +87290,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Cittadella",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 22,
-          "goals": 3
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Cittadella",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 22,
+          "goals": 3,
           "current": true
         }
       ],
@@ -87584,22 +87521,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Potenza",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 24,
-          "goals": 3
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Potenza",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 24,
+          "goals": 3,
           "current": true
         }
       ],
@@ -89933,21 +89861,12 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Team Altamura",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 21,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Team Altamura",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 21,
           "goals": 0,
           "current": true
         }
@@ -92096,22 +92015,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Casarano",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 25,
-          "goals": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Casarano",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 25,
+          "goals": 1,
           "current": true
         }
       ],
@@ -93759,7 +93669,7 @@
         },
         {
           "years": "2017",
-          "club": "Akhmat Grozny",
+          "club": "Terek Grozny",
           "league": null,
           "leagueRaw": "Premier League",
           "country": "Russia",
@@ -95812,21 +95722,12 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Trento",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 16,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Trento",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 16,
           "goals": 0,
           "current": true
         }
@@ -96142,22 +96043,13 @@
           "goals": 30
         },
         {
-          "years": "2025",
-          "club": "Benevento",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 32,
-          "goals": 11
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Benevento",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 32,
+          "goals": 11,
           "current": true
         }
       ],
@@ -96451,7 +96343,7 @@
         },
         {
           "years": "2013–2014",
-          "club": "CF Montréal",
+          "club": "Montreal Impact",
           "league": null,
           "leagueRaw": "Major League Soccer",
           "country": "USA",
@@ -96996,9 +96888,9 @@
         },
         {
           "years": "2014–2015",
-          "club": "Grasshopper Club Zurich",
+          "club": "Grasshoppers",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Super League",
           "country": null,
           "apps": 6,
           "goals": 0
@@ -97195,21 +97087,12 @@
           "goals": 0
         },
         {
-          "years": "2024",
-          "club": "Neftçi Baku",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 57,
-          "goals": 0
-        },
-        {
-          "years": "2025–2026",
+          "years": "2024–2026",
           "club": "Neftçi Baku",
           "league": null,
           "leagueRaw": "Premyer Liqa",
           "country": "Azerbaijan",
-          "apps": 30,
+          "apps": 57,
           "goals": 0,
           "current": true
         }
@@ -103275,22 +103158,13 @@
           "goals": 14
         },
         {
-          "years": "2025",
-          "club": "Livorno",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 27,
-          "goals": 11
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Livorno",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 27,
+          "goals": 11,
           "current": true
         }
       ],
@@ -111609,7 +111483,7 @@
           "years": "2001–2010",
           "club": "AC Milan",
           "league": null,
-          "leagueRaw": "Serie A",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 194,
           "goals": 12
@@ -111664,7 +111538,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Odisha",
+          "club": "Delhi Dynamos",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": null,
@@ -119837,9 +119711,9 @@
       "career": [
         {
           "years": "2004–2007",
-          "club": "Arsenal Sarandi",
+          "club": "Arsenal de Sarandí",
           "league": null,
-          "leagueRaw": "Liga Profesional Argentina",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 57,
           "goals": 6
@@ -120462,7 +120336,7 @@
         },
         {
           "years": "2012–2014",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -125054,21 +124928,12 @@
           "goals": 9
         },
         {
-          "years": "2025",
-          "club": "Ravenna",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 10,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Ravenna",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 10,
           "goals": 0,
           "current": true
         }
@@ -125496,22 +125361,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Carpi",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 48,
-          "goals": 6
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Carpi",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 48,
+          "goals": 6,
           "current": true
         }
       ],
@@ -126723,7 +126579,7 @@
         },
         {
           "years": "2000–2002",
-          "club": "Copenhagen",
+          "club": "FC Copenhagen",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -126734,7 +126590,7 @@
           "years": "2002–2006",
           "club": "FC Schalke 04",
           "league": null,
-          "leagueRaw": "Bundesliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 111,
           "goals": 3
@@ -126786,7 +126642,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Copenhagen",
+          "club": "FC Copenhagen",
           "league": null,
           "leagueRaw": "Superliga",
           "country": "Denmark",
@@ -126954,7 +126810,7 @@
         },
         {
           "years": "2015–2016",
-          "club": "Odisha",
+          "club": "Delhi Dynamos",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": null,
@@ -129002,22 +128858,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Ravenna",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 29,
-          "goals": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Ravenna",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 29,
+          "goals": 1,
           "current": true
         }
       ],
@@ -129576,7 +129423,7 @@
         },
         {
           "years": "2017–2018",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -131422,19 +131269,10 @@
           "goals": 2
         },
         {
-          "years": "2007",
-          "club": "Talleres de Córdoba",
-          "league": null,
-          "leagueRaw": "Prim B Nacional",
-          "country": null,
-          "apps": 11,
-          "goals": 0
-        },
-        {
           "years": "2007–2008",
           "club": "Talleres de Córdoba",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Prim B Nacional",
           "country": null,
           "apps": 11,
           "goals": 0
@@ -132598,10 +132436,10 @@
       "role": "D",
       "career": [
         {
-          "years": "2000–2003",
-          "club": "Neuchatel Xamax FC",
+          "years": "2000–2005",
+          "club": "Neuchâtel Xamax",
           "league": null,
-          "leagueRaw": "Super League",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 126,
           "goals": 1
@@ -133676,22 +133514,13 @@
           "goals": 8
         },
         {
-          "years": "2022",
-          "club": "Viktoria Plzeň",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2023–2026",
+          "years": "2022–2026",
           "club": "Viktoria Plzeň",
           "league": null,
           "leagueRaw": "Czech Liga",
           "country": "Czech-Republic",
-          "apps": 59,
-          "goals": 19,
+          "apps": 61,
+          "goals": 20,
           "current": true
         }
       ],
@@ -133863,11 +133692,11 @@
           "goals": 0
         },
         {
-          "years": "2021–2022",
-          "club": "UNAM",
+          "years": "2022",
+          "club": "U.N.A.M. - Pumas",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Liga MX",
+          "country": "Mexico",
           "apps": 18,
           "goals": 0
         },
@@ -135770,7 +135599,7 @@
         },
         {
           "years": "2012–2013",
-          "club": "İstanbul Başakşehir",
+          "club": "İstanbul BB",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -137735,7 +137564,7 @@
         },
         {
           "years": "2015–2016",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -141350,21 +141179,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Cittadella",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 25,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Cittadella",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 25,
           "goals": 0,
           "current": true
         }
@@ -143646,7 +143466,7 @@
         },
         {
           "years": "2016–2017",
-          "club": "Akhmat Grozny",
+          "club": "Terek Grozny",
           "league": null,
           "leagueRaw": "Premier League",
           "country": "Russia",
@@ -143736,7 +143556,7 @@
         },
         {
           "years": "2024–2025",
-          "club": "Muscelul Câmpulung",
+          "club": "AFC Câmpulung Muscel",
           "league": null,
           "leagueRaw": "Liga II",
           "country": "Romania",
@@ -146061,40 +145881,13 @@
           "goals": 1
         },
         {
-          "years": "2015–2015",
-          "club": "Trapani",
-          "league": null,
-          "leagueRaw": "Serie B",
-          "country": null,
-          "apps": 21,
-          "goals": 7
-        },
-        {
           "years": "2015–2016",
           "club": "Trapani",
           "league": null,
           "leagueRaw": "Serie B",
           "country": null,
-          "apps": 21,
-          "goals": 7
-        },
-        {
-          "years": "2016–2016",
-          "club": "Trapani",
-          "league": null,
-          "leagueRaw": "Serie B",
-          "country": "Italy",
-          "apps": 17,
-          "goals": 3
-        },
-        {
-          "years": "2016–2016",
-          "club": "Trapani",
-          "league": null,
-          "leagueRaw": "Serie B",
-          "country": "Italy",
-          "apps": 17,
-          "goals": 3
+          "apps": 38,
+          "goals": 10
         },
         {
           "years": "2016–2017",
@@ -147147,10 +146940,10 @@
         },
         {
           "years": "2017–2018",
-          "club": "UNAM",
+          "club": "U.N.A.M. - Pumas",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Liga MX",
+          "country": "Mexico",
           "apps": 21,
           "goals": 0
         },
@@ -149553,22 +149346,13 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Biellese",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 30,
-          "goals": 13
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Biellese",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 30,
+          "goals": 13,
           "current": true
         }
       ],
@@ -149951,7 +149735,7 @@
         },
         {
           "years": "2013–2015",
-          "club": "Al-Duhail",
+          "club": "Lekhwiya",
           "league": null,
           "leagueRaw": "Stars League",
           "country": "Qatar",
@@ -150490,7 +150274,7 @@
         },
         {
           "years": "2015–2017",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -150689,20 +150473,11 @@
           "goals": 0
         },
         {
-          "years": "2021",
+          "years": "2021–2022",
           "club": "Estudiantes Mérida",
           "league": null,
           "leagueRaw": "Primera División",
           "country": "Venezuela",
-          "apps": 6,
-          "goals": 0
-        },
-        {
-          "years": "2021",
-          "club": "Estudiantes Mérida",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 6,
           "goals": 0
         }
@@ -153652,21 +153427,12 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Giugliano",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 5,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Giugliano",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 5,
           "goals": 0,
           "current": true
         }
@@ -154035,8 +153801,8 @@
         {
           "years": "2010–2014",
           "club": "Hellas Verona",
-          "league": null,
-          "leagueRaw": "Storico",
+          "league": "seriea",
+          "leagueRaw": null,
           "country": null,
           "apps": null,
           "goals": null
@@ -156344,7 +156110,7 @@
         },
         {
           "years": "2001–2003",
-          "club": "Porto",
+          "club": "FC Porto",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -156362,7 +156128,7 @@
         },
         {
           "years": "2005–2005",
-          "club": "Porto",
+          "club": "FC Porto",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
@@ -156380,7 +156146,7 @@
         },
         {
           "years": "2006–2008",
-          "club": "Porto",
+          "club": "FC Porto",
           "league": null,
           "leagueRaw": "Primeira Liga",
           "country": null,
@@ -156744,7 +156510,7 @@
           "goals": 0
         },
         {
-          "years": "2015–2016",
+          "years": "2015",
           "club": "Toledo",
           "league": null,
           "leagueRaw": "Segunda B",
@@ -156752,15 +156518,6 @@
           "apps": 8,
           "goals": 3,
           "gc": 1
-        },
-        {
-          "years": "2016",
-          "club": "Delhi Dynamos",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 12,
-          "goals": 0
         },
         {
           "years": "2016–2017",
@@ -157380,10 +157137,10 @@
         },
         {
           "years": "2022–2023",
-          "club": "UNAM",
+          "club": "U.N.A.M. - Pumas",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Liga MX",
+          "country": "Mexico",
           "apps": 13,
           "goals": 0
         }
@@ -165114,7 +164871,7 @@
         },
         {
           "years": "2011–2012",
-          "club": "San Marino",
+          "club": "San Marino Calcio",
           "league": null,
           "leagueRaw": "Lega Pro 2",
           "country": null,
@@ -167458,9 +167215,9 @@
         {
           "years": "2016–2018",
           "club": "Pescara",
-          "league": null,
-          "leagueRaw": "Serie B",
-          "country": "Italy",
+          "league": "seriea",
+          "leagueRaw": null,
+          "country": null,
           "apps": 32,
           "goals": 2
         },
@@ -169277,7 +169034,7 @@
         },
         {
           "years": "2019–2020",
-          "club": "CF Montréal",
+          "club": "Montreal Impact",
           "league": null,
           "leagueRaw": "Major League Soccer",
           "country": "USA",
@@ -170083,7 +169840,7 @@
       "career": [
         {
           "years": "2013–2015",
-          "club": "Academico Viseu",
+          "club": "Académico de Viseu",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": null,
@@ -172641,9 +172398,9 @@
       "career": [
         {
           "years": "2010–2014",
-          "club": "FK Vozdovac",
+          "club": "Voždovac",
           "league": null,
-          "leagueRaw": "Super Liga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 89,
           "goals": 15
@@ -172853,17 +172610,8 @@
           "goals": 4
         },
         {
-          "years": "2016",
-          "club": "Braga B",
-          "league": null,
-          "leagueRaw": "Segunda Liga",
-          "country": "Portugal",
-          "apps": 9,
-          "goals": 2
-        },
-        {
           "years": "2016–2018",
-          "club": "Braga B",
+          "club": "SC Braga B",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -173628,7 +173376,7 @@
         },
         {
           "years": "2014–2016",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -174577,15 +174325,6 @@
           "country": null,
           "apps": 25,
           "goals": 2
-        },
-        {
-          "years": "2010–2011",
-          "club": "Arsenal de Sarandí",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
         },
         {
           "years": "2010–2013",
@@ -176195,7 +175934,7 @@
           "years": "2013–2014",
           "club": "Argentinos Juniors",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Liga Profesional Argentina",
           "country": null,
           "apps": 18,
           "goals": 0
@@ -176212,9 +175951,9 @@
         {
           "years": "2014–2016",
           "club": "Metz",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 51,
           "goals": 3
         },
@@ -177677,22 +177416,13 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Górnik Łęczna",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 13,
-          "goals": 2
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Górnik Łęczna",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 13,
+          "goals": 2,
           "current": true
         }
       ],
@@ -180931,7 +180661,7 @@
       "career": [
         {
           "years": "2010",
-          "club": "Braga",
+          "club": "SC Braga",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
@@ -180958,7 +180688,7 @@
         },
         {
           "years": "2012",
-          "club": "Braga",
+          "club": "SC Braga",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -191665,10 +191395,10 @@
         },
         {
           "years": "2024–2025",
-          "club": "UNAM",
+          "club": "U.N.A.M. - Pumas",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Liga MX",
+          "country": "Mexico",
           "apps": 32,
           "goals": 8
         },
@@ -191832,7 +191562,7 @@
           "years": "2015–2016",
           "club": "Universidad Católica",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Primera División",
           "country": null,
           "apps": 2,
           "goals": 1
@@ -196564,10 +196294,10 @@
       "role": "D",
       "career": [
         {
-          "years": "2001–2003",
-          "club": "AS Trencin",
+          "years": "2001–2004",
+          "club": "Trenčín",
           "league": null,
-          "leagueRaw": "Super Liga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 45,
           "goals": 0
@@ -198010,21 +197740,12 @@
           "goals": 6
         },
         {
-          "years": "2024",
-          "club": "Al-Qadsiah",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 62,
-          "goals": 8
-        },
-        {
-          "years": "2025–2026",
+          "years": "2024–2026",
           "club": "Al-Qadsiah",
           "league": null,
           "leagueRaw": "Pro League",
           "country": "Saudi-Arabia",
-          "apps": 33,
+          "apps": 60,
           "goals": 8,
           "current": true
         }
@@ -201952,22 +201673,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Gubbio",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 29,
-          "goals": 5
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Gubbio",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 29,
+          "goals": 5,
           "current": true
         }
       ],
@@ -205472,10 +205184,10 @@
         },
         {
           "years": "2023–2025",
-          "club": "UNAM",
+          "club": "U.N.A.M. - Pumas",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Liga MX",
+          "country": "Mexico",
           "apps": 60,
           "goals": 1
         },
@@ -214200,8 +213912,8 @@
           "years": "2018–2019",
           "club": "Argentinos Juniors",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Liga Profesional Argentina",
+          "country": "Argentina",
           "apps": 3,
           "goals": 0
         },
@@ -219988,8 +219700,8 @@
           "league": null,
           "leagueRaw": "Liga MX",
           "country": "Mexico",
-          "apps": 39,
-          "goals": 1
+          "apps": 49,
+          "goals": 2
         },
         {
           "years": "2021–2022",
@@ -228820,7 +228532,7 @@
         },
         {
           "years": "2016–2017",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -239438,22 +239150,13 @@
           "goals": 25
         },
         {
-          "years": "2025",
-          "club": "Al-Qadsiah",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 41,
-          "goals": 25
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Al-Qadsiah",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 41,
+          "goals": 25,
           "current": true
         }
       ],
@@ -240058,7 +239761,7 @@
       "isGK": true,
       "career": [
         {
-          "years": "2018–2021",
+          "years": "2016–2021",
           "club": "OB",
           "league": null,
           "leagueRaw": "Superliga",
@@ -249864,8 +249567,8 @@
           "league": null,
           "leagueRaw": "National 2 - Group A",
           "country": "France",
-          "apps": 27,
-          "goals": 1
+          "apps": 29,
+          "goals": 0
         },
         {
           "years": "2018–2020",
@@ -251026,7 +250729,7 @@
       "career": [
         {
           "years": "2012–2017",
-          "club": "U. Catolica",
+          "club": "Universidad Católica",
           "league": null,
           "leagueRaw": "Primera División",
           "country": null,
@@ -256398,19 +256101,10 @@
       "role": "A",
       "career": [
         {
-          "years": "2017",
-          "club": "Paris II",
-          "league": null,
-          "leagueRaw": "National 3",
-          "country": null,
-          "apps": 6,
-          "goals": 2
-        },
-        {
           "years": "2017–2018",
           "club": "Paris II",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "National 3",
           "country": null,
           "apps": 6,
           "goals": 2
@@ -269354,7 +269048,7 @@
         },
         {
           "years": "2000–2001",
-          "club": "AFC Bournemouth",
+          "club": "Bournemouth",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -269417,7 +269111,7 @@
         },
         {
           "years": "2017–2018",
-          "club": "AFC Bournemouth",
+          "club": "Bournemouth",
           "league": "pl",
           "leagueRaw": null,
           "country": null,
@@ -275125,7 +274819,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -275143,7 +274837,7 @@
         },
         {
           "years": "2016–2017",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -281910,9 +281604,9 @@
         {
           "years": "2010–2019",
           "club": "Bolton",
-          "league": null,
-          "leagueRaw": "League One",
-          "country": "England",
+          "league": "pl",
+          "leagueRaw": null,
+          "country": null,
           "apps": 212,
           "goals": 15
         },
@@ -281926,20 +281620,11 @@
           "goals": 4
         },
         {
-          "years": "2021–2022",
+          "years": "2021–2023",
           "club": "Darlington",
           "league": null,
           "leagueRaw": "National League - South",
           "country": "England",
-          "apps": 8,
-          "goals": 1
-        },
-        {
-          "years": "2022–2023",
-          "club": "Darlington",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 19,
           "goals": 1
         }
@@ -288955,7 +288640,7 @@
         },
         {
           "years": "2015",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -289290,7 +288975,7 @@
           "years": "2004–2005",
           "club": "Oldham Athletic",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": null,
           "country": null,
           "apps": 6,
           "goals": 0
@@ -292300,22 +291985,13 @@
           "goals": 11
         },
         {
-          "years": "2025",
-          "club": "Dagenham & Redbridge",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 18,
-          "goals": 6
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Dagenham & Redbridge",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 18,
+          "goals": 6,
           "current": true
         }
       ],
@@ -293559,22 +293235,13 @@
           "goals": 7
         },
         {
-          "years": "2017–2024",
+          "years": "2017–2026",
           "club": "Ajaccio",
           "league": null,
           "leagueRaw": "Ligue 2",
           "country": "France",
           "apps": 212,
           "goals": 6
-        },
-        {
-          "years": "2025",
-          "club": "Ajaccio",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
         }
       ],
       "careerComplete": true,
@@ -300319,7 +299986,7 @@
           "years": "2002–2007",
           "club": "CD Olimpia",
           "league": null,
-          "leagueRaw": "Liga Nacional",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 102,
           "goals": 32
@@ -301009,7 +300676,7 @@
           "years": "2003–2007",
           "club": "CD Olimpia",
           "league": null,
-          "leagueRaw": "Liga Nacional",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 100,
           "goals": 6
@@ -308191,7 +307858,7 @@
         },
         {
           "years": "2023–2024",
-          "club": "U. Catolica",
+          "club": "Universidad Católica",
           "league": null,
           "leagueRaw": "Primera División",
           "country": "Chile",
@@ -309865,7 +309532,7 @@
         },
         {
           "years": "2013",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -309883,7 +309550,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -310121,7 +309788,7 @@
         },
         {
           "years": "2000–2008",
-          "club": "Zenit",
+          "club": "Zenit Saint Petersburg",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -310139,7 +309806,7 @@
         },
         {
           "years": "2011–2012",
-          "club": "Zenit",
+          "club": "Zenit Saint Petersburg",
           "league": null,
           "leagueRaw": "Premier League",
           "country": null,
@@ -310157,7 +309824,7 @@
         },
         {
           "years": "2013–2015",
-          "club": "Zenit",
+          "club": "Zenit Saint Petersburg",
           "league": null,
           "leagueRaw": "Premier League",
           "country": null,
@@ -310840,7 +310507,7 @@
           "years": "2003–2008",
           "club": "FC Porto",
           "league": null,
-          "leagueRaw": "Primeira Liga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 107,
           "goals": 3
@@ -311824,20 +311491,11 @@
           "goals": 16
         },
         {
-          "years": "2020",
+          "years": "2020–2021",
           "club": "Marino de Luanco",
           "league": null,
           "leagueRaw": "Primera División RFEF - Group 5",
           "country": "Spain",
-          "apps": 8,
-          "goals": 2
-        },
-        {
-          "years": "2020–2021",
-          "club": "Marino de Luanco",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 8,
           "goals": 2
         }
@@ -312108,22 +311766,13 @@
       "role": "M",
       "career": [
         {
-          "years": "1998–2002",
+          "years": "1998–2005",
           "club": "Barcelona C",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
           "apps": 64,
           "goals": 8
-        },
-        {
-          "years": "2003–2005",
-          "club": "Barcelona C",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
         },
         {
           "years": "2005–2007",
@@ -317456,7 +317105,7 @@
           "years": "2001–2009",
           "club": "CD Olimpia",
           "league": null,
-          "leagueRaw": "Liga Nacional",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 143,
           "goals": 6
@@ -322532,7 +322181,7 @@
         },
         {
           "years": "2018–2019",
-          "club": "Waasland-Beveren",
+          "club": "Waasland–Beveren",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -326081,22 +325730,13 @@
           "goals": 0
         },
         {
-          "years": "2019–2020",
+          "years": "2019–2022",
           "club": "JS Saint-Pierroise",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2021–2022",
-          "club": "JS Saint-Pierroise",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
+          "apps": 0,
+          "goals": 0
         },
         {
           "years": "2022–2023",
@@ -327299,22 +326939,13 @@
           "gc": 1
         },
         {
-          "years": "2022",
-          "club": "OB",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 50,
-          "goals": 0
-        },
-        {
-          "years": "2023–2026",
+          "years": "2022–2026",
           "club": "OB",
           "league": null,
           "leagueRaw": "Superliga",
           "country": "Denmark",
-          "apps": 33,
-          "goals": 33,
+          "apps": 58,
+          "goals": 62,
           "current": true
         }
       ],
@@ -328782,7 +328413,7 @@
           "years": "2005–2010",
           "club": "FC Midtjylland",
           "league": null,
-          "leagueRaw": "Superliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 84,
           "goals": 2
@@ -328953,7 +328584,7 @@
         },
         {
           "years": "2015",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -328962,7 +328593,7 @@
         },
         {
           "years": "2016–2017",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -332472,20 +332103,11 @@
           "goals": 2
         },
         {
-          "years": "2019",
+          "years": "2019–2020",
           "club": "Atlético Rafaela",
           "league": null,
           "leagueRaw": "Primera Nacional",
           "country": "Argentina",
-          "apps": 16,
-          "goals": 0
-        },
-        {
-          "years": "2019–2020",
-          "club": "Atlético Rafaela",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 16,
           "goals": 0
         },
@@ -332506,15 +332128,6 @@
           "country": null,
           "apps": 9,
           "goals": 0
-        },
-        {
-          "years": "2021",
-          "club": "Unión de Sunchales",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 9,
-          "goals": 1
         },
         {
           "years": "2021–2023",
@@ -336546,7 +336159,7 @@
         },
         {
           "years": "2017–2018",
-          "club": "Tianjin Tianhai",
+          "club": "Tianjin Quanjian",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -336599,22 +336212,13 @@
           "goals": 4
         },
         {
-          "years": "2025",
-          "club": "Intercity",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 11,
-          "goals": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Intercity",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 11,
+          "goals": 1,
           "current": true
         }
       ],
@@ -342642,7 +342246,7 @@
         },
         {
           "years": "2018–2018",
-          "club": "Dalian Professional",
+          "club": "Dalian Yifang",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -347922,7 +347526,7 @@
       "career": [
         {
           "years": "2006–2008",
-          "club": "Almere City FC",
+          "club": "Omniworld",
           "league": null,
           "leagueRaw": "Eerste Divisie",
           "country": null,
@@ -355304,21 +354908,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Wrexham",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 8,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Wrexham",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 8,
           "goals": 0,
           "current": true
         }
@@ -368532,22 +368127,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Hungerford Town",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 14,
-          "goals": 4
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Hungerford Town",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 14,
+          "goals": 4,
           "current": true
         }
       ],
@@ -375102,15 +374688,15 @@
       "career": [
         {
           "years": "2012",
-          "club": "Lyon B",
+          "club": "Olympique Lyonnais II",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
           "apps": 11,
           "goals": 5
         },
         {
-          "years": "2012",
+          "years": "2013",
           "club": "Lyon",
           "league": "ligue1",
           "leagueRaw": null,
@@ -376864,7 +376450,7 @@
       "career": [
         {
           "years": "2006–2007",
-          "club": "Almere City FC",
+          "club": "Omniworld",
           "league": null,
           "leagueRaw": "Eerste Divisie",
           "country": null,
@@ -378094,7 +377680,7 @@
         },
         {
           "years": "2007–2008",
-          "club": "AFC Bournemouth",
+          "club": "Bournemouth",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -378139,7 +377725,7 @@
         },
         {
           "years": "2015–2017",
-          "club": "AFC Bournemouth",
+          "club": "Bournemouth",
           "league": "pl",
           "leagueRaw": null,
           "country": null,
@@ -379997,21 +379583,12 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Châteauroux",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 5,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Châteauroux",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 5,
           "goals": 0,
           "current": true
         }
@@ -381201,7 +380778,7 @@
         },
         {
           "years": "2013–2014",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -383327,7 +382904,7 @@
         },
         {
           "years": "2023–2024",
-          "club": "RWDM",
+          "club": "RWD Molenbeek",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -390096,9 +389673,9 @@
         {
           "years": "2016–2019",
           "club": "Hull City",
-          "league": null,
-          "leagueRaw": "Championship",
-          "country": "England",
+          "league": "pl",
+          "leagueRaw": null,
+          "country": null,
           "apps": 119,
           "goals": 24
         },
@@ -395276,7 +394853,7 @@
         },
         {
           "years": "2021",
-          "club": "Shijiazhuang Ever Bright",
+          "club": "Cangzhou Mighty Lions",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -402334,7 +401911,7 @@
         },
         {
           "years": "2023",
-          "club": "Shijiazhuang Ever Bright",
+          "club": "Cangzhou Mighty Lions",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -419579,7 +419156,7 @@
       "career": [
         {
           "years": "2016–2019",
-          "club": "Argentinos JRS",
+          "club": "Argentinos Juniors",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
           "country": "Argentina",
@@ -419597,7 +419174,7 @@
         },
         {
           "years": "2019",
-          "club": "Argentinos JRS",
+          "club": "Argentinos Juniors",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -432643,11 +432220,11 @@
           "goals": 13
         },
         {
-          "years": "2016",
-          "club": "Lyon II",
+          "years": "2016–2016",
+          "club": "Olympique Lyonnais II",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
           "apps": 16,
           "goals": 6
         },
@@ -437893,10 +437470,10 @@
       "role": "MA",
       "career": [
         {
-          "years": "2018",
-          "club": "Sevilla B",
+          "years": "2018–2018",
+          "club": "Sevilla Atletico",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Primera División RFEF",
           "country": null,
           "apps": 23,
           "goals": 4
@@ -439037,7 +438614,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -442766,7 +442343,7 @@
         },
         {
           "years": "2022–2023",
-          "club": "RWDM",
+          "club": "RWD Molenbeek",
           "league": null,
           "leagueRaw": "Challenger Pro League",
           "country": "Belgium",
@@ -455245,7 +454822,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 85,
-          "goals": 15
+          "goals": 15,
+          "current": true
         }
       ],
       "careerComplete": true,
@@ -459449,15 +459027,6 @@
           "club": "Paris II",
           "league": null,
           "leagueRaw": "National 3",
-          "country": null,
-          "apps": 19,
-          "goals": 2
-        },
-        {
-          "years": "2015",
-          "club": "Paris II",
-          "league": null,
-          "leagueRaw": "Storico",
           "country": null,
           "apps": 19,
           "goals": 2
@@ -467056,7 +466625,7 @@
       "career": [
         {
           "years": "2018–2019",
-          "club": "Ventura County",
+          "club": "LA Galaxy II",
           "league": null,
           "leagueRaw": "USL Championship",
           "country": "USA",
@@ -479500,7 +479069,7 @@
         },
         {
           "years": "2015",
-          "club": "ATK",
+          "club": "Atlético Kolkata",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": null,
@@ -480883,7 +480452,7 @@
         },
         {
           "years": "2017–2018",
-          "club": "Gaziantep FK",
+          "club": "Gazişehir",
           "league": null,
           "leagueRaw": "1. Lig",
           "country": "Turkey",
@@ -485228,7 +484797,7 @@
         },
         {
           "years": "2013–2015",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -485237,7 +484806,7 @@
         },
         {
           "years": "2015–2016",
-          "club": "ATK",
+          "club": "Atlético Kolkata",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": null,
@@ -487764,38 +487333,20 @@
           "goals": 10
         },
         {
-          "years": "2021",
-          "club": "Inter Club d'Escaldes",
-          "league": null,
-          "leagueRaw": "1a Divisió",
-          "country": "Andorra",
-          "apps": 15,
-          "goals": 4
-        },
-        {
           "years": "2021–2022",
           "club": "Inter Club d'Escaldes",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 15,
-          "goals": 4
-        },
-        {
-          "years": "2022",
-          "club": "Atlètic Club d'Escaldes",
-          "league": null,
           "leagueRaw": "1a Divisió",
           "country": "Andorra",
-          "apps": 26,
-          "goals": 5
+          "apps": 15,
+          "goals": 4
         },
         {
           "years": "2022–2023",
           "club": "Atlètic Club d'Escaldes",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "1a Divisió",
+          "country": "Andorra",
           "apps": 26,
           "goals": 5
         }
@@ -488030,9 +487581,9 @@
         },
         {
           "years": "2008–2009",
-          "club": "Sevilla B",
+          "club": "Sevilla Atletico",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Segunda División",
           "country": null,
           "apps": 28,
           "goals": 1
@@ -490981,7 +490532,7 @@
         },
         {
           "years": "2012–2013",
-          "club": "Pafos",
+          "club": "AEP",
           "league": null,
           "leagueRaw": "1. Division",
           "country": null,
@@ -492293,7 +491844,7 @@
           "goals": 20
         },
         {
-          "years": "2013",
+          "years": "2013–2013",
           "club": "El Jaish SC",
           "league": null,
           "leagueRaw": "Stars League",
@@ -492302,25 +491853,16 @@
           "goals": 4
         },
         {
-          "years": "2014",
-          "club": "Al-Rayyan",
+          "years": "2013–2014",
+          "club": "Al-Rayyan SC",
           "league": null,
           "leagueRaw": "Stars League",
           "country": "Qatar",
-          "apps": 8,
-          "goals": 7
-        },
-        {
-          "years": "2014",
-          "club": "Al-Rayyan",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 16,
           "goals": 17
         },
         {
-          "years": "2014",
+          "years": "2014–2015",
           "club": "Levante",
           "league": "laliga",
           "leagueRaw": null,
@@ -492348,7 +491890,7 @@
         },
         {
           "years": "2017–2018",
-          "club": "Odisha",
+          "club": "Delhi Dynamos",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": null,
@@ -493103,20 +492645,11 @@
           "goals": 7
         },
         {
-          "years": "2020–2021",
+          "years": "2020–2022",
           "club": "Internacional de Madrid",
           "league": null,
           "leagueRaw": "Primera División RFEF - Group 2",
           "country": "Spain",
-          "apps": 42,
-          "goals": 11
-        },
-        {
-          "years": "2021–2022",
-          "club": "Internacional de Madrid",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 42,
           "goals": 11
         }
@@ -495790,9 +495323,9 @@
         },
         {
           "years": "2025–2027",
-          "club": "Al Bidda SC",
+          "club": "Al Bidda",
           "league": null,
-          "leagueRaw": null,
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 10,
           "goals": 0
@@ -501318,7 +500851,7 @@
         },
         {
           "years": "2021–2022",
-          "club": "SD Logroñés",
+          "club": "UD Logroñés",
           "league": null,
           "leagueRaw": "Primera División RFEF - Group 2",
           "country": "Spain",
@@ -501353,21 +500886,12 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Recreativo Huelva",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 16,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Recreativo Huelva",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 16,
           "goals": 0,
           "current": true
         }
@@ -502296,7 +501820,7 @@
           "years": "2002–2007",
           "club": "Club Nacional",
           "league": null,
-          "leagueRaw": "Primera División",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 81,
           "goals": 21
@@ -505444,7 +504968,7 @@
         },
         {
           "years": "2022–2025",
-          "club": "U. Catolica",
+          "club": "Universidad Católica",
           "league": null,
           "leagueRaw": "Primera División",
           "country": "Chile",
@@ -509635,7 +509159,7 @@
         },
         {
           "years": "2011",
-          "club": "Al-Duhail",
+          "club": "Lekhwiya",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -511172,7 +510696,7 @@
           "years": "2007–2009",
           "club": "FK Partizan",
           "league": null,
-          "leagueRaw": "Super Liga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 55,
           "goals": 1
@@ -515173,11 +514697,11 @@
           "goals": 6
         },
         {
-          "years": "2021–2022",
+          "years": "2021–2023",
           "club": "Universidad Católica",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Primera División",
+          "country": "Chile",
           "apps": 20,
           "goals": 0
         }
@@ -515350,22 +514874,22 @@
           "goals": 1
         },
         {
-          "years": "2008–2009",
-          "club": "Deportivo La Coruña B",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 58,
-          "goals": 1
-        },
-        {
-          "years": "2009–2010",
+          "years": "2009",
           "club": "Deportivo La Coruña",
           "league": null,
           "leagueRaw": "La Liga",
           "country": null,
           "apps": 5,
           "goals": 0
+        },
+        {
+          "years": "2009–2010",
+          "club": "Deportivo La Coruña B",
+          "league": null,
+          "leagueRaw": "Storico",
+          "country": null,
+          "apps": 58,
+          "goals": 1
         },
         {
           "years": "2011–2012",
@@ -515901,7 +515425,7 @@
           "goals": 1
         },
         {
-          "years": "2013–2013",
+          "years": "2013–2014",
           "club": "New York Cosmos",
           "league": null,
           "leagueRaw": "Storico",
@@ -516508,19 +516032,10 @@
           "goals": 0
         },
         {
-          "years": "2018",
-          "club": "Internacional de Madrid",
-          "league": null,
-          "leagueRaw": "Primera División RFEF",
-          "country": null,
-          "apps": 6,
-          "goals": 0
-        },
-        {
           "years": "2018–2019",
           "club": "Internacional de Madrid",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Primera División RFEF",
           "country": null,
           "apps": 6,
           "goals": 0
@@ -518587,21 +518102,12 @@
           "goals": 12
         },
         {
-          "years": "2024",
-          "club": "Al-Qadsiah",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2025–2026",
+          "years": "2024–2026",
           "club": "Al-Qadsiah",
           "league": null,
           "leagueRaw": "Pro League",
           "country": "Saudi-Arabia",
-          "apps": 34,
+          "apps": 65,
           "goals": 0,
           "current": true
         }
@@ -520511,16 +520017,16 @@
           "goals": 13
         },
         {
-          "years": "2013",
-          "club": "UNAM",
+          "years": "2014",
+          "club": "U.N.A.M. - Pumas",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Liga MX",
           "country": null,
           "apps": 16,
           "goals": 2
         },
         {
-          "years": "2014",
+          "years": "2015",
           "club": "Tigre",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
@@ -520628,22 +520134,13 @@
           "goals": 2
         },
         {
-          "years": "2025",
-          "club": "Santa Cruz",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 3,
-          "goals": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Santa Cruz",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 3,
+          "goals": 1,
           "current": true
         }
       ],
@@ -521430,7 +520927,7 @@
         },
         {
           "years": "2015",
-          "club": "ATK",
+          "club": "Atlético de Kolkata",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": null,
@@ -521742,21 +521239,12 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Racing Ferrol",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 27,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Racing Ferrol",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 27,
           "goals": 0,
           "current": true
         }
@@ -524521,7 +524009,7 @@
         },
         {
           "years": "2008–2009",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -527412,7 +526900,7 @@
         },
         {
           "years": "2016–2022",
-          "club": "U. Catolica",
+          "club": "Universidad Católica",
           "league": null,
           "leagueRaw": "Primera División",
           "country": "Chile",
@@ -529791,8 +529279,8 @@
         {
           "years": "2011–2022",
           "club": "Osasuna",
-          "league": null,
-          "leagueRaw": "Segunda División",
+          "league": "laliga",
+          "leagueRaw": null,
           "country": null,
           "apps": 326,
           "goals": 58
@@ -529816,20 +529304,11 @@
           "goals": 5
         },
         {
-          "years": "2024",
+          "years": "2024–2025",
           "club": "Inter Club d'Escaldes",
           "league": null,
           "leagueRaw": "1a Divisió",
           "country": "Andorra",
-          "apps": 9,
-          "goals": 1
-        },
-        {
-          "years": "2024–2025",
-          "club": "Inter Club d'Escaldes",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 9,
           "goals": 1
         },
@@ -530190,9 +529669,9 @@
         {
           "years": "2019–2024",
           "club": "Eibar",
-          "league": null,
-          "leagueRaw": "Segunda División",
-          "country": "Spain",
+          "league": "laliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 79,
           "goals": 0
         },
@@ -530206,21 +529685,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Extremadura",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 9,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Extremadura",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 9,
           "goals": 0,
           "current": true
         }
@@ -530863,9 +530333,9 @@
         },
         {
           "years": "2010–2011",
-          "club": "Sevilla B",
+          "club": "Sevilla Atletico",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Primera División RFEF",
           "country": null,
           "apps": 64,
           "goals": 5
@@ -534109,7 +533579,7 @@
           "years": "2003–2007",
           "club": "FC Schalke 04",
           "league": null,
-          "leagueRaw": "Bundesliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 113,
           "goals": 8
@@ -534144,9 +533614,9 @@
         {
           "years": "2016–2018",
           "club": "SV Darmstadt 98",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 33,
           "goals": 1
         }
@@ -537982,15 +537452,6 @@
           "goals": 0
         },
         {
-          "years": "2013",
-          "club": "Celta Vigo",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 10,
-          "goals": 0
-        },
-        {
           "years": "2013–2016",
           "club": "Panathinaikos",
           "league": null,
@@ -540119,22 +539580,13 @@
           "goals": 3
         },
         {
-          "years": "2025",
-          "club": "Conquense",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 32,
-          "goals": 7
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Conquense",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 32,
+          "goals": 7,
           "current": true
         }
       ],
@@ -540458,22 +539910,13 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Amorebieta",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 26,
-          "goals": 2
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Amorebieta",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 26,
+          "goals": 2,
           "current": true
         }
       ],
@@ -540757,21 +540200,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Melilla",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 20,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Melilla",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 20,
           "goals": 0,
           "current": true
         }
@@ -542754,7 +542188,7 @@
         },
         {
           "years": "2016–2019",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -543130,20 +542564,11 @@
           "goals": 2
         },
         {
-          "years": "2021–2022",
+          "years": "2021–2023",
           "club": "Atlètic Club d'Escaldes",
           "league": null,
           "leagueRaw": "1a Divisió",
           "country": "Andorra",
-          "apps": 36,
-          "goals": 6
-        },
-        {
-          "years": "2022–2023",
-          "club": "Atlètic Club d'Escaldes",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 36,
           "goals": 6
         }
@@ -546578,7 +546003,7 @@
         },
         {
           "years": "2015",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -551190,7 +550615,7 @@
         },
         {
           "years": "2015–2017",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -553337,7 +552762,7 @@
         },
         {
           "years": "2010–2013",
-          "club": "Argentinos JRS",
+          "club": "Argentinos Juniors",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
           "country": null,
@@ -554413,7 +553838,7 @@
         },
         {
           "years": "2018–2020",
-          "club": "Zhejiang",
+          "club": "Zhejiang Greentown",
           "league": null,
           "leagueRaw": "League One",
           "country": "China",
@@ -554520,7 +553945,7 @@
         },
         {
           "years": "2012–2014",
-          "club": "Internacional de Bogotá",
+          "club": "La Equidad",
           "league": null,
           "leagueRaw": "Primera A",
           "country": null,
@@ -556733,11 +556158,11 @@
           "goals": 7
         },
         {
-          "years": "2016",
-          "club": "UNAM",
+          "years": "2016–2016",
+          "club": "U.N.A.M. - Pumas",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Liga MX",
+          "country": "Mexico",
           "apps": 13,
           "goals": 0
         },
@@ -557751,7 +557176,7 @@
         },
         {
           "years": "2013–2014",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -561523,7 +560948,7 @@
         },
         {
           "years": "2017–2018",
-          "club": "Odisha",
+          "club": "Delhi Dynamos",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": null,
@@ -564317,7 +563742,7 @@
         },
         {
           "years": "2018–2019",
-          "club": "Dalian Professional",
+          "club": "Dalian Yifang",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -565444,7 +564869,7 @@
         },
         {
           "years": "2019–2020",
-          "club": "Zhejiang",
+          "club": "Zhejiang Greentown",
           "league": null,
           "leagueRaw": "League One",
           "country": "China",
@@ -565600,7 +565025,7 @@
         },
         {
           "years": "2017–2022",
-          "club": "Hebei China Fortune",
+          "club": "Hebei FC",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -569642,20 +569067,11 @@
           "goals": 1
         },
         {
-          "years": "2024",
+          "years": "2024–2025",
           "club": "Inter Club d'Escaldes",
           "league": null,
           "leagueRaw": "1a Divisió",
           "country": "Andorra",
-          "apps": 10,
-          "goals": 0
-        },
-        {
-          "years": "2024–2025",
-          "club": "Inter Club d'Escaldes",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 10,
           "goals": 0
         },
@@ -576756,22 +576172,13 @@
           "goals": 2
         },
         {
-          "years": "2025",
-          "club": "Shanghai Port",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 28,
-          "goals": 2
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Shanghai Port",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 28,
+          "goals": 2,
           "current": true
         }
       ],
@@ -578933,7 +578340,7 @@
         },
         {
           "years": "2018–2019",
-          "club": "Dalian Professional",
+          "club": "Dalian Yifang",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -580939,22 +580346,13 @@
           "goals": 2
         },
         {
-          "years": "2013",
-          "club": "Marbella FC",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 10,
-          "goals": 3
-        },
-        {
           "years": "2013–2014",
           "club": "Marbella FC",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
-          "apps": 21,
-          "goals": 7
+          "apps": 31,
+          "goals": 10
         },
         {
           "years": "2014–2015",
@@ -582967,22 +582365,13 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Tarazona",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 22,
-          "goals": 2
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Tarazona",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 22,
+          "goals": 2,
           "current": true
         }
       ],
@@ -586051,7 +585440,7 @@
       "career": [
         {
           "years": "2009–2011",
-          "club": "Internacional de Bogotá",
+          "club": "La Equidad",
           "league": null,
           "leagueRaw": "Primera A",
           "country": null,
@@ -589677,9 +589066,9 @@
         {
           "years": "2018–2020",
           "club": "Rayo Vallecano",
-          "league": null,
-          "leagueRaw": "Segunda División",
-          "country": "Spain",
+          "league": "laliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 101,
           "goals": 3
         },
@@ -591856,22 +591245,13 @@
           "goals": 10
         },
         {
-          "years": "2022",
-          "club": "Shanghai Port",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2023–2026",
+          "years": "2022–2026",
           "club": "Shanghai Port",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
-          "apps": 66,
-          "goals": 53,
+          "apps": 78,
+          "goals": 64,
           "current": true
         }
       ],
@@ -592002,22 +591382,13 @@
           "goals": 4
         },
         {
-          "years": "2025",
-          "club": "FC Cartagena",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 30,
-          "goals": 3
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "FC Cartagena",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 30,
+          "goals": 3,
           "current": true
         }
       ],
@@ -594872,9 +594243,9 @@
         },
         {
           "years": "2018–2019",
-          "club": "Sevilla B",
+          "club": "Sevilla Atletico",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Primera División RFEF",
           "country": null,
           "apps": 30,
           "goals": 6
@@ -597464,15 +596835,6 @@
           "country": "Argentina",
           "apps": 33,
           "goals": 4
-        },
-        {
-          "years": "2025",
-          "club": "Racing de Córdoba",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 39,
-          "goals": 8
         },
         {
           "years": "2025–2027",
@@ -603978,7 +603340,7 @@
         },
         {
           "years": "2013–2014",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Challenger Pro League",
           "country": null,
@@ -603996,7 +603358,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -604506,7 +603868,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Internacional de Bogotá",
+          "club": "La Equidad",
           "league": null,
           "leagueRaw": "Primera A",
           "country": null,
@@ -607804,11 +607166,11 @@
           "goals": 0
         },
         {
-          "years": "2022–2025",
+          "years": "2022–2026",
           "club": "AEK Athens FC",
           "league": null,
-          "leagueRaw": "Super League 1",
-          "country": "Greece",
+          "leagueRaw": "Storico",
+          "country": null,
           "apps": 84,
           "goals": 3
         },
@@ -608065,19 +607427,10 @@
           "goals": 0
         },
         {
-          "years": "2018",
-          "club": "Internacional de Madrid",
-          "league": null,
-          "leagueRaw": "Primera División RFEF",
-          "country": null,
-          "apps": 24,
-          "goals": 5
-        },
-        {
           "years": "2018–2019",
           "club": "Internacional de Madrid",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Primera División RFEF",
           "country": null,
           "apps": 24,
           "goals": 5
@@ -610600,40 +609953,13 @@
           "goals": null
         },
         {
-          "years": "2018–2018",
-          "club": "Extremadura UD II",
-          "league": null,
-          "leagueRaw": "Tercera División RFEF",
-          "country": null,
-          "apps": 20,
-          "goals": 1
-        },
-        {
           "years": "2018–2019",
-          "club": "Extremadura UD II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 20,
-          "goals": 1
-        },
-        {
-          "years": "2019–2019",
           "club": "Extremadura UD II",
           "league": null,
           "leagueRaw": "Tercera División RFEF - Group 18",
           "country": "Spain",
-          "apps": 22,
-          "goals": 3
-        },
-        {
-          "years": "2019",
-          "club": "Extremadura UD II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 22,
-          "goals": 3
+          "apps": 42,
+          "goals": 4
         },
         {
           "years": "2019–2020",
@@ -612680,12 +612006,12 @@
       "career": [
         {
           "years": "2008–2009",
-          "club": "Arsenal Sarandi",
+          "club": "Arsenal de Sarandí",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
           "country": null,
-          "apps": 51,
-          "goals": 9
+          "apps": 13,
+          "goals": 1
         },
         {
           "years": "2009–2010",
@@ -612706,31 +612032,13 @@
           "goals": 11
         },
         {
-          "years": "2011–2011",
-          "club": "Arsenal Sarandi",
+          "years": "2011–2013",
+          "club": "Arsenal de Sarandí",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
           "country": null,
-          "apps": 10,
-          "goals": 1
-        },
-        {
-          "years": "2011",
-          "club": "Gimnasia Jujuy",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 19,
+          "apps": 43,
           "goals": 11
-        },
-        {
-          "years": "2012–2013",
-          "club": "Arsenal Sarandi",
-          "league": null,
-          "leagueRaw": "Liga Profesional Argentina",
-          "country": null,
-          "apps": 33,
-          "goals": 10
         },
         {
           "years": "2013–2014",
@@ -613193,7 +612501,7 @@
         },
         {
           "years": "2018–2021",
-          "club": "U. Catolica",
+          "club": "Universidad Católica",
           "league": null,
           "leagueRaw": "Primera División",
           "country": "Chile",
@@ -613212,7 +612520,7 @@
         },
         {
           "years": "2022–2023",
-          "club": "U. Catolica",
+          "club": "Universidad Católica",
           "league": null,
           "leagueRaw": "Primera División",
           "country": "Chile",
@@ -614565,22 +613873,13 @@
           "goals": 4
         },
         {
-          "years": "2024",
-          "club": "Al-Qadsiah",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 69,
-          "goals": 1
-        },
-        {
-          "years": "2025–2026",
+          "years": "2024–2026",
           "club": "Al-Qadsiah",
           "league": null,
           "leagueRaw": "Pro League",
           "country": "Saudi-Arabia",
-          "apps": 28,
-          "goals": 0,
+          "apps": 58,
+          "goals": 1,
           "current": true
         }
       ],
@@ -615012,21 +614311,12 @@
           "goals": 32
         },
         {
-          "years": "2021–2021",
-          "club": "Celta de Vigo",
+          "years": "2021–2022",
+          "club": "Celta Vigo",
           "league": "laliga",
           "leagueRaw": null,
           "country": null,
           "apps": 31,
-          "goals": 2
-        },
-        {
-          "years": "2021–2022",
-          "club": "Celta de Vigo",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 34,
           "goals": 2
         },
         {
@@ -622309,10 +621599,10 @@
         },
         {
           "years": "2020–2021",
-          "club": "Lyon B",
+          "club": "Olympique Lyonnais II",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
           "apps": 2,
           "goals": 0
         },
@@ -626527,7 +625817,7 @@
         },
         {
           "years": "2020–2021",
-          "club": "Dalian Professional",
+          "club": "Dalian Pro",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -626656,15 +625946,6 @@
           "club": "Paris II",
           "league": null,
           "leagueRaw": "National 3",
-          "country": null,
-          "apps": 10,
-          "goals": 0
-        },
-        {
-          "years": "2012",
-          "club": "Paris II",
-          "league": null,
-          "leagueRaw": "Storico",
           "country": null,
           "apps": 10,
           "goals": 0
@@ -631178,15 +630459,6 @@
           "goals": 2
         },
         {
-          "years": "2022",
-          "club": "Paris II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 20,
-          "goals": 2
-        },
-        {
           "years": "2022–2023",
           "club": "Paris FC",
           "league": null,
@@ -632792,21 +632064,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Turan Tovuz",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 24,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Turan Tovuz",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 24,
           "goals": 0,
           "current": true
         }
@@ -637998,7 +637261,7 @@
       "career": [
         {
           "years": "2017–2018",
-          "club": "Urartu",
+          "club": "Banants",
           "league": null,
           "leagueRaw": "Premier League",
           "country": "Armenia",
@@ -638576,21 +637839,12 @@
           "goals": 0
         },
         {
-          "years": "2016",
-          "club": "Trapani 1905",
+          "years": "2016–2017",
+          "club": "Trapani",
           "league": null,
           "leagueRaw": "Serie B",
           "country": "Italy",
-          "apps": 14,
-          "goals": 0
-        },
-        {
-          "years": "2017",
-          "club": "Trapani 1905",
-          "league": null,
-          "leagueRaw": "Serie B",
-          "country": "Italy",
-          "apps": 30,
+          "apps": 44,
           "goals": 0
         },
         {
@@ -643055,7 +642309,7 @@
           "goals": 0
         },
         {
-          "years": "2006–2006",
+          "years": "2006",
           "club": "1860 München II",
           "league": null,
           "leagueRaw": "Storico",
@@ -643890,7 +643144,7 @@
       "career": [
         {
           "years": "2004–2005",
-          "club": "VfB Stuttgart II",
+          "club": "Stuttgart II",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -644116,17 +643370,8 @@
       "role": "MA",
       "career": [
         {
-          "years": "2002",
-          "club": "St. Gallen",
-          "league": null,
-          "leagueRaw": "Super League",
-          "country": null,
-          "apps": 30,
-          "goals": 5
-        },
-        {
           "years": "2002–2004",
-          "club": "St. Gallen",
+          "club": "FC ST. Gallen",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -644189,7 +643434,7 @@
         },
         {
           "years": "2016–2019",
-          "club": "St. Gallen",
+          "club": "FC ST. Gallen",
           "league": null,
           "leagueRaw": "Super League",
           "country": "Switzerland",
@@ -647869,7 +647114,7 @@
         },
         {
           "years": "2004–2005",
-          "club": "VfB Stuttgart II",
+          "club": "Stuttgart II",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -647886,19 +647131,10 @@
           "goals": 2
         },
         {
-          "years": "2012",
+          "years": "2012–2013",
           "club": "1899 Hoffenheim",
           "league": "bundesliga",
           "leagueRaw": null,
-          "country": null,
-          "apps": 23,
-          "goals": 1
-        },
-        {
-          "years": "2012–2013",
-          "club": "1899 Hoffenheim",
-          "league": null,
-          "leagueRaw": "Storico",
           "country": null,
           "apps": 23,
           "goals": 1
@@ -647977,7 +647213,7 @@
         },
         {
           "years": "1999–2004",
-          "club": "Schalke 04",
+          "club": "FC Schalke 04",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -647995,7 +647231,7 @@
         },
         {
           "years": "2005–2010",
-          "club": "Schalke 04",
+          "club": "FC Schalke 04",
           "league": null,
           "leagueRaw": "Bundesliga",
           "country": null,
@@ -649233,7 +648469,7 @@
         },
         {
           "years": "2014–2016",
-          "club": "Viktoria Berlin",
+          "club": "BFC Viktoria 1889",
           "league": null,
           "leagueRaw": "Regionalliga",
           "country": null,
@@ -652104,7 +651340,7 @@
           "years": "2002–2007",
           "club": "Stuttgart II",
           "league": null,
-          "leagueRaw": "Regionalliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 75,
           "goals": 9
@@ -652808,7 +652044,7 @@
       "career": [
         {
           "years": "2007",
-          "club": "VfB Stuttgart II",
+          "club": "Stuttgart II",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -660892,7 +660128,7 @@
           "leagueRaw": "2. Bundesliga",
           "country": null,
           "apps": 92,
-          "goals": 25
+          "goals": 24
         },
         {
           "years": "2011–2015",
@@ -662217,7 +661453,7 @@
         },
         {
           "years": "2015–2016",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -663005,7 +662241,7 @@
         },
         {
           "years": "2002–2008",
-          "club": "1899 Hoffenheim II",
+          "club": "Hoffenheim II",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -663032,7 +662268,7 @@
         },
         {
           "years": "2010–2012",
-          "club": "1899 Hoffenheim II",
+          "club": "Hoffenheim II",
           "league": null,
           "leagueRaw": "Regionalliga",
           "country": null,
@@ -663059,7 +662295,7 @@
         },
         {
           "years": "2014–2016",
-          "club": "1899 Hoffenheim II",
+          "club": "Hoffenheim II",
           "league": null,
           "leagueRaw": "Regionalliga",
           "country": null,
@@ -663312,7 +662548,7 @@
       "career": [
         {
           "years": "2008",
-          "club": "TSG 1899 Hoffenheim II",
+          "club": "Hoffenheim II",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -663320,16 +662556,7 @@
           "goals": 2
         },
         {
-          "years": "2008–2009",
-          "club": "1899 Hoffenheim",
-          "league": null,
-          "leagueRaw": "Bundesliga",
-          "country": null,
-          "apps": 29,
-          "goals": 1
-        },
-        {
-          "years": "2009–2013",
+          "years": "2008–2013",
           "club": "1899 Hoffenheim",
           "league": "bundesliga",
           "leagueRaw": null,
@@ -665683,7 +664910,7 @@
         },
         {
           "years": "2018–2020",
-          "club": "Argentinos JRS",
+          "club": "Argentinos Juniors",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
           "country": "Argentina",
@@ -667562,7 +666789,7 @@
           "years": "2006–2008",
           "club": "FC Rot-Weiß Erfurt",
           "league": null,
-          "leagueRaw": "Regionalliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 74,
           "goals": 34
@@ -669343,7 +668570,7 @@
         },
         {
           "years": "2008–2009",
-          "club": "Akhmat Grozny",
+          "club": "Terek Grozny",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -671681,15 +670908,6 @@
           "league": null,
           "leagueRaw": "Liga I",
           "country": "Romania",
-          "apps": 9,
-          "goals": 0
-        },
-        {
-          "years": "2022",
-          "club": "U Craiova 1948",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 9,
           "goals": 0
         },
@@ -676479,22 +675697,13 @@
           "gc": 1
         },
         {
-          "years": "2024",
-          "club": "Al-Qadsiah",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 70,
-          "goals": 0
-        },
-        {
-          "years": "2025–2026",
+          "years": "2024–2026",
           "club": "Al-Qadsiah",
           "league": null,
           "leagueRaw": "Pro League",
           "country": "Saudi-Arabia",
-          "apps": 32,
-          "goals": 32,
+          "apps": 64,
+          "goals": 60,
           "current": true
         }
       ],
@@ -677461,21 +676670,12 @@
           "goals": 3
         },
         {
-          "years": "2025",
-          "club": "FC Koper",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 18,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
-          "club": "FC Koper",
+          "years": "2025–2027",
+          "club": "Koper",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 18,
           "goals": 0,
           "current": true
         }
@@ -679023,7 +678223,7 @@
           "years": "2006–2011",
           "club": "FC Copenhagen",
           "league": null,
-          "leagueRaw": "Superliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 138,
           "goals": 5
@@ -679124,15 +678324,6 @@
           "country": null,
           "apps": 1,
           "goals": 0
-        },
-        {
-          "years": "2012",
-          "club": "1899 Hoffenheim",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
         },
         {
           "years": "2013",
@@ -682604,7 +681795,7 @@
           "goals": 6
         },
         {
-          "years": "2008–2008",
+          "years": "2008–2009",
           "club": "F.C. Copenhagen",
           "league": null,
           "leagueRaw": "Storico",
@@ -689035,21 +688226,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Bayern München II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 28,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Bayern München II",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 28,
           "goals": 0,
           "current": true
         }
@@ -691796,13 +690978,13 @@
       "isGK": false,
       "career": [
         {
-          "years": "2008–2009",
+          "years": "2008–2010",
           "club": "SCR Altach",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
-          "apps": null,
-          "goals": null
+          "apps": 96,
+          "goals": 30
         },
         {
           "years": "2010–2010",
@@ -699430,9 +698612,9 @@
         {
           "years": "2017–2019",
           "club": "1. FC Köln",
-          "league": null,
-          "leagueRaw": "2. Bundesliga",
-          "country": "Germany",
+          "league": "bundesliga",
+          "leagueRaw": null,
+          "country": null,
           "apps": 29,
           "goals": 0
         },
@@ -699489,15 +698671,6 @@
           "country": "USA",
           "apps": 18,
           "goals": 0
-        },
-        {
-          "years": "2025",
-          "club": "Rapid Vienna",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 28,
-          "goals": 1
         },
         {
           "years": "2025–2027",
@@ -699886,7 +699059,7 @@
           "years": "2006–2008",
           "club": "SSV Ulm 1846",
           "league": null,
-          "leagueRaw": "Regionalliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 55,
           "goals": 2
@@ -700222,22 +699395,13 @@
           "goals": 2
         },
         {
-          "years": "2024",
-          "club": "WSG Tirol",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 51,
-          "goals": 5
-        },
-        {
-          "years": "2025–2026",
+          "years": "2024–2026",
           "club": "WSG Tirol",
           "league": null,
           "leagueRaw": "Bundesliga",
           "country": "Austria",
-          "apps": 28,
-          "goals": 2,
+          "apps": 51,
+          "goals": 5,
           "current": true
         }
       ],
@@ -702238,22 +701402,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Fortuna Düsseldorf II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 9,
-          "goals": 2
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Fortuna Düsseldorf II",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 9,
+          "goals": 2,
           "current": true
         }
       ],
@@ -702450,8 +701605,8 @@
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
-          "apps": 1,
-          "goals": 0
+          "apps": null,
+          "goals": null
         },
         {
           "years": "2010–2010",
@@ -704467,8 +703622,8 @@
           "league": "bundesliga",
           "leagueRaw": null,
           "country": null,
-          "apps": 110,
-          "goals": 3
+          "apps": 51,
+          "goals": 1
         },
         {
           "years": "2019",
@@ -707536,11 +706691,11 @@
           "goals": 1
         },
         {
-          "years": "2023–2025",
+          "years": "2023–2024",
           "club": "Al-Arabi SC",
           "league": null,
-          "leagueRaw": "Stars League",
-          "country": "Qatar",
+          "leagueRaw": "Storico",
+          "country": null,
           "apps": 44,
           "goals": 1
         },
@@ -707639,10 +706794,10 @@
       "career": [
         {
           "years": "2016–2017",
-          "club": "Paris Saint-Germain B",
+          "club": "PSG II",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
           "apps": 9,
           "goals": 0
         },
@@ -709579,7 +708734,7 @@
           "league": null,
           "leagueRaw": "Regionalliga",
           "country": null,
-          "apps": 32,
+          "apps": 29,
           "goals": 2
         },
         {
@@ -709777,22 +708932,13 @@
           "goals": 10
         },
         {
-          "years": "2025",
-          "club": "OB",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 44,
-          "goals": 14
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "OB",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 44,
+          "goals": 14,
           "current": true
         }
       ],
@@ -718626,9 +717772,9 @@
         },
         {
           "years": "2014–2017",
-          "club": "Sprockhovel",
+          "club": "TSG Sprockhövel",
           "league": null,
-          "leagueRaw": "Regionalliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 89,
           "goals": 24
@@ -723055,7 +722201,7 @@
           "years": "2007–2011",
           "club": "Gleinstätten",
           "league": null,
-          "leagueRaw": "Regionalliga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 71,
           "goals": 10
@@ -727217,13 +726363,13 @@
           "goals": 10
         },
         {
-          "years": "2023",
+          "years": "2023–2024",
           "club": "AGF",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 48,
-          "goals": 10
+          "leagueRaw": "Superliga",
+          "country": "Denmark",
+          "apps": 19,
+          "goals": 2
         },
         {
           "years": "2024",
@@ -734140,10 +733286,10 @@
       "career": [
         {
           "years": "2018–2019",
-          "club": "Paris Saint-Germain B",
+          "club": "PSG II",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "National 2 - Group A",
+          "country": "France",
           "apps": 24,
           "goals": 2
         },
@@ -738090,9 +737236,9 @@
         },
         {
           "years": "2025–2027",
-          "club": "Iraklis 1908",
+          "club": "Iraklis",
           "league": null,
-          "leagueRaw": null,
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 14,
           "goals": 0
@@ -741833,8 +740979,8 @@
           "league": null,
           "leagueRaw": "Regionalliga - Tirol",
           "country": "Austria",
-          "apps": 18,
-          "goals": 7
+          "apps": 14,
+          "goals": 2
         },
         {
           "years": "2021–2024",
@@ -748265,10 +747411,10 @@
         },
         {
           "years": "2022–2024",
-          "club": "Academico Viseu",
+          "club": "Académico de Viseu",
           "league": null,
-          "leagueRaw": "Segunda Liga",
-          "country": "Portugal",
+          "leagueRaw": "Storico",
+          "country": null,
           "apps": 48,
           "goals": 4
         },
@@ -754300,19 +753446,10 @@
           "goals": 1
         },
         {
-          "years": "2001–2002",
-          "club": "Servette",
+          "years": "2001–2004",
+          "club": "Servette FC",
           "league": null,
           "leagueRaw": "Super League",
-          "country": null,
-          "apps": 44,
-          "goals": 1
-        },
-        {
-          "years": "2002–2004",
-          "club": "Servette",
-          "league": null,
-          "leagueRaw": "Storico",
           "country": null,
           "apps": 72,
           "goals": 3
@@ -755255,7 +754392,7 @@
         },
         {
           "years": "2015–2016",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -755538,7 +754675,7 @@
         },
         {
           "years": "2018–2019",
-          "club": "Gaziantep FK",
+          "club": "Gazişehir Gaziantep",
           "league": null,
           "leagueRaw": "1. Lig",
           "country": "Turkey",
@@ -759039,7 +758176,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -761703,7 +760840,7 @@
           "years": "1996–2002",
           "club": "FC Sion",
           "league": null,
-          "leagueRaw": "Super League",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 124,
           "goals": 5
@@ -761826,7 +760963,7 @@
           "years": "2001–2010",
           "club": "Toulouse",
           "league": null,
-          "leagueRaw": "Ligue 1",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 183,
           "goals": 3
@@ -764128,7 +763265,7 @@
         },
         {
           "years": "2012–2014",
-          "club": "Al-Duhail",
+          "club": "Lekhwiya",
           "league": null,
           "leagueRaw": "Stars League",
           "country": "Qatar",
@@ -765544,8 +764681,8 @@
         {
           "years": "2002–2014",
           "club": "Valenciennes",
-          "league": null,
-          "leagueRaw": "Ligue 2",
+          "league": "ligue1",
+          "leagueRaw": null,
           "country": null,
           "apps": 366,
           "goals": 10
@@ -768466,7 +767603,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -770153,7 +769290,7 @@
           "years": "2002–2007",
           "club": "Heerenveen",
           "league": null,
-          "leagueRaw": "Eredivisie",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 163,
           "goals": 14
@@ -770920,9 +770057,9 @@
         },
         {
           "years": "2015–2016",
-          "club": "Gazélec Ajaccio",
-          "league": null,
-          "leagueRaw": "Storico",
+          "club": "Gazelec FC Ajaccio",
+          "league": "ligue1",
+          "leagueRaw": null,
           "country": null,
           "apps": 13,
           "goals": 1
@@ -771039,7 +770176,7 @@
         },
         {
           "years": "2014–2016",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -771851,7 +770988,7 @@
         },
         {
           "years": "2012–2013",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "First Division B",
           "country": null,
@@ -771943,7 +771080,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -774848,7 +773985,7 @@
         },
         {
           "years": "2012–2013",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Challenger Pro League",
           "country": null,
@@ -775132,20 +774269,11 @@
           "goals": 8
         },
         {
-          "years": "2013–2014",
-          "club": "Al-Rayyan",
+          "years": "2013–2015",
+          "club": "Al-Rayyan SC",
           "league": null,
           "leagueRaw": "Stars League",
           "country": "Qatar",
-          "apps": 10,
-          "goals": 1
-        },
-        {
-          "years": "2014–2015",
-          "club": "Al-Rayyan",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 26,
           "goals": 8
         },
@@ -782612,7 +781740,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -783581,7 +782709,7 @@
         },
         {
           "years": "2015–2015",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -784525,7 +783653,7 @@
         },
         {
           "years": "2017–2018",
-          "club": "Gaziantep FK",
+          "club": "Gazişehir Gaziantep",
           "league": null,
           "leagueRaw": "1. Lig",
           "country": "Turkey",
@@ -788802,7 +787930,7 @@
         },
         {
           "years": "2017–2019",
-          "club": "Gaziantep FK",
+          "club": "Gazişehir Gaziantep",
           "league": null,
           "leagueRaw": "1. Lig",
           "country": "Turkey",
@@ -788971,7 +788099,7 @@
         },
         {
           "years": "2018",
-          "club": "Keşla",
+          "club": "Keşla FK",
           "league": null,
           "leagueRaw": "Birinci Dasta",
           "country": "Azerbaijan",
@@ -790353,7 +789481,7 @@
         },
         {
           "years": "2005–2011",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -792475,8 +791603,8 @@
         {
           "years": "2007–2013",
           "club": "Troyes",
-          "league": null,
-          "leagueRaw": "Storico",
+          "league": "ligue1",
+          "leagueRaw": null,
           "country": null,
           "apps": 173,
           "goals": 13
@@ -793006,22 +792134,13 @@
           "goals": 9
         },
         {
-          "years": "2025",
-          "club": "Valenciennes",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 26,
-          "goals": 6
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Valenciennes",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 26,
+          "goals": 6,
           "current": true
         }
       ],
@@ -795509,7 +794628,7 @@
         },
         {
           "years": "2021–2022",
-          "club": "Argentinos JRS",
+          "club": "Argentinos Juniors",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
           "country": "Argentina",
@@ -799903,7 +799022,7 @@
       "career": [
         {
           "years": "2005–2008",
-          "club": "Eupen",
+          "club": "AS Eupen",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -799984,7 +799103,7 @@
         },
         {
           "years": "2017",
-          "club": "Eupen",
+          "club": "AS Eupen",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -800149,22 +799268,13 @@
           "goals": 0
         },
         {
-          "years": "2021",
-          "club": "AGF",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2022–2026",
+          "years": "2021–2026",
           "club": "AGF",
           "league": null,
           "leagueRaw": "Superliga",
           "country": "Denmark",
-          "apps": 105,
-          "goals": 101,
+          "apps": 136,
+          "goals": 142,
           "current": true
         }
       ],
@@ -800503,10 +799613,10 @@
       "role": "D",
       "career": [
         {
-          "years": "2002–2009",
+          "years": "2002–2008",
           "club": "Caracas FC",
           "league": null,
-          "leagueRaw": "Primera División",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 122,
           "goals": 7
@@ -801885,20 +800995,11 @@
           "goals": 8
         },
         {
-          "years": "2021–2021",
+          "years": "2021–2022",
           "club": "Maghreb Fès",
           "league": null,
           "leagueRaw": "Botola Pro",
           "country": "Morocco",
-          "apps": 11,
-          "goals": 1
-        },
-        {
-          "years": "2021–2022",
-          "club": "Maghreb Fès",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 11,
           "goals": 1
         },
@@ -802213,15 +801314,6 @@
           "club": "Paris II",
           "league": null,
           "leagueRaw": "National 3",
-          "country": null,
-          "apps": 1,
-          "goals": 0
-        },
-        {
-          "years": "2015",
-          "club": "Paris II",
-          "league": null,
-          "leagueRaw": "Storico",
           "country": null,
           "apps": 1,
           "goals": 0
@@ -806390,21 +805482,12 @@
           "goals": 2
         },
         {
-          "years": "2025",
-          "club": "Avranches",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 11,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Avranches",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 11,
           "goals": 0,
           "current": true
         }
@@ -806474,7 +805557,7 @@
         },
         {
           "years": "2012–2013",
-          "club": "Jiangsu Suning",
+          "club": "Jiangsu Sainty",
           "league": null,
           "leagueRaw": "CSL",
           "country": null,
@@ -813606,7 +812689,7 @@
         },
         {
           "years": "2021–2022",
-          "club": "Hebei China Fortune",
+          "club": "Hebei FC",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -816325,10 +815408,10 @@
         },
         {
           "years": "2019–2022",
-          "club": "Nîmes",
-          "league": null,
-          "leagueRaw": "Ligue 2",
-          "country": "France",
+          "club": "Nimes",
+          "league": "ligue1",
+          "leagueRaw": null,
+          "country": null,
           "apps": 63,
           "goals": 2
         },
@@ -816342,21 +815425,12 @@
           "goals": 3
         },
         {
-          "years": "2025",
-          "club": "Nîmes",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 7,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
-          "club": "Nîmes",
+          "years": "2025–2027",
+          "club": "Nimes",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 7,
           "goals": 0,
           "current": true
         }
@@ -822533,8 +821607,8 @@
           "years": "2010–2013",
           "club": "PSG II",
           "league": null,
-          "leagueRaw": "National 2",
-          "country": null,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
           "apps": 44,
           "goals": 1
         },
@@ -822964,22 +822038,13 @@
           "goals": 8
         },
         {
-          "years": "2025",
-          "club": "Dijon",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 28,
-          "goals": 3
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Dijon",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 28,
+          "goals": 3,
           "current": true
         }
       ],
@@ -823456,7 +822521,7 @@
         },
         {
           "years": "2021–2022",
-          "club": "Șelimbăr",
+          "club": "1599 Șelimbăr",
           "league": null,
           "leagueRaw": "Liga II",
           "country": "Romania",
@@ -824037,20 +823102,11 @@
           "goals": 3
         },
         {
-          "years": "2023",
+          "years": "2023–2024",
           "club": "U Craiova 1948",
           "league": null,
           "leagueRaw": "Liga I",
           "country": "Romania",
-          "apps": 33,
-          "goals": 3
-        },
-        {
-          "years": "2023–2024",
-          "club": "U Craiova 1948",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 33,
           "goals": 3
         }
@@ -824515,7 +823571,7 @@
         },
         {
           "years": "2015–2016",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -825246,15 +824302,15 @@
       "career": [
         {
           "years": "2017",
-          "club": "Lyon II",
+          "club": "Olympique Lyonnais II",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "National 2 - Group A",
+          "country": "France",
           "apps": 12,
           "goals": 6
         },
         {
-          "years": "2017",
+          "years": "2018",
           "club": "Lyon",
           "league": "ligue1",
           "leagueRaw": null,
@@ -826012,21 +825068,12 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Bordeaux",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 6,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Bordeaux",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 6,
           "goals": 0,
           "current": true
         }
@@ -827854,15 +826901,6 @@
           "years": "2012",
           "club": "América Cali",
           "league": null,
-          "leagueRaw": "Torneo Postobon",
-          "country": null,
-          "apps": 1,
-          "goals": 1
-        },
-        {
-          "years": "2012",
-          "club": "América Cali",
-          "league": null,
           "leagueRaw": "Storico",
           "country": null,
           "apps": 52,
@@ -828567,7 +827605,7 @@
         },
         {
           "years": "2015–2017",
-          "club": "CF Montréal",
+          "club": "Montreal Impact",
           "league": null,
           "leagueRaw": "Major League Soccer",
           "country": "USA",
@@ -828935,10 +827973,10 @@
           "goals": 0
         },
         {
-          "years": "2025–2026",
+          "years": "2025–2027",
           "club": "Dieppe",
           "league": null,
-          "leagueRaw": null,
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 19,
           "goals": 0
@@ -829076,7 +828114,7 @@
         },
         {
           "years": "2014–2016",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -833223,8 +832261,8 @@
           "league": null,
           "leagueRaw": "National 3",
           "country": null,
-          "apps": 64,
-          "goals": 3
+          "apps": 42,
+          "goals": 2
         },
         {
           "years": "2013–2017",
@@ -833338,22 +832376,13 @@
           "goals": 0
         },
         {
-          "years": "2016",
-          "club": "Amiens II",
+          "years": "2016–2017",
+          "club": "Amiens SC II",
           "league": null,
           "leagueRaw": "National 3",
           "country": null,
           "apps": 19,
           "goals": 6
-        },
-        {
-          "years": "2016–2017",
-          "club": "Amiens II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 22,
-          "goals": 9
         },
         {
           "years": "2017–2018",
@@ -833366,7 +832395,7 @@
         },
         {
           "years": "2018–2018",
-          "club": "Amiens II",
+          "club": "Amiens SC II",
           "league": null,
           "leagueRaw": "National 3",
           "country": null,
@@ -834203,7 +833232,7 @@
         },
         {
           "years": "2016–2017",
-          "club": "Athletico Marseille",
+          "club": "Consolat",
           "league": null,
           "leagueRaw": "Ligue 3",
           "country": "France",
@@ -834460,7 +833489,7 @@
           "goals": 0
         },
         {
-          "years": "2025–2026",
+          "years": "2025–2027",
           "club": "Paris 13 Atletico",
           "league": null,
           "leagueRaw": "Storico",
@@ -835633,19 +834662,10 @@
       "role": "M",
       "career": [
         {
-          "years": "2016",
-          "club": "Paris II",
-          "league": null,
-          "leagueRaw": "National 3",
-          "country": null,
-          "apps": 12,
-          "goals": 1
-        },
-        {
           "years": "2016–2017",
           "club": "Paris II",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "National 3",
           "country": null,
           "apps": 12,
           "goals": 1
@@ -837149,7 +836169,7 @@
         },
         {
           "years": "2016",
-          "club": "Royal Excel Mouscron",
+          "club": "Mouscron-Péruwelz",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -838543,10 +837563,10 @@
       "role": "MA",
       "career": [
         {
-          "years": "2013–2015",
+          "years": "2013–2016",
           "club": "Servette FC",
           "league": null,
-          "leagueRaw": "Challenge League",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 19,
           "goals": 0
@@ -839469,21 +838489,12 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Sabah FA",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 10,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Sabah FA",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 10,
           "goals": 0,
           "current": true
         }
@@ -841683,15 +840694,6 @@
           "league": null,
           "leagueRaw": "National 3 - Group M",
           "country": "France",
-          "apps": 1,
-          "goals": 0
-        },
-        {
-          "years": "2022–2023",
-          "club": "Paris II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 1,
           "goals": 0
         },
@@ -846860,22 +845862,13 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Sabah FA",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 26,
-          "goals": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Sabah FA",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 26,
+          "goals": 1,
           "current": true
         }
       ],
@@ -848946,7 +847939,7 @@
           "goals": 0
         },
         {
-          "years": "2025–2026",
+          "years": "2025–2027",
           "club": "Quevilly-Rouen",
           "league": null,
           "leagueRaw": "Storico",
@@ -850916,22 +849909,13 @@
           "goals": 0
         },
         {
-          "years": "2023",
-          "club": "Polissya Zhytomyr",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 25,
-          "goals": 4
-        },
-        {
-          "years": "2024–2024",
+          "years": "2023–2024",
           "club": "Polissya Zhytomyr",
           "league": null,
           "leagueRaw": "Premier League",
           "country": "Ukraine",
-          "apps": 7,
-          "goals": 0
+          "apps": 25,
+          "goals": 4
         },
         {
           "years": "2024–2025",
@@ -853004,7 +851988,7 @@
         },
         {
           "years": "2025",
-          "club": "AC Horsens",
+          "club": "Horsens",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -853013,7 +851997,7 @@
         },
         {
           "years": "2026–2027",
-          "club": "AC Horsens",
+          "club": "Horsens",
           "league": null,
           "leagueRaw": null,
           "country": null,
@@ -853270,7 +852254,7 @@
         },
         {
           "years": "2014–2016",
-          "club": "Athletico Marseille",
+          "club": "Marseille Consolat",
           "league": null,
           "leagueRaw": "Ligue 3",
           "country": "France",
@@ -853650,22 +852634,13 @@
           "goals": 3
         },
         {
-          "years": "2020–2024",
+          "years": "2020–2026",
           "club": "Ajaccio",
           "league": null,
           "leagueRaw": "Ligue 2",
           "country": "France",
           "apps": 125,
-          "goals": 16
-        },
-        {
-          "years": "2025",
-          "club": "Ajaccio",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null,
+          "goals": 16,
           "current": true
         }
       ],
@@ -856136,21 +855111,12 @@
           "goals": 0
         },
         {
-          "years": "2020",
-          "club": "Angers II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 19,
-          "goals": 0
-        },
-        {
-          "years": "2021–2023",
+          "years": "2020–2023",
           "club": "Angers II",
           "league": null,
           "leagueRaw": "National 2 - Group D",
           "country": "France",
-          "apps": 41,
+          "apps": 45,
           "goals": 2
         },
         {
@@ -856939,21 +855905,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Progrès Niederkorn",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 6,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
-          "club": "Progrès Niederkorn",
+          "years": "2025–2027",
+          "club": "Progres Niederkorn",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 6,
           "goals": 0,
           "current": true
         }
@@ -858582,7 +857539,7 @@
         },
         {
           "years": "2013–2017",
-          "club": "Akhmat Grozny",
+          "club": "Terek Grozny",
           "league": null,
           "leagueRaw": "Premier League",
           "country": "Russia",
@@ -862868,7 +861825,7 @@
         },
         {
           "years": "2023–2024",
-          "club": "RWDM",
+          "club": "RWD Molenbeek",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -867157,15 +866114,6 @@
           "goals": 6
         },
         {
-          "years": "2022",
-          "club": "Amiens SC II",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 10,
-          "goals": 6
-        },
-        {
           "years": "2023",
           "club": "Amiens",
           "league": null,
@@ -867543,12 +866491,12 @@
       "role": "M",
       "career": [
         {
-          "years": "2023",
+          "years": "2023–2023",
           "club": "Angers II",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 12,
+          "leagueRaw": "National 2 - Group D",
+          "country": "France",
+          "apps": 5,
           "goals": 0
         },
         {
@@ -871694,7 +870642,7 @@
         },
         {
           "years": "2014–2017",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -872415,7 +871363,7 @@
         },
         {
           "years": "2017",
-          "club": "Al-Duhail",
+          "club": "Lekhwiya",
           "league": null,
           "leagueRaw": "Stars League",
           "country": "Qatar",
@@ -872852,17 +871800,8 @@
           "goals": null
         },
         {
-          "years": "2007",
-          "club": "Braga",
-          "league": null,
-          "leagueRaw": "Primeira Liga",
-          "country": null,
-          "apps": 1,
-          "goals": 0
-        },
-        {
           "years": "2007–2008",
-          "club": "Braga",
+          "club": "SC Braga",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -874852,15 +873791,6 @@
           "goals": null
         },
         {
-          "years": "2008",
-          "club": "Porto",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 5,
-          "goals": 0
-        },
-        {
           "years": "2008–2009",
           "club": "Rapid",
           "league": null,
@@ -875366,7 +874296,7 @@
           "years": "2006–2009",
           "club": "Naval 1893",
           "league": null,
-          "leagueRaw": "Primeira Liga",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 41,
           "goals": 1
@@ -876492,7 +875422,7 @@
         },
         {
           "years": "2012",
-          "club": "Astra Giurgiu",
+          "club": "Astra Ploiești",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -876798,7 +875728,7 @@
         },
         {
           "years": "2012–2013",
-          "club": "Pafos",
+          "club": "AEP Paphos",
           "league": null,
           "leagueRaw": "1. Division",
           "country": null,
@@ -877055,10 +875985,10 @@
           "goals": 2
         },
         {
-          "years": "2010–2011",
-          "club": "Vitória de Guimarães",
-          "league": null,
-          "leagueRaw": "Storico",
+          "years": "2011",
+          "club": "Vitória SC",
+          "league": "liga_pt",
+          "leagueRaw": null,
           "country": null,
           "apps": 3,
           "goals": 0
@@ -877066,8 +875996,8 @@
         {
           "years": "2011–2012",
           "club": "Paços de Ferreira",
-          "league": null,
-          "leagueRaw": "Storico",
+          "league": "liga_pt",
+          "leagueRaw": null,
           "country": null,
           "apps": 10,
           "goals": 1
@@ -877570,8 +876500,8 @@
         {
           "years": "2004–2011",
           "club": "SC Braga",
-          "league": null,
-          "leagueRaw": "Primeira Liga",
+          "league": "liga_pt",
+          "leagueRaw": null,
           "country": null,
           "apps": 158,
           "goals": 8
@@ -878044,7 +876974,7 @@
         },
         {
           "years": "2013–2016",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -879004,24 +877934,15 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Florgrade",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 5,
-          "goals": 4,
-          "gc": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Florgrade",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
-          "current": true
+          "apps": 5,
+          "goals": 4,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -879332,21 +878253,12 @@
           "goals": 3
         },
         {
-          "years": "2025",
-          "club": "Anadia",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 7,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Anadia",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 7,
           "goals": 0,
           "current": true
         }
@@ -880004,15 +878916,6 @@
           "goals": 0
         },
         {
-          "years": "2008",
-          "club": "Porto",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 1,
-          "goals": 0
-        },
-        {
           "years": "2008–2009",
           "club": "Estrela Amadora",
           "league": null,
@@ -880137,7 +879040,7 @@
         },
         {
           "years": "2012–2013",
-          "club": "Pafos",
+          "club": "AEP",
           "league": null,
           "leagueRaw": "1. Division",
           "country": null,
@@ -880835,7 +879738,7 @@
         },
         {
           "years": "2012",
-          "club": "Astra Giurgiu",
+          "club": "Astra Ploiești",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -881299,7 +880202,7 @@
         },
         {
           "years": "2021–2022",
-          "club": "Șelimbăr",
+          "club": "1599 Șelimbăr",
           "league": null,
           "leagueRaw": "Liga II",
           "country": "Romania",
@@ -882445,22 +881348,13 @@
           "goals": 0
         },
         {
-          "years": "2008–2008",
-          "club": "Naval",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2008–2011",
-          "club": "Naval",
+          "years": "2008–2012",
+          "club": "Naval 1893",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
-          "apps": 78,
-          "goals": 8
+          "apps": 106,
+          "goals": 15
         },
         {
           "years": "2012–2013",
@@ -882588,7 +881482,7 @@
         },
         {
           "years": "2015",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -882876,7 +881770,7 @@
       "career": [
         {
           "years": "1994–2004",
-          "club": "Braga",
+          "club": "SC Braga",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -882896,7 +881790,7 @@
         },
         {
           "years": "2011–2013",
-          "club": "Braga",
+          "club": "SC Braga",
           "league": "liga_pt",
           "leagueRaw": null,
           "country": null,
@@ -884028,7 +882922,7 @@
         },
         {
           "years": "2011–2013",
-          "club": "FCSB",
+          "club": "Steaua București",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -887819,7 +886713,7 @@
         },
         {
           "years": "2009–2010",
-          "club": "Pafos",
+          "club": "AEP Paphos",
           "league": null,
           "leagueRaw": "1. Division",
           "country": null,
@@ -888614,10 +887508,10 @@
           "goals": null
         },
         {
-          "years": "2001–2011",
+          "years": "2001–2013",
           "club": "Naval 1893",
-          "league": null,
-          "leagueRaw": "Primeira Liga",
+          "league": "liga_pt",
+          "leagueRaw": null,
           "country": null,
           "apps": 282,
           "goals": 4
@@ -888935,22 +887829,13 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Doxa",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 24,
-          "goals": 5
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Doxa",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 24,
+          "goals": 5,
           "current": true
         }
       ],
@@ -891401,7 +890286,7 @@
         },
         {
           "years": "2015–2016",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -892753,7 +891638,7 @@
         },
         {
           "years": "2011–2012",
-          "club": "Astra Giurgiu",
+          "club": "Astra Ploieşti",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -893400,9 +892285,9 @@
         },
         {
           "years": "2008–2009",
-          "club": "Sevilla B",
+          "club": "Sevilla Atletico",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Segunda División",
           "country": null,
           "apps": 17,
           "goals": 1
@@ -894208,7 +893093,7 @@
         },
         {
           "years": "2011–2012",
-          "club": "Astra Giurgiu",
+          "club": "Astra Ploieşti",
           "league": null,
           "leagueRaw": "Liga I",
           "country": null,
@@ -895484,19 +894369,10 @@
           "goals": 5
         },
         {
-          "years": "2010",
-          "club": "Naval",
+          "years": "2010–2012",
+          "club": "Naval 1893",
           "league": "liga_pt",
           "leagueRaw": null,
-          "country": null,
-          "apps": 26,
-          "goals": 2
-        },
-        {
-          "years": "2010–2012",
-          "club": "Naval",
-          "league": null,
-          "leagueRaw": "Storico",
           "country": null,
           "apps": 76,
           "goals": 14
@@ -896728,15 +895604,6 @@
           "country": null,
           "apps": 14,
           "goals": 1
-        },
-        {
-          "years": "2009",
-          "club": "Sport Recife",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 5,
-          "goals": 0
         },
         {
           "years": "2010–2010",
@@ -900193,7 +899060,7 @@
         },
         {
           "years": "2016–2017",
-          "club": "Odisha",
+          "club": "Delhi Dynamos",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": null,
@@ -900360,7 +899227,7 @@
         },
         {
           "years": "2018–2019",
-          "club": "Odisha",
+          "club": "Delhi Dynamos",
           "league": null,
           "leagueRaw": "Indian Super League",
           "country": "India",
@@ -904030,7 +902897,7 @@
         },
         {
           "years": "2013–2014",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -907588,9 +906455,9 @@
         },
         {
           "years": "2011–2013",
-          "club": "Paços de Ferreira",
-          "league": null,
-          "leagueRaw": "Storico",
+          "club": "Pacos Ferreira",
+          "league": "liga_pt",
+          "leagueRaw": null,
           "country": null,
           "apps": 55,
           "goals": 3
@@ -907624,9 +906491,9 @@
         },
         {
           "years": "2018–2024",
-          "club": "Paços de Ferreira",
-          "league": null,
-          "leagueRaw": "Storico",
+          "club": "Pacos Ferreira",
+          "league": "liga_pt",
+          "leagueRaw": null,
           "country": null,
           "apps": 173,
           "goals": 4
@@ -908727,7 +907594,7 @@
         },
         {
           "years": "2013–2014",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -910546,8 +909413,8 @@
         {
           "years": "2010–2014",
           "club": "Feirense",
-          "league": null,
-          "leagueRaw": "Segunda Liga",
+          "league": "liga_pt",
+          "leagueRaw": null,
           "country": null,
           "apps": 84,
           "goals": 2
@@ -910598,20 +909465,11 @@
           "goals": 2
         },
         {
-          "years": "2019",
+          "years": "2019–2020",
           "club": "União Santarém",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Group D",
           "country": "Portugal",
-          "apps": 15,
-          "goals": 2
-        },
-        {
-          "years": "2019–2020",
-          "club": "União Santarém",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 15,
           "goals": 2
         },
@@ -914189,21 +913047,12 @@
           "goals": 0
         },
         {
-          "years": "2018",
-          "club": "Operário Ferroviário",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2019–2021",
+          "years": "2018–2021",
           "club": "Operário Ferroviário",
           "league": null,
           "leagueRaw": "Serie B",
           "country": "Brazil",
-          "apps": 55,
+          "apps": 76,
           "goals": 2
         },
         {
@@ -917050,15 +915899,6 @@
           "leagueRaw": "Super League 1",
           "country": "Greece",
           "apps": 6,
-          "goals": 0
-        },
-        {
-          "years": "2018–2018",
-          "club": "Ventura County",
-          "league": null,
-          "leagueRaw": "USL Championship",
-          "country": "USA",
-          "apps": 5,
           "goals": 0
         },
         {
@@ -921288,7 +920128,7 @@
         },
         {
           "years": "2014–2015",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
@@ -923187,7 +922027,7 @@
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 25,
+          "apps": 23,
           "goals": 6
         }
       ],
@@ -924264,27 +923104,18 @@
         {
           "years": "2013–2017",
           "club": "GIL Vicente",
-          "league": null,
-          "leagueRaw": "Segunda Liga",
+          "league": "liga_pt",
+          "leagueRaw": null,
           "country": null,
           "apps": 102,
-          "goals": 7
-        },
-        {
-          "years": "2017",
-          "club": "Académico de Viseu",
-          "league": null,
-          "leagueRaw": "Segunda Liga",
-          "country": "Portugal",
-          "apps": 30,
           "goals": 7
         },
         {
           "years": "2017–2018",
           "club": "Académico de Viseu",
           "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
+          "leagueRaw": "Segunda Liga",
+          "country": "Portugal",
           "apps": 30,
           "goals": 7
         },
@@ -925141,19 +923972,10 @@
           "goals": 0
         },
         {
-          "years": "2014",
-          "club": "Académico de Viseu",
-          "league": null,
-          "leagueRaw": "Segunda Liga",
-          "country": null,
-          "apps": 42,
-          "goals": 12
-        },
-        {
           "years": "2014–2015",
           "club": "Académico de Viseu",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 42,
           "goals": 12
@@ -925171,8 +923993,8 @@
           "years": "2016–2018",
           "club": "Académico de Viseu",
           "league": null,
-          "leagueRaw": "Segunda Liga",
-          "country": "Portugal",
+          "leagueRaw": "Storico",
+          "country": null,
           "apps": 62,
           "goals": 16
         },
@@ -925551,7 +924373,7 @@
         },
         {
           "years": "2018–2019",
-          "club": "Gaziantep FK",
+          "club": "Gazişehir",
           "league": null,
           "leagueRaw": "1. Lig",
           "country": "Turkey",
@@ -930339,7 +929161,7 @@
       "career": [
         {
           "years": "2008",
-          "club": "J. Malucelli",
+          "club": "Corinthians Paranaense",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -930357,7 +929179,7 @@
         },
         {
           "years": "2011–2011",
-          "club": "J. Malucelli",
+          "club": "Corinthians Paranaense",
           "league": null,
           "leagueRaw": "Paranaense 1",
           "country": null,
@@ -930375,7 +929197,7 @@
         },
         {
           "years": "2012–2012",
-          "club": "J. Malucelli",
+          "club": "Corinthians Paranaense",
           "league": null,
           "leagueRaw": "Paranaense 1",
           "country": null,
@@ -930904,20 +929726,11 @@
           "goals": 4
         },
         {
-          "years": "2024",
+          "years": "2024–2025",
           "club": "União de Coimbra",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Promotion Round",
           "country": "Portugal",
-          "apps": 13,
-          "goals": 0
-        },
-        {
-          "years": "2024–2025",
-          "club": "União de Coimbra",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 13,
           "goals": 0
         },
@@ -934185,7 +932998,7 @@
         },
         {
           "years": "2023–2024",
-          "club": "RWDM",
+          "club": "RWD Molenbeek",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -934395,7 +933208,7 @@
         },
         {
           "years": "2012–2014",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -936825,7 +935638,7 @@
         },
         {
           "years": "2010–2013",
-          "club": "Akhisarspor",
+          "club": "Akhisar Belediyespor",
           "league": null,
           "leagueRaw": "1. Lig",
           "country": null,
@@ -937015,21 +935828,12 @@
           "goals": 0
         },
         {
-          "years": "2019",
-          "club": "Cova da Piedade",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 23,
-          "goals": 0
-        },
-        {
-          "years": "2020–2021",
+          "years": "2019–2021",
           "club": "Cova da Piedade",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
-          "apps": 8,
+          "apps": 26,
           "goals": 0
         },
         {
@@ -938387,7 +937191,7 @@
           "years": "2006–2012",
           "club": "Persepolis FC",
           "league": null,
-          "leagueRaw": "Persian Gulf Pro League",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 73,
           "goals": 0
@@ -939377,17 +938181,8 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "São João de Ver",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 20,
-          "goals": 0
-        },
-        {
           "years": "2025–2027",
-          "club": "São João de Ver",
+          "club": "São João Ver",
           "league": null,
           "leagueRaw": "Liga 3",
           "country": "Portugal",
@@ -941401,7 +940196,7 @@
         },
         {
           "years": "2012",
-          "club": "River",
+          "club": "River AC",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -941445,7 +940240,7 @@
           "goals": 4
         },
         {
-          "years": "2015–2015",
+          "years": "2015",
           "club": "Penapolense",
           "league": null,
           "leagueRaw": "Paulista A1",
@@ -941545,7 +940340,7 @@
         },
         {
           "years": "2025",
-          "club": "River",
+          "club": "River AC",
           "league": null,
           "leagueRaw": "Piauiense",
           "country": "Brazil",
@@ -945008,20 +943803,11 @@
           "goals": 0
         },
         {
-          "years": "2021",
+          "years": "2021–2022",
           "club": "São João Ver",
           "league": null,
           "leagueRaw": "Liga 3",
           "country": "Portugal",
-          "apps": 10,
-          "goals": 1
-        },
-        {
-          "years": "2021–2022",
-          "club": "São João Ver",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 10,
           "goals": 1
         },
@@ -947469,7 +946255,7 @@
         },
         {
           "years": "2013–2015",
-          "club": "SKA-Khabarovsk",
+          "club": "SKA-Energiya Khabarovsk",
           "league": null,
           "leagueRaw": "First League",
           "country": null,
@@ -948773,7 +947559,7 @@
       "career": [
         {
           "years": "2011–2013",
-          "club": "Orange County SC",
+          "club": "LA Blues",
           "league": null,
           "leagueRaw": "USL Championship",
           "country": null,
@@ -949121,15 +947907,6 @@
           "country": "Argentina",
           "apps": 13,
           "goals": 2
-        },
-        {
-          "years": "2020–2021",
-          "club": "Arsenal de Sarandí",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 29,
-          "goals": 3
         },
         {
           "years": "2020–2021",
@@ -950369,21 +949146,12 @@
           "goals": 2
         },
         {
-          "years": "2023",
-          "club": "Red Bull Bragantino",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 25,
-          "goals": 0
-        },
-        {
-          "years": "2024–2025",
+          "years": "2023–2025",
           "club": "Red Bull Bragantino",
           "league": null,
           "leagueRaw": "Serie A",
           "country": "Brazil",
-          "apps": 31,
+          "apps": 41,
           "goals": 0
         },
         {
@@ -950668,22 +949436,13 @@
           "goals": 12
         },
         {
-          "years": "2024",
-          "club": "Tianjin Jinmen Tiger",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 41,
-          "goals": 9
-        },
-        {
-          "years": "2025–2026",
+          "years": "2024–2026",
           "club": "Tianjin Jinmen Tiger",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
-          "apps": 28,
-          "goals": 6,
+          "apps": 39,
+          "goals": 8,
           "current": true
         }
       ],
@@ -951236,22 +949995,13 @@
           "goals": 7
         },
         {
-          "years": "2025",
-          "club": "Qingdao West Coast",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 58,
-          "goals": 17
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Qingdao West Coast",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 58,
+          "goals": 17,
           "current": true
         }
       ],
@@ -951782,7 +950532,7 @@
         },
         {
           "years": "2013–2014",
-          "club": "Fehérvár",
+          "club": "Videoton",
           "league": null,
           "leagueRaw": "NB I",
           "country": "Hungary",
@@ -954056,20 +952806,11 @@
           "goals": 5
         },
         {
-          "years": "2022",
+          "years": "2022–2023",
           "club": "Académico de Viseu",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
-          "apps": 16,
-          "goals": 1
-        },
-        {
-          "years": "2022–2023",
-          "club": "Académico de Viseu",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 16,
           "goals": 1
         },
@@ -957938,7 +956679,7 @@
       "career": [
         {
           "years": "2014–2016",
-          "club": "Internacional de Bogotá",
+          "club": "La Equidad",
           "league": null,
           "leagueRaw": "Primera A",
           "country": null,
@@ -958826,7 +957567,7 @@
         },
         {
           "years": "2022–2023",
-          "club": "Wuhan Zall",
+          "club": "Wuhan Yangtze River",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -961863,21 +960604,12 @@
           "goals": 11
         },
         {
-          "years": "2022",
-          "club": "Zhejiang",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2023–2026",
-          "club": "Zhejiang",
+          "years": "2022–2026",
+          "club": "Zhejiang FC",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
-          "apps": 75,
+          "apps": 94,
           "goals": 4,
           "current": true
         }
@@ -964109,31 +962841,13 @@
           "goals": 6
         },
         {
-          "years": "2022–2022",
+          "years": "2022–2026",
           "club": "Académico de Viseu",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
-          "apps": 34,
-          "goals": 28
-        },
-        {
-          "years": "2022–2023",
-          "club": "Académico de Viseu",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 132,
-          "goals": 70
-        },
-        {
-          "years": "2023–2026",
-          "club": "Académico de Viseu",
-          "league": null,
-          "leagueRaw": "Segunda Liga",
-          "country": "Portugal",
-          "apps": 53,
-          "goals": 25,
+          "apps": 87,
+          "goals": 53,
           "current": true
         }
       ],
@@ -968978,7 +967692,7 @@
       "career": [
         {
           "years": "2010–2014",
-          "club": "Argentinos JRS",
+          "club": "Argentinos Juniors",
           "league": null,
           "leagueRaw": "Liga Profesional Argentina",
           "country": null,
@@ -969346,17 +968060,8 @@
           "goals": 2
         },
         {
-          "years": "2020",
-          "club": "Al-Wasl",
-          "league": null,
-          "leagueRaw": "Pro League",
-          "country": "United-Arab-Emirates",
-          "apps": 21,
-          "goals": 2
-        },
-        {
           "years": "2020–2021",
-          "club": "Al-Wasl",
+          "club": "Al-Wasl FC",
           "league": null,
           "leagueRaw": "Storico",
           "country": null,
@@ -969697,21 +968402,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Odra Opole",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 24,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Odra Opole",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 24,
           "goals": 0,
           "current": true
         }
@@ -970698,7 +969394,7 @@
         },
         {
           "years": "2023",
-          "club": "Henan Songshan Longmen",
+          "club": "Henan FC",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -973122,22 +971818,13 @@
           "goals": 3
         },
         {
-          "years": "2025",
-          "club": "Leixões",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 35,
-          "goals": 14
-        },
-        {
-          "years": "2026–2027",
-          "club": "Leixões",
+          "years": "2025–2027",
+          "club": "Leixoes",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 35,
+          "goals": 14,
           "current": true
         }
       ],
@@ -973226,9 +971913,9 @@
         {
           "years": "2018–2022",
           "club": "Feirense",
-          "league": null,
-          "leagueRaw": "Segunda Liga",
-          "country": "Portugal",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
           "apps": 63,
           "goals": 0
         },
@@ -973243,20 +971930,11 @@
           "gc": 1
         },
         {
-          "years": "2024–2025",
+          "years": "2024–2026",
           "club": "Académico de Viseu",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
-          "apps": 6,
-          "goals": 9
-        },
-        {
-          "years": "2025–2026",
-          "club": "Académico de Viseu",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 21,
           "goals": 0
         },
@@ -974745,10 +973423,10 @@
       "isGK": true,
       "career": [
         {
-          "years": "2015–2018",
+          "years": "2015–2019",
           "club": "AS Eupen",
           "league": null,
-          "leagueRaw": "Proximus League",
+          "leagueRaw": "Storico",
           "country": null,
           "apps": 30,
           "goals": 0
@@ -974756,9 +973434,9 @@
         {
           "years": "2019–2023",
           "club": "Tondela",
-          "league": null,
-          "leagueRaw": "Segunda Liga",
-          "country": "Portugal",
+          "league": "liga_pt",
+          "leagueRaw": null,
+          "country": null,
           "apps": 60,
           "goals": 47
         },
@@ -975982,22 +974660,13 @@
           "goals": 13
         },
         {
-          "years": "2023",
-          "club": "Khor Fakkan",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 33,
-          "goals": 13
-        },
-        {
-          "years": "2024–2026",
+          "years": "2023–2026",
           "club": "Khor Fakkan",
           "league": null,
           "leagueRaw": "Pro League",
           "country": "United-Arab-Emirates",
-          "apps": 23,
-          "goals": 5
+          "apps": 39,
+          "goals": 13
         },
         {
           "years": "2026–2027",
@@ -980675,22 +979344,13 @@
           "goals": 14
         },
         {
-          "years": "2022",
-          "club": "Shandong Taishan",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": null,
-          "goals": null
-        },
-        {
-          "years": "2023–2026",
+          "years": "2022–2026",
           "club": "Shandong Taishan",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
-          "apps": 70,
-          "goals": 34,
+          "apps": 100,
+          "goals": 59,
           "current": true
         }
       ],
@@ -983471,21 +982131,12 @@
           "goals": 1
         },
         {
-          "years": "2022–2023",
+          "years": "2022–2024",
           "club": "U Craiova 1948",
           "league": null,
           "leagueRaw": "Liga I",
           "country": "Romania",
           "apps": 37,
-          "goals": 0
-        },
-        {
-          "years": "2023–2024",
-          "club": "U Craiova 1948",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 35,
           "goals": 0
         },
         {
@@ -989574,17 +988225,8 @@
           "goals": 1
         },
         {
-          "years": "2025",
-          "club": "Bucheon 1995",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 45,
-          "goals": 11
-        },
-        {
           "years": "2025–2027",
-          "club": "Bucheon 1995",
+          "club": "Bucheon FC 1995",
           "league": null,
           "leagueRaw": null,
           "country": null,
@@ -994012,19 +992654,10 @@
           "goals": null
         },
         {
-          "years": "2016",
-          "club": "Paris II",
-          "league": null,
-          "leagueRaw": "National 3",
-          "country": null,
-          "apps": 19,
-          "goals": 4
-        },
-        {
           "years": "2016–2017",
           "club": "Paris II",
           "league": null,
-          "leagueRaw": "Storico",
+          "leagueRaw": "National 3",
           "country": null,
           "apps": 19,
           "goals": 4
@@ -995460,7 +994093,7 @@
       "career": [
         {
           "years": "2017–2019",
-          "club": "Ventura County",
+          "club": "LA Galaxy II",
           "league": null,
           "leagueRaw": "USL Championship",
           "country": "USA",
@@ -998734,7 +997367,7 @@
         },
         {
           "years": "2009–2015",
-          "club": "Akhmat Grozny",
+          "club": "Terek Grozny",
           "league": null,
           "leagueRaw": "Premier League",
           "country": null,
@@ -998934,21 +997567,12 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Al-Karkh",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 1,
-          "goals": 0
-        },
-        {
-          "years": "2026–2027",
-          "club": "Al-Karkh",
+          "years": "2025–2027",
+          "club": "Al Karkh",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
+          "apps": 1,
           "goals": 0,
           "current": true
         }
@@ -999263,7 +997887,7 @@
         },
         {
           "years": "2025",
-          "club": "Henan Songshan Longmen",
+          "club": "Henan FC",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -1000036,7 +998660,7 @@
           "goals": 1
         },
         {
-          "years": "2024",
+          "years": "2024–2024",
           "club": "Nacional",
           "league": "liga_pt",
           "leagueRaw": null,
@@ -1000045,20 +998669,11 @@
           "goals": 1
         },
         {
-          "years": "2025",
+          "years": "2024–2025",
           "club": "Académico de Viseu",
           "league": null,
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
-          "apps": 3,
-          "goals": 0
-        },
-        {
-          "years": "2025",
-          "club": "Académico de Viseu",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 8,
           "goals": 0
         },
@@ -1001850,7 +1000465,7 @@
         },
         {
           "years": "2021–2022",
-          "club": "Morelia",
+          "club": "Atlético Morelia",
           "league": null,
           "leagueRaw": "Liga de Expansión MX",
           "country": "Mexico",
@@ -1001868,7 +1000483,7 @@
         },
         {
           "years": "2023–2023",
-          "club": "Morelia",
+          "club": "Atlético Morelia",
           "league": null,
           "leagueRaw": "Liga de Expansión MX",
           "country": "Mexico",
@@ -1004045,7 +1002660,7 @@
         },
         {
           "years": "2025–2026",
-          "club": "Zhejiang",
+          "club": "Zhejiang FC",
           "league": null,
           "leagueRaw": "Super League",
           "country": "China",
@@ -1004557,22 +1003172,13 @@
           "goals": 0
         },
         {
-          "years": "2025",
-          "club": "Daejeon Hana Citizen",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 25,
-          "goals": 1
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Daejeon Hana Citizen",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0
+          "apps": 25,
+          "goals": 1
         }
       ],
       "careerComplete": true,
@@ -1009467,7 +1008073,7 @@
           "goals": 4
         },
         {
-          "years": "2025",
+          "years": "2025–2026",
           "club": "Benfica",
           "league": null,
           "leagueRaw": "Storico",
@@ -1009476,7 +1008082,7 @@
           "goals": 0
         },
         {
-          "years": "2025–2026",
+          "years": "2026",
           "club": "Luzern",
           "league": null,
           "leagueRaw": "Storico",
@@ -1010098,20 +1008704,11 @@
           "goals": 6
         },
         {
-          "years": "2022",
+          "years": "2022–2023",
           "club": "São João Ver",
           "league": null,
           "leagueRaw": "Liga 3",
           "country": "Portugal",
-          "apps": 13,
-          "goals": 1
-        },
-        {
-          "years": "2022–2023",
-          "club": "São João Ver",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
           "apps": 13,
           "goals": 1
         },
@@ -1010280,22 +1008877,13 @@
           "goals": 3
         },
         {
-          "years": "2025",
-          "club": "Independiente Rivadavia",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 29,
-          "goals": 4
-        },
-        {
-          "years": "2026–2027",
+          "years": "2025–2027",
           "club": "Independiente Rivadavia",
           "league": null,
           "leagueRaw": null,
           "country": null,
-          "apps": 0,
-          "goals": 0,
+          "apps": 29,
+          "goals": 4,
           "current": true
         }
       ],
@@ -1013026,8 +1011614,8 @@
           "years": "2017–2020",
           "club": "Hebar 1918",
           "league": null,
-          "leagueRaw": "Second League",
-          "country": "Bulgaria",
+          "leagueRaw": "Storico",
+          "country": null,
           "apps": 52,
           "goals": 6
         },
@@ -1013218,21 +1011806,12 @@
           "goals": 1
         },
         {
-          "years": "2020",
-          "club": "União de Santarém",
+          "years": "2020–2021",
+          "club": "União Santarém",
           "league": null,
           "leagueRaw": "Campeonato de Portugal Prio - Group H",
           "country": "Portugal",
           "apps": 24,
-          "goals": 9
-        },
-        {
-          "years": "2020–2021",
-          "club": "União de Santarém",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 26,
           "goals": 9
         },
         {
@@ -1015231,15 +1013810,6 @@
           "country": "Uruguay",
           "apps": 42,
           "goals": 13
-        },
-        {
-          "years": "2024",
-          "club": "Racing Montevideo",
-          "league": null,
-          "leagueRaw": "Storico",
-          "country": null,
-          "apps": 34,
-          "goals": 11
         },
         {
           "years": "2024–2027",
@@ -1018239,7 +1016809,7 @@
         },
         {
           "years": "2023–2025",
-          "club": "RWDM",
+          "club": "RWD Molenbeek",
           "league": null,
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
@@ -1018801,7 +1017371,7 @@
         },
         {
           "years": "2026–2027",
-          "club": "Argentinos JRS",
+          "club": "Argentinos Juniors",
           "league": null,
           "leagueRaw": null,
           "country": null,
