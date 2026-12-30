@@ -484,7 +484,10 @@ function clubsMatchLoose(a, b) {
   return a === b || clubCore(a) === clubCore(b);
 }
 
-const clubNames = createClubUnifier(normClub, clubsMatchLoose);
+const clubNames = createClubUnifier(normClub, clubsMatchLoose, (club, parent) => {
+  const p = reserveParent(club);
+  return p !== null && isParentClub(p, parent);
+});
 
 const UNKNOWN_CLUB = "Squadra sconosciuta";
 
@@ -608,7 +611,8 @@ function dedupedSeasonRecords(rec){
       records.forEach((r) => {
         if (r === b || normClub(r.club) === nb) return;
         if (r.season < b.season || r.season > b.blockToYear) return;
-        if (b.keepTo != null && (r.blockToYear ?? r.season) < b.keepTo) return;
+        const parentTeam = reserveParent(b.club) !== null && isParentClub(reserveParent(b.club), r.club);
+        if (b.keepTo != null && !parentTeam && (r.blockToYear ?? r.season) < b.keepTo) return;
         const ir = wikiIndex(r);
         if (ir == null || ir <= ib) return;
         if (cut == null || r.season < cut) cut = r.season;
@@ -621,6 +625,16 @@ function dedupedSeasonRecords(rec){
       // Un club di una sola stagione, nello stesso anno del blocco, viene mostrato con un anno solo.
       const oneYear = (r) => r.season === b.season && !records.some((x) => x !== r && normClub(x.club) === normClub(r.club) && (x.season > r.season || x.season === r.season - 1));
       after.forEach((r) => { if (r.season <= reach + 1) reach = Math.max(reach, r.blockToYear ?? (oneYear(r) ? r.season : r.season + 1)); });
+      // Prima squadra dello stesso club con una stagione senza presenze in mezzo:
+      // è una permanenza sola, copre anche quella (Arribas, Real Madrid 2020 e 2022).
+      const parent = reserveParent(b.club);
+      if (parent !== null) {
+        const first = after.filter((r) => isParentClub(parent, r.club));
+        first.forEach((r, i) => {
+          const next = first[i + 1];
+          if (next && r.season <= reach + 1 && !after.some((o) => !first.includes(o) && o.season > r.season && o.season < next.season)) reach = Math.max(reach, next.season + 1);
+        });
+      }
       if (reach >= b.blockToYear) b.blockToYear = Math.max(b.season, cut);
     });
     // Il blocco comprende una nostra stagione, scritta con l'altro nome del club, che finisce l'anno dopo: se quell'anno è libero, arriva fin lì.
@@ -971,9 +985,12 @@ function finalizeCareer(rec) {
       // del tempo passato lì, non necessariamente l'ultimo o il primo.
       if (r.apps > last.repApps) {
         last.repApps = r.apps;
-        last.league = r.league;
-        last.leagueRaw = r.leagueRaw;
-        last.country = r.country;
+        // Una tappa unita da due nomi non perde il campionato del gioco che aveva.
+        if (r.league || !last.league || !rec.unified) {
+          last.league = r.league;
+          last.leagueRaw = r.leagueRaw;
+          last.country = r.country;
+        }
       }
     } else {
       // Squadra diversa, O la stessa squadra ma con un'interruzione nel
@@ -1520,7 +1537,7 @@ function buildFinalDataset(playersMap, excludedIds, fameById, wikiEntriesById, f
       nationality: rec.nationality,
       isGK: rec.isGK,
       ...(["D", "M", "A", "DM", "MA"].includes(role) ? { role } : {}), // difensore, centrocampista, attaccante, o due ruoli; senza dato il gioco non offre l'indizio
-      career: rec.isGK && concededById ? applyConceded(career, concededById[String(rec.id)]?.spells) : career,
+      career: rec.isGK && concededById ? applyConceded(career, concededById[String(rec.id)]?.spells, clubNames.namesOf) : career,
       careerComplete: !!rec.careerBackfilled, // false = carriera solo dai campionati tracciati, non ancora arricchita per intero
       trophies: rec.trophies || [],
       fame: typeof fameRaw === "number" && fameRaw > 0 ? fameRaw : null, // 0 visite = quasi certamente un reindirizzamento, non un giocatore ignoto: meglio "fama sconosciuta"

@@ -372,7 +372,7 @@ Gaziantep BB|Gaziantep FK
 Pergolettese|Pizzighettone
 Harrisburg City Islanders|Penn`;
 
-export function createClubUnifier(normClub, clubsMatchLoose) {
+export function createClubUnifier(normClub, clubsMatchLoose, isReserveOf) {
   const load = (text) => {
     const m = new Map();
     text.trim().split("\n").forEach((line) => {
@@ -439,6 +439,9 @@ export function createClubUnifier(normClub, clubsMatchLoose) {
     for (const t of wikiTeams) {
       const twin = clubs.find((c) => normClub(c) === normClub(t)) || clubs.find((c) => shared(same, c, t) != null);
       if (!twin) continue;
+      // Con la riserva dello stesso club in carriera, l'ordine delle nostre righe
+      // è più preciso di quello di Wikipedia (Reijnders, AZ e Jong AZ).
+      if (clubs.some((c) => isReserveOf(c, twin) || isReserveOf(twin, c))) continue;
       const to = rename.get(normClub(twin)) || twin;
       if (normClub(to) !== normClub(t)) renameWiki.set(t, to);
     }
@@ -458,9 +461,17 @@ export function createClubUnifier(normClub, clubsMatchLoose) {
       drop.add(b);
       if (start > b.season && !busy) added.push({ season: b.season, club: twins[0].club, apps: 0, goals: 0 });
     }
+    // La stessa stagione due volte, con due nomi: ne resta una (Lasagna, "Carpi" e "Athletic Carpi").
+    for (const r of hit ? sorted : []) {
+      if (r.blockToYear != null || drop.has(r)) continue;
+      const copy = sorted.find((x) => x !== r && !drop.has(x) && x.blockToYear == null && x.season === r.season && x.apps > 0
+        && x.apps === r.apps && (x.goals || 0) === (r.goals || 0) && normClub(x.club) !== normClub(r.club) && anySame(x.club, r.club));
+      if (copy) drop.add(copy.league && !r.league ? r : copy);
+    }
     const nameOf = (club) => (club && rename.get(normClub(club))) || club;
     return {
       ...rec,
+      unified: hit,
       seasonRecords: all.filter((r) => !drop.has(r)).concat(added).map((r) => (nameOf(r.club) === r.club ? r : { ...r, club: nameOf(r.club), renamed: true })),
       wikiEntries: Array.isArray(wiki) ? wiki.map((e) => (renameWiki.has(e.team) ? { ...e, team: renameWiki.get(e.team) } : e)) : wiki
     };
@@ -478,5 +489,9 @@ export function createClubUnifier(normClub, clubsMatchLoose) {
     return stints;
   }
 
-  return { unifyClubs, sameSpelling, isSame };
+  // Tutti i nomi con cui può essere scritto un club, per cercarlo in altre fonti.
+  const groups = SAME_CLUB.trim().split("\n").map((l) => l.split("|"));
+  const namesOf = (club) => [...new Set([club, ...groups.filter((g) => g.some((n) => normClub(n) === normClub(club))).flat()])];
+
+  return { unifyClubs, sameSpelling, isSame, namesOf };
 }
