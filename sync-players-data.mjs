@@ -1047,7 +1047,7 @@ function finalizeCareer(rec) {
     const b = normClub(stints[stints.length - 1].club);
     const same = rec.wikiEntries.filter((e) => clubsMatchLoose(normClub(e.team), b));
     const wl = same[same.length - 1];
-    lastIsCurrent = !!(wl && wl.from === wl.to);
+    lastIsCurrent = !!wl && (typeof wl.open === "boolean" ? wl.open : wl.from === wl.to); // open: scritto da applica-trasferimenti.mjs
   }
 
   return stints.map((s, i) => {
@@ -1833,6 +1833,8 @@ if (isMainModule) {
 }
 
 export {
+  normClub,
+  isSameClubName,
   slugify,
   matchLeague,
   isLikelyDomesticLeague,
