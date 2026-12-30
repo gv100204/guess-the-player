@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T20:58:17.183Z",
+  "version": "2026-12-30T21:00:33.359Z",
   "players": [
     {
       "id": "bryan-cristante-778",
@@ -6365,7 +6365,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 22,
-          "goals": 0
+          "goals": 38,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -6374,7 +6375,8 @@
           "leagueRaw": "Türkiye Kupası",
           "country": "Turkey",
           "apps": 14,
-          "goals": 0
+          "goals": 20,
+          "gc": 1
         },
         {
           "years": "2015–2015",
@@ -6419,7 +6421,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 13,
-          "goals": 27
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2018",
@@ -6428,7 +6431,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 5
+          "goals": 5,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -6437,7 +6441,8 @@
           "leagueRaw": "1. Division",
           "country": "Cyprus",
           "apps": 21,
-          "goals": 0
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2020–2022",
@@ -6446,7 +6451,8 @@
           "leagueRaw": "Serie B",
           "country": "Italy",
           "apps": 57,
-          "goals": 81
+          "goals": 83,
+          "gc": 1
         },
         {
           "years": "2022–2026",
@@ -8877,7 +8883,8 @@
           "leagueRaw": "Serie A",
           "country": null,
           "apps": 228,
-          "goals": 0
+          "goals": 203,
+          "gc": 1
         },
         {
           "years": "2012–2013",
@@ -8886,7 +8893,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 24,
-          "goals": 0
+          "goals": 37,
+          "gc": 1
         },
         {
           "years": "2014",
@@ -8895,7 +8903,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 7,
-          "goals": 0
+          "goals": 9,
+          "gc": 1
         },
         {
           "years": "2014–2018",
@@ -8904,7 +8913,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 57,
-          "goals": 24
+          "goals": 33,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -8914,7 +8924,8 @@
           "country": null,
           "apps": 2,
           "goals": 0,
-          "current": true
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -10008,7 +10019,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 43,
-          "goals": 0
+          "goals": 67,
+          "gc": 1
         },
         {
           "years": "2006–2007",
@@ -10017,7 +10029,8 @@
           "leagueRaw": "Serie B",
           "country": null,
           "apps": 25,
-          "goals": 0
+          "goals": 31,
+          "gc": 1
         },
         {
           "years": "2008",
@@ -10026,7 +10039,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 18,
-          "goals": 0
+          "goals": 29,
+          "gc": 1
         },
         {
           "years": "2008–2010",
@@ -10035,7 +10049,8 @@
           "leagueRaw": "Serie A",
           "country": null,
           "apps": 12,
-          "goals": 0
+          "goals": 21,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -10044,7 +10059,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 18,
-          "goals": 0
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2011–2015",
@@ -10053,7 +10069,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 85,
-          "goals": 0
+          "goals": 80,
+          "gc": 1
         },
         {
           "years": "2015",
@@ -10080,7 +10097,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -11682,7 +11700,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 113,
-          "goals": 0
+          "goals": 128,
+          "gc": 1
         },
         {
           "years": "2006",
@@ -11700,7 +11719,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 15,
-          "goals": 0
+          "goals": 22,
+          "gc": 1
         },
         {
           "years": "2007–2008",
@@ -11709,7 +11729,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 30,
-          "goals": 0
+          "goals": 33,
+          "gc": 1
         },
         {
           "years": "2008–2010",
@@ -11718,7 +11739,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 60,
-          "goals": 0
+          "goals": 41,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -11727,7 +11749,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 37,
-          "goals": 0
+          "goals": 45,
+          "gc": 1
         },
         {
           "years": "2011–2012",
@@ -11736,7 +11759,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2012",
@@ -11754,7 +11778,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 33,
-          "goals": 0
+          "goals": 46,
+          "gc": 1
         },
         {
           "years": "2013–2014",
@@ -11763,7 +11788,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 29,
-          "goals": 0
+          "goals": 35,
+          "gc": 1
         },
         {
           "years": "2014–2017",
@@ -11772,7 +11798,8 @@
           "leagueRaw": "1. HNL",
           "country": null,
           "apps": 70,
-          "goals": 0
+          "goals": 39,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -11781,7 +11808,8 @@
           "leagueRaw": "Eredivisie",
           "country": "Netherlands",
           "apps": 27,
-          "goals": 39
+          "goals": 39,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -11790,7 +11818,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 4,
-          "goals": 1
+          "goals": 2,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -13768,7 +13797,8 @@
           "leagueRaw": "Liga AUF",
           "country": null,
           "apps": 77,
-          "goals": 0
+          "goals": 92,
+          "gc": 1
         },
         {
           "years": "2012–2013",
@@ -13777,7 +13807,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 15,
-          "goals": 0
+          "goals": 24,
+          "gc": 1
         },
         {
           "years": "2013–2014",
@@ -13786,7 +13817,8 @@
           "leagueRaw": "Liga I",
           "country": null,
           "apps": 15,
-          "goals": 0
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -13795,7 +13827,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 33,
-          "goals": 0
+          "goals": 48,
+          "gc": 1
         },
         {
           "years": "2015–2020",
@@ -14956,7 +14989,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 51,
-          "goals": 0
+          "goals": 40,
+          "gc": 1
         },
         {
           "years": "2006–2010",
@@ -14965,7 +14999,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 84,
-          "goals": 0
+          "goals": 109,
+          "gc": 1
         },
         {
           "years": "2010–2013",
@@ -14974,7 +15009,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 7,
-          "goals": 0
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2013–2013",
@@ -14983,7 +15019,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 0
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2013–2018",
@@ -14992,7 +15029,8 @@
           "leagueRaw": "Segunda Division",
           "country": null,
           "apps": 160,
-          "goals": 165
+          "goals": 231,
+          "gc": 1
         },
         {
           "years": "2018–2020",
@@ -15001,7 +15039,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 2
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2020–2024",
@@ -22119,7 +22158,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 50,
-          "goals": 0
+          "goals": 58,
+          "gc": 1
         },
         {
           "years": "2022–2025",
@@ -22128,7 +22168,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 24,
-          "goals": 19
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2025–2027",
@@ -22138,7 +22179,8 @@
           "country": null,
           "apps": 9,
           "goals": 18,
-          "current": true
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -22909,7 +22951,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 112,
-          "goals": 137
+          "goals": 127,
+          "gc": 1
         },
         {
           "years": "2021–2024",
@@ -22918,7 +22961,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 96,
-          "goals": 105
+          "goals": 105,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -22927,7 +22971,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 3,
-          "goals": 3
+          "goals": 3,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -23669,7 +23714,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 6,
-          "goals": 5
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2020–2022",
@@ -23687,8 +23733,9 @@
           "leagueRaw": null,
           "country": null,
           "apps": 104,
-          "goals": 88,
-          "current": true
+          "goals": 95,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -23912,7 +23959,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 6,
-          "goals": 0
+          "goals": 12,
+          "gc": 1
         },
         {
           "years": "2019–2021",
@@ -23930,7 +23978,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 35,
-          "goals": 55
+          "goals": 55,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -23939,7 +23988,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2023–2025",
@@ -23948,7 +23998,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 60,
-          "goals": 105
+          "goals": 108,
+          "gc": 1
         },
         {
           "years": "2025–2027",
@@ -24667,7 +24718,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 112,
-          "goals": 0
+          "goals": 180,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -24676,7 +24728,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 11,
-          "goals": 10
+          "goals": 10,
+          "gc": 1
         },
         {
           "years": "2016–2017",
@@ -24685,7 +24738,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 38,
-          "goals": 82
+          "goals": 82,
+          "gc": 1
         },
         {
           "years": "2017–2019",
@@ -24694,7 +24748,8 @@
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
           "apps": 78,
-          "goals": 0
+          "goals": 99,
+          "gc": 1
         },
         {
           "years": "2019–2022",
@@ -24703,7 +24758,8 @@
           "leagueRaw": "Liga MX",
           "country": "Mexico",
           "apps": 118,
-          "goals": 138
+          "goals": 134,
+          "gc": 1
         },
         {
           "years": "2022–2024",
@@ -24730,7 +24786,8 @@
           "leagueRaw": "1. Division",
           "country": "Cyprus",
           "apps": 22,
-          "goals": 10
+          "goals": 34,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -31510,7 +31567,8 @@
           "leagueRaw": "1. Division",
           "country": null,
           "apps": 62,
-          "goals": 0
+          "goals": 61,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -31519,7 +31577,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 40,
-          "goals": 0
+          "goals": 33,
+          "gc": 1
         },
         {
           "years": "2016–2018",
@@ -31528,7 +31587,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 45,
-          "goals": 69
+          "goals": 60,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -31537,7 +31597,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 26,
-          "goals": 0
+          "goals": 32,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -32017,7 +32078,8 @@
           "leagueRaw": "La Liga",
           "country": null,
           "apps": 2,
-          "goals": 0
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2011–2012",
@@ -32026,7 +32088,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 13,
-          "goals": 0
+          "goals": 28,
+          "gc": 1
         },
         {
           "years": "2012–2013",
@@ -32035,7 +32098,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 9,
-          "goals": 0
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2013–2017",
@@ -32044,7 +32108,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 42,
-          "goals": 40
+          "goals": 48,
+          "gc": 1
         },
         {
           "years": "2018–2021",
@@ -32053,7 +32118,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 56,
-          "goals": 78
+          "goals": 78,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -32062,7 +32128,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 4,
-          "goals": 11
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -32071,7 +32138,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 33,
-          "goals": 0
+          "goals": 29,
+          "gc": 1
         },
         {
           "years": "2024–2026",
@@ -36902,7 +36970,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 4,
-          "goals": 0
+          "goals": 7,
+          "gc": 1
         },
         {
           "years": "2012–2013",
@@ -36911,7 +36980,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 31,
-          "goals": 0
+          "goals": 61,
+          "gc": 1
         },
         {
           "years": "2013–2014",
@@ -36920,7 +36990,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 15,
-          "goals": 0
+          "goals": 18,
+          "gc": 1
         },
         {
           "years": "2014–2017",
@@ -36929,7 +37000,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 58,
-          "goals": 21
+          "goals": 61,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -36938,7 +37010,8 @@
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
           "apps": 2,
-          "goals": 0
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2018",
@@ -36947,7 +37020,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 5
+          "goals": 5,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -36965,7 +37039,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 75,
-          "goals": 0
+          "goals": 88,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -36974,7 +37049,8 @@
           "leagueRaw": "Liga 3",
           "country": "Portugal",
           "apps": 13,
-          "goals": 0
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2023–2026",
@@ -36983,7 +37059,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 3,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -37159,7 +37236,8 @@
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
           "apps": 29,
-          "goals": 0
+          "goals": 30,
+          "gc": 1
         },
         {
           "years": "2012–2015",
@@ -37168,7 +37246,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 37,
-          "goals": 0
+          "goals": 43,
+          "gc": 1
         },
         {
           "years": "2015–2015",
@@ -37177,7 +37256,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 4,
-          "goals": 0
+          "goals": 6,
+          "gc": 1
         },
         {
           "years": "2015–2017",
@@ -37186,7 +37266,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 37,
-          "goals": 17
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2017–2025",
@@ -37195,7 +37276,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 276,
-          "goals": 216
+          "goals": 216,
+          "gc": 1
         },
         {
           "years": "2025–2027",
@@ -40891,7 +40973,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 40,
-          "goals": 0
+          "goals": 47,
+          "gc": 1
         },
         {
           "years": "2005",
@@ -40900,7 +40983,8 @@
           "leagueRaw": "La Liga",
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2007–2008",
@@ -40918,7 +41002,8 @@
           "leagueRaw": "La Liga",
           "country": null,
           "apps": 3,
-          "goals": 0
+          "goals": 9,
+          "gc": 1
         },
         {
           "years": "2010",
@@ -40927,7 +41012,8 @@
           "leagueRaw": "La Liga",
           "country": null,
           "apps": 15,
-          "goals": 0
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -40936,7 +41022,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 25,
-          "goals": 0
+          "goals": 23,
+          "gc": 1
         },
         {
           "years": "2011–2013",
@@ -40945,7 +41032,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 71,
-          "goals": 0
+          "goals": 112,
+          "gc": 1
         },
         {
           "years": "2013–2016",
@@ -40954,7 +41042,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 89,
-          "goals": 0
+          "goals": 50,
+          "gc": 1
         },
         {
           "years": "2016–2017",
@@ -40963,7 +41052,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 4,
-          "goals": 0
+          "goals": 12,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -40972,7 +41062,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 34,
-          "goals": 0
+          "goals": 51,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -40990,7 +41081,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 8,
-          "goals": 0
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2020",
@@ -40999,7 +41091,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 9,
-          "goals": 0
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2020–2022",
@@ -41008,7 +41101,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 32,
-          "goals": 0
+          "goals": 40,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -42980,7 +43074,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 15,
-          "goals": 11
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2018–2021",
@@ -42989,7 +43084,8 @@
           "leagueRaw": "Super League 1",
           "country": "Greece",
           "apps": 83,
-          "goals": 0
+          "goals": 40,
+          "gc": 1
         },
         {
           "years": "2021–2027",
@@ -45991,7 +46087,8 @@
           "leagueRaw": "Super League 1",
           "country": "Greece",
           "apps": 52,
-          "goals": 0
+          "goals": 35,
+          "gc": 1
         },
         {
           "years": "2018–2023",
@@ -46018,7 +46115,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 5,
-          "goals": 12
+          "goals": 12,
+          "gc": 1
         },
         {
           "years": "2025–2027",
@@ -46027,8 +46125,9 @@
           "leagueRaw": null,
           "country": null,
           "apps": 50,
-          "goals": 52,
-          "current": true
+          "goals": 75,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -48328,7 +48427,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 27,
-          "goals": 0
+          "goals": 26,
+          "gc": 1
         },
         {
           "years": "1999–2000",
@@ -48337,7 +48437,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 4,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2000–2015",
@@ -48346,7 +48447,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 510,
-          "goals": 0
+          "goals": 525,
+          "gc": 1
         },
         {
           "years": "2015–2019",
@@ -48355,7 +48457,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 116,
-          "goals": 74
+          "goals": 73,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -48676,7 +48779,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 71,
-          "goals": 0
+          "goals": 63,
+          "gc": 1
         },
         {
           "years": "2005–2006",
@@ -48694,7 +48798,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 46,
-          "goals": 0
+          "goals": 58,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -48703,7 +48808,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 5,
-          "goals": 3
+          "goals": 12,
+          "gc": 1
         },
         {
           "years": "2016–2021",
@@ -50028,7 +50134,8 @@
           "leagueRaw": "La Liga",
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -50046,7 +50153,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 112,
-          "goals": 0
+          "goals": 168,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -50055,7 +50163,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -50064,7 +50173,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 37,
-          "goals": 66
+          "goals": 66,
+          "gc": 1
         },
         {
           "years": "2016–2020",
@@ -50073,7 +50183,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 28,
-          "goals": 39
+          "goals": 39,
+          "gc": 1
         },
         {
           "years": "2020–2023",
@@ -50082,7 +50193,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 99,
-          "goals": 98
+          "goals": 101,
+          "gc": 1
         },
         {
           "years": "2023–2025",
@@ -50091,7 +50203,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 73,
-          "goals": 70
+          "goals": 71,
+          "gc": 1
         },
         {
           "years": "2025–2027",
@@ -54041,7 +54154,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 16,
-          "goals": 0
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2013–2014",
@@ -54050,7 +54164,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 5,
-          "goals": 0
+          "goals": 3,
+          "gc": 1
         },
         {
           "years": "2015–2019",
@@ -54059,7 +54174,8 @@
           "leagueRaw": "Carioca Série A",
           "country": null,
           "apps": 97,
-          "goals": 92
+          "goals": 111,
+          "gc": 1
         },
         {
           "years": "2019–2021",
@@ -54086,7 +54202,8 @@
           "leagueRaw": "Serie B",
           "country": "Brazil",
           "apps": 1,
-          "goals": 3
+          "goals": 3,
+          "gc": 1
         },
         {
           "years": "2025",
@@ -54815,7 +54932,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 2,
-          "goals": 0
+          "goals": 5,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -54833,7 +54951,8 @@
           "leagueRaw": "Primera División RFEF",
           "country": null,
           "apps": 5,
-          "goals": 0
+          "goals": 7,
+          "gc": 1
         },
         {
           "years": "2012–2012",
@@ -54860,7 +54979,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 26,
-          "goals": 0
+          "goals": 29,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -54869,7 +54989,8 @@
           "leagueRaw": "Super League 1",
           "country": "Greece",
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2016–2017",
@@ -54878,7 +54999,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 14,
-          "goals": 23
+          "goals": 23,
+          "gc": 1
         },
         {
           "years": "2017–2019",
@@ -54887,7 +55009,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 37,
-          "goals": 62
+          "goals": 62,
+          "gc": 1
         },
         {
           "years": "2019–2021",
@@ -54896,7 +55019,8 @@
           "leagueRaw": "Liga I",
           "country": "Romania",
           "apps": 68,
-          "goals": 0
+          "goals": 92,
+          "gc": 1
         },
         {
           "years": "2021–2022",
@@ -54905,7 +55029,8 @@
           "leagueRaw": "Liga I",
           "country": "Romania",
           "apps": 8,
-          "goals": 0
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -54914,7 +55039,8 @@
           "leagueRaw": "First League",
           "country": "Bulgaria",
           "apps": 14,
-          "goals": 0
+          "goals": 21,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -55985,7 +56111,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 27,
-          "goals": 0
+          "goals": 49,
+          "gc": 1
         },
         {
           "years": "2007–2009",
@@ -56003,7 +56130,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 12,
-          "goals": 0
+          "goals": 13,
+          "gc": 1
         },
         {
           "years": "2011–2012",
@@ -56012,7 +56140,8 @@
           "leagueRaw": "Liga I",
           "country": null,
           "apps": 27,
-          "goals": 0
+          "goals": 24,
+          "gc": 1
         },
         {
           "years": "2012–2012",
@@ -56021,7 +56150,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 15,
-          "goals": 0
+          "goals": 20,
+          "gc": 1
         },
         {
           "years": "2012–2016",
@@ -56030,7 +56160,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 69,
-          "goals": 8
+          "goals": 94,
+          "gc": 1
         },
         {
           "years": "2016–2017",
@@ -56048,7 +56179,8 @@
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
           "apps": 95,
-          "goals": 123
+          "goals": 123,
+          "gc": 1
         },
         {
           "years": "2020",
@@ -56057,7 +56189,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 13,
-          "goals": 0
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2020",
@@ -56066,7 +56199,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 11,
-          "goals": 16
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -56075,7 +56209,8 @@
           "leagueRaw": "Veikkausliiga",
           "country": "Finland",
           "apps": 12,
-          "goals": 0
+          "goals": 22,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -58704,7 +58839,8 @@
           "leagueRaw": "1. SNL",
           "country": null,
           "apps": 32,
-          "goals": 0
+          "goals": 28,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -58722,7 +58858,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 16,
-          "goals": 0
+          "goals": 28,
+          "gc": 1
         },
         {
           "years": "2012–2013",
@@ -58740,7 +58877,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 2,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2014",
@@ -58758,8 +58896,9 @@
           "leagueRaw": null,
           "country": null,
           "apps": 417,
-          "goals": 307,
-          "current": true
+          "goals": 335,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -64479,7 +64618,8 @@
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
           "apps": 16,
-          "goals": 0
+          "goals": 24,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -64488,7 +64628,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 19,
-          "goals": 8
+          "goals": 24,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -64506,7 +64647,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 5,
-          "goals": 0
+          "goals": 14,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -64524,7 +64666,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 23,
-          "goals": 29
+          "goals": 29,
+          "gc": 1
         },
         {
           "years": "2021–2023",
@@ -64542,7 +64685,8 @@
           "leagueRaw": "Pro League",
           "country": "Saudi-Arabia",
           "apps": 41,
-          "goals": 68
+          "goals": 72,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -64591,7 +64735,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 110,
-          "goals": 130
+          "goals": 130,
+          "gc": 1
         },
         {
           "years": "2021–2024",
@@ -64600,7 +64745,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 91,
-          "goals": 107
+          "goals": 107,
+          "gc": 1
         },
         {
           "years": "2024–2027",
@@ -67719,7 +67865,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 52,
-          "goals": 0
+          "goals": 51,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -67728,7 +67875,8 @@
           "leagueRaw": "FNL",
           "country": null,
           "apps": 40,
-          "goals": 0
+          "goals": 55,
+          "gc": 1
         },
         {
           "years": "2011–2011",
@@ -67746,7 +67894,8 @@
           "leagueRaw": "Czech Liga",
           "country": null,
           "apps": 71,
-          "goals": 0
+          "goals": 51,
+          "gc": 1
         },
         {
           "years": "2014–2018",
@@ -67755,7 +67904,8 @@
           "leagueRaw": "Super League",
           "country": "Switzerland",
           "apps": 132,
-          "goals": 0
+          "goals": 132,
+          "gc": 1
         },
         {
           "years": "2018–2021",
@@ -67764,7 +67914,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 71,
-          "goals": 80
+          "goals": 80,
+          "gc": 1
         },
         {
           "years": "2021–2022",
@@ -67773,7 +67924,8 @@
           "leagueRaw": "Super League 1",
           "country": "Greece",
           "apps": 37,
-          "goals": 4
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -67782,7 +67934,8 @@
           "leagueRaw": "Championship",
           "country": "England",
           "apps": 13,
-          "goals": 14
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -72901,7 +73054,8 @@
           "leagueRaw": "Primera División RFEF - Group 4",
           "country": "Spain",
           "apps": 22,
-          "goals": 0
+          "goals": 22,
+          "gc": 1
         },
         {
           "years": "2020",
@@ -72910,7 +73064,8 @@
           "leagueRaw": "Primera División RFEF - Group 5",
           "country": "Spain",
           "apps": 16,
-          "goals": 0
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -72919,7 +73074,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 16,
-          "goals": 0
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2021–2022",
@@ -72937,7 +73093,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 4,
-          "goals": 6
+          "goals": 6,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -72946,7 +73103,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 28,
-          "goals": 0
+          "goals": 26,
+          "gc": 1
         },
         {
           "years": "2024–2026",
@@ -74677,7 +74835,8 @@
           "leagueRaw": "First League",
           "country": null,
           "apps": 64,
-          "goals": 0
+          "goals": 62,
+          "gc": 1
         },
         {
           "years": "2018–2022",
@@ -74686,7 +74845,8 @@
           "leagueRaw": "Primera División RFEF - Group 2",
           "country": "Spain",
           "apps": 25,
-          "goals": 0
+          "goals": 38,
+          "gc": 1
         },
         {
           "years": "2022–2024",
@@ -75808,7 +75968,8 @@
           "leagueRaw": "Liga MX",
           "country": null,
           "apps": 72,
-          "goals": 50
+          "goals": 91,
+          "gc": 1
         },
         {
           "years": "2016–2019",
@@ -75817,7 +75978,8 @@
           "leagueRaw": "Liga MX",
           "country": "Mexico",
           "apps": 106,
-          "goals": 130
+          "goals": 110,
+          "gc": 1
         },
         {
           "years": "2019–2022",
@@ -75826,7 +75988,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 64,
-          "goals": 44
+          "goals": 45,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -75835,7 +75998,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 19,
-          "goals": 29
+          "goals": 29,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -77847,7 +78011,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 40,
-          "goals": 0
+          "goals": 54,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -77865,7 +78030,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 8,
-          "goals": 19
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2019–2021",
@@ -77883,7 +78049,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 32,
-          "goals": 38
+          "goals": 41,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -77892,7 +78059,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 26,
-          "goals": 38
+          "goals": 38,
+          "gc": 1
         },
         {
           "years": "2023–2025",
@@ -78980,7 +79148,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 120,
-          "goals": 157
+          "goals": 157,
+          "gc": 1
         },
         {
           "years": "2024–2026",
@@ -80952,7 +81121,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2014–2016",
@@ -80961,7 +81131,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 27,
-          "goals": 20
+          "goals": 51,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -80970,7 +81141,8 @@
           "leagueRaw": "League One",
           "country": "England",
           "apps": 1,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -80979,7 +81151,8 @@
           "leagueRaw": "Regionalliga",
           "country": null,
           "apps": 19,
-          "goals": 0
+          "goals": 26,
+          "gc": 1
         },
         {
           "years": "2019–2021",
@@ -80988,7 +81161,8 @@
           "leagueRaw": "3. Liga",
           "country": "Germany",
           "apps": 59,
-          "goals": 0
+          "goals": 78,
+          "gc": 1
         },
         {
           "years": "2021–2022",
@@ -80997,7 +81171,8 @@
           "leagueRaw": "First League",
           "country": "Bulgaria",
           "apps": 18,
-          "goals": 0
+          "goals": 24,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -81006,7 +81181,8 @@
           "leagueRaw": "3. Liga",
           "country": "Germany",
           "apps": 2,
-          "goals": 0
+          "goals": 6,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -81450,7 +81626,8 @@
           "leagueRaw": "Regionalliga",
           "country": null,
           "apps": 74,
-          "goals": 0
+          "goals": 112,
+          "gc": 1
         },
         {
           "years": "2018–2022",
@@ -81468,7 +81645,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 60,
-          "goals": 96
+          "goals": 96,
+          "gc": 1
         },
         {
           "years": "2024–2026",
@@ -81477,7 +81655,8 @@
           "leagueRaw": "Premyer Liqa",
           "country": "Azerbaijan",
           "apps": 11,
-          "goals": 0
+          "goals": 7,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -85605,7 +85784,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 11,
-          "goals": 0
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2006–2007",
@@ -85614,7 +85794,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 21,
-          "goals": 0
+          "goals": 26,
+          "gc": 1
         },
         {
           "years": "2007–2008",
@@ -85632,7 +85813,8 @@
           "leagueRaw": "Ligue 2",
           "country": null,
           "apps": 34,
-          "goals": 0
+          "goals": 45,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -85641,7 +85823,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 27,
-          "goals": 0
+          "goals": 45,
+          "gc": 1
         },
         {
           "years": "2011–2013",
@@ -85650,7 +85833,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 25,
-          "goals": 0
+          "goals": 32,
+          "gc": 1
         },
         {
           "years": "2013–2013",
@@ -85659,7 +85843,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 10,
-          "goals": 0
+          "goals": 23,
+          "gc": 1
         },
         {
           "years": "2013–2016",
@@ -85668,7 +85853,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 69,
-          "goals": 39
+          "goals": 103,
+          "gc": 1
         },
         {
           "years": "2016",
@@ -85677,7 +85863,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2017",
@@ -85695,7 +85882,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 9,
-          "goals": 9
+          "goals": 7,
+          "gc": 1
         },
         {
           "years": "2019–2022",
@@ -85704,7 +85892,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 20,
-          "goals": 21
+          "goals": 21,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -85731,8 +85920,9 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 2,
-          "goals": 0,
-          "current": true
+          "goals": 2,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -86585,7 +86775,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 33,
-          "goals": 46
+          "goals": 46,
+          "gc": 1
         },
         {
           "years": "2018–2020",
@@ -86594,7 +86785,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 43,
-          "goals": 49
+          "goals": 49,
+          "gc": 1
         },
         {
           "years": "2020–2022",
@@ -86603,7 +86795,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 34,
-          "goals": 35
+          "goals": 33,
+          "gc": 1
         },
         {
           "years": "2022",
@@ -86612,7 +86805,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 7,
-          "goals": 9
+          "goals": 9,
+          "gc": 1
         },
         {
           "years": "2023",
@@ -86621,7 +86815,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 6,
-          "goals": 11
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -86630,7 +86825,8 @@
           "leagueRaw": "Liga 3",
           "country": "Portugal",
           "apps": 12,
-          "goals": 0
+          "goals": 16,
+          "gc": 1
         },
         {
           "years": "2024–2026",
@@ -93447,7 +93643,8 @@
           "leagueRaw": "National 2 - Group A",
           "country": "France",
           "apps": 10,
-          "goals": 0
+          "goals": 14,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -93456,7 +93653,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 20,
-          "goals": 32
+          "goals": 32,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -93465,7 +93663,8 @@
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
           "apps": 34,
-          "goals": 54
+          "goals": 54,
+          "gc": 1
         },
         {
           "years": "2021–2024",
@@ -93474,7 +93673,8 @@
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
           "apps": 91,
-          "goals": 83
+          "goals": 132,
+          "gc": 1
         },
         {
           "years": "2024",
@@ -93483,7 +93683,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 5,
-          "goals": 8
+          "goals": 8,
+          "gc": 1
         },
         {
           "years": "2025",
@@ -93501,7 +93702,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 30,
-          "goals": 33
+          "goals": 36,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -93721,7 +93923,8 @@
           "leagueRaw": "Ligue 2",
           "country": "France",
           "apps": 5,
-          "goals": 0
+          "goals": 8,
+          "gc": 1
         },
         {
           "years": "2013–2014",
@@ -93739,7 +93942,8 @@
           "leagueRaw": "Ligue 2",
           "country": "France",
           "apps": 1,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2015–2017",
@@ -93766,7 +93970,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 2
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2018–2020",
@@ -93775,7 +93980,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 47,
-          "goals": 69
+          "goals": 72,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -93784,7 +93990,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 4
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2021–2023",
@@ -93793,7 +94000,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 48,
-          "goals": 0
+          "goals": 64,
+          "gc": 1
         },
         {
           "years": "2023–2026",
@@ -95214,7 +95422,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 32,
-          "goals": 51
+          "goals": 51,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -95232,7 +95441,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 34,
-          "goals": 37
+          "goals": 46,
+          "gc": 1
         },
         {
           "years": "2021–2021",
@@ -102143,7 +102353,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2012–2013",
@@ -102152,7 +102363,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 25,
-          "goals": 0
+          "goals": 34,
+          "gc": 1
         },
         {
           "years": "2013–2015",
@@ -102161,7 +102373,8 @@
           "leagueRaw": "Super League 1",
           "country": "Greece",
           "apps": 57,
-          "goals": 0
+          "goals": 53,
+          "gc": 1
         },
         {
           "years": "2015–2018",
@@ -102170,7 +102383,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 89,
-          "goals": 53
+          "goals": 98,
+          "gc": 1
         },
         {
           "years": "2018–2023",
@@ -102179,7 +102393,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 80,
-          "goals": 99
+          "goals": 107,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -102226,7 +102441,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 8,
-          "goals": 0
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2006–2007",
@@ -102253,7 +102469,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 11,
-          "goals": 0
+          "goals": 10,
+          "gc": 1
         },
         {
           "years": "2008–2009",
@@ -102262,7 +102479,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 10,
-          "goals": 0
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -102271,7 +102489,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2011–2012",
@@ -102289,7 +102508,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 53,
-          "goals": 0
+          "goals": 74,
+          "gc": 1
         },
         {
           "years": "2014–2016",
@@ -102307,7 +102527,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 76,
-          "goals": 103
+          "goals": 103,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -102316,7 +102537,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 5,
-          "goals": 1
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2019–2021",
@@ -106880,7 +107102,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 35,
-          "goals": 0
+          "goals": 41,
+          "gc": 1
         },
         {
           "years": "2011–2016",
@@ -106898,7 +107121,8 @@
           "leagueRaw": "Serie A",
           "country": "Brazil",
           "apps": 6,
-          "goals": 13
+          "goals": 12,
+          "gc": 1
         },
         {
           "years": "2017–2023",
@@ -107549,7 +107773,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 41,
-          "goals": 0
+          "goals": 52,
+          "gc": 1
         },
         {
           "years": "2014–2017",
@@ -107558,7 +107783,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 112,
-          "goals": 0
+          "goals": 95,
+          "gc": 1
         },
         {
           "years": "2017–2023",
@@ -107567,7 +107793,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 140,
-          "goals": 154
+          "goals": 167,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -107585,7 +107812,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 5,
-          "goals": 0
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -110691,7 +110919,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 26,
-          "goals": 0
+          "goals": 24,
+          "gc": 1
         },
         {
           "years": "2008–2009",
@@ -110700,7 +110929,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2009–2010",
@@ -110718,7 +110948,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 8,
-          "goals": 0
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2011–2012",
@@ -110727,7 +110958,8 @@
           "leagueRaw": "Liga I",
           "country": null,
           "apps": 34,
-          "goals": 0
+          "goals": 34,
+          "gc": 1
         },
         {
           "years": "2012–2014",
@@ -110736,7 +110968,8 @@
           "leagueRaw": "Liga I",
           "country": null,
           "apps": 77,
-          "goals": 0
+          "goals": 66,
+          "gc": 1
         },
         {
           "years": "2014–2016",
@@ -110754,7 +110987,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 27,
-          "goals": 44
+          "goals": 44,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -110890,7 +111124,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 208,
-          "goals": 0
+          "goals": 263,
+          "gc": 1
         },
         {
           "years": "2004–2010",
@@ -110899,7 +111134,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 131,
-          "goals": 0
+          "goals": 97,
+          "gc": 1
         },
         {
           "years": "2011–2013",
@@ -110908,7 +111144,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 43,
-          "goals": 0
+          "goals": 53,
+          "gc": 1
         },
         {
           "years": "2013–2018",
@@ -112417,7 +112654,8 @@
           "leagueRaw": "NASL",
           "country": null,
           "apps": 33,
-          "goals": 0
+          "goals": 33,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -112426,8 +112664,9 @@
           "leagueRaw": "USL Championship",
           "country": "USA",
           "apps": 26,
-          "goals": 0,
-          "current": true
+          "goals": 34,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -112561,7 +112800,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2009–2010",
@@ -112570,7 +112810,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 26,
-          "goals": 0
+          "goals": 33,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -112579,7 +112820,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 28,
-          "goals": 0
+          "goals": 43,
+          "gc": 1
         },
         {
           "years": "2013",
@@ -112597,7 +112839,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2014–2017",
@@ -112606,7 +112849,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 59,
-          "goals": 0
+          "goals": 94,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -113575,7 +113819,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 232,
-          "goals": 0
+          "goals": 270,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -117303,7 +117548,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2010–2012",
@@ -117330,7 +117576,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 217,
-          "goals": 128
+          "goals": 270,
+          "gc": 1
         },
         {
           "years": "2021–2022",
@@ -117339,7 +117586,8 @@
           "leagueRaw": "Super Liga",
           "country": "Slovakia",
           "apps": 6,
-          "goals": 0
+          "goals": 11,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -117604,7 +117852,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 75,
-          "goals": 0
+          "goals": 98,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -117613,7 +117862,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 8,
-          "goals": 0
+          "goals": 6,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -117622,7 +117872,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 24,
-          "goals": 24
+          "goals": 36,
+          "gc": 1
         },
         {
           "years": "2016–2020",
@@ -117631,7 +117882,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 68,
-          "goals": 90
+          "goals": 98,
+          "gc": 1
         },
         {
           "years": "2020–2024",
@@ -121630,7 +121882,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 118,
-          "goals": 0
+          "goals": 175,
+          "gc": 1
         },
         {
           "years": "2006–2008",
@@ -121639,7 +121892,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 13,
-          "goals": 0
+          "goals": 22,
+          "gc": 1
         },
         {
           "years": "2009",
@@ -121657,7 +121911,8 @@
           "leagueRaw": "Primeira Liga",
           "country": null,
           "apps": 23,
-          "goals": 0
+          "goals": 41,
+          "gc": 1
         },
         {
           "years": "2010–2012",
@@ -121666,7 +121921,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 58,
-          "goals": 0
+          "goals": 83,
+          "gc": 1
         },
         {
           "years": "2012–2013",
@@ -121684,7 +121940,8 @@
           "leagueRaw": "Birinci Dasta",
           "country": "Azerbaijan",
           "apps": 25,
-          "goals": 0
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -121693,8 +121950,9 @@
           "leagueRaw": "Serie C",
           "country": "Brazil",
           "apps": 2,
-          "goals": 0,
-          "current": true
+          "goals": 1,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -123877,7 +124135,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 58,
-          "goals": 0
+          "goals": 76,
+          "gc": 1
         },
         {
           "years": "2011–2013",
@@ -123895,7 +124154,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 58,
-          "goals": 0
+          "goals": 54,
+          "gc": 1
         },
         {
           "years": "2015–2015",
@@ -123913,7 +124173,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 42,
-          "goals": 46
+          "goals": 66,
+          "gc": 1
         },
         {
           "years": "2019–2022",
@@ -123979,7 +124240,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 17,
-          "goals": 0
+          "goals": 21,
+          "gc": 1
         },
         {
           "years": "2008–2009",
@@ -123988,7 +124250,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 8,
-          "goals": 0
+          "goals": 14,
+          "gc": 1
         },
         {
           "years": "2010–2011",
@@ -123997,7 +124260,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2011–2012",
@@ -124015,7 +124279,8 @@
           "leagueRaw": "Campeonato de Portugal Prio",
           "country": null,
           "apps": 29,
-          "goals": 0
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2013–2015",
@@ -124024,7 +124289,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 72,
-          "goals": 0
+          "goals": 68,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -124042,7 +124308,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 17,
-          "goals": 22
+          "goals": 20,
+          "gc": 1
         },
         {
           "years": "2018–2020",
@@ -124060,7 +124327,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 46,
-          "goals": 82
+          "goals": 82,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -124069,7 +124337,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 31,
-          "goals": 0
+          "goals": 29,
+          "gc": 1
         },
         {
           "years": "2023–2026",
@@ -124303,7 +124572,8 @@
           "leagueRaw": "Serie B",
           "country": null,
           "apps": 36,
-          "goals": 0
+          "goals": 54,
+          "gc": 1
         },
         {
           "years": "2011–2020",
@@ -124312,7 +124582,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 190,
-          "goals": 128
+          "goals": 221,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -124566,7 +124837,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 25,
-          "goals": 0
+          "goals": 34,
+          "gc": 1
         },
         {
           "years": "2015–2019",
@@ -124575,7 +124847,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 75,
-          "goals": 67
+          "goals": 91,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -124584,7 +124857,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 2,
-          "goals": 0
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2020",
@@ -124611,7 +124885,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 4,
-          "goals": 3
+          "goals": 5,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -127693,7 +127968,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 10,
-          "goals": 0
+          "goals": 14,
+          "gc": 1
         },
         {
           "years": "2009–2010",
@@ -127711,7 +127987,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 38,
-          "goals": 0
+          "goals": 55,
+          "gc": 1
         },
         {
           "years": "2012–2016",
@@ -127720,7 +127997,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 89,
-          "goals": 0
+          "goals": 126,
+          "gc": 1
         },
         {
           "years": "2016–2017",
@@ -127729,7 +128007,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 16,
-          "goals": 0
+          "goals": 13,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -129856,7 +130135,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 30,
-          "goals": 0
+          "goals": 38,
+          "gc": 1
         },
         {
           "years": "2012–2012",
@@ -129874,7 +130154,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 36,
-          "goals": 0
+          "goals": 18,
+          "gc": 1
         },
         {
           "years": "2015–2017",
@@ -129892,7 +130173,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -129901,7 +130183,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 3,
-          "goals": 0
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2019–2026",
@@ -129984,7 +130267,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 85,
-          "goals": 0
+          "goals": 105,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -129993,7 +130277,8 @@
           "leagueRaw": "Segunda Division",
           "country": null,
           "apps": 1,
-          "goals": 3
+          "goals": 3,
+          "gc": 1
         },
         {
           "years": "2016–2017",
@@ -130002,7 +130287,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 29,
-          "goals": 34
+          "goals": 34,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -130011,7 +130297,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 29,
-          "goals": 19
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2019",
@@ -130020,7 +130307,8 @@
           "leagueRaw": "Eredivisie",
           "country": "Netherlands",
           "apps": 1,
-          "goals": 2
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2020",
@@ -130029,7 +130317,8 @@
           "leagueRaw": "Eerste Divisie",
           "country": "Netherlands",
           "apps": 2,
-          "goals": 0
+          "goals": 7,
+          "gc": 1
         },
         {
           "years": "2020–2025",
@@ -130038,7 +130327,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 144,
-          "goals": 162
+          "goals": 165,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -133109,7 +133399,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 23,
-          "goals": 0
+          "goals": 33,
+          "gc": 1
         },
         {
           "years": "2012–2017",
@@ -133118,7 +133409,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 134,
-          "goals": 0
+          "goals": 104,
+          "gc": 1
         },
         {
           "years": "2017–2020",
@@ -133127,7 +133419,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 44,
-          "goals": 0
+          "goals": 52,
+          "gc": 1
         },
         {
           "years": "2020",
@@ -133136,8 +133429,9 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 15,
-          "goals": 0,
-          "current": true
+          "goals": 20,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -139096,7 +139390,8 @@
           "leagueRaw": "Jupiler Pro League",
           "country": "Belgium",
           "apps": 36,
-          "goals": 0
+          "goals": 60,
+          "gc": 1
         },
         {
           "years": "2016–2018",
@@ -139105,7 +139400,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 48,
-          "goals": 54
+          "goals": 54,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -139114,7 +139410,8 @@
           "leagueRaw": "Premyer Liqa",
           "country": "Azerbaijan",
           "apps": 15,
-          "goals": 0
+          "goals": 5,
+          "gc": 1
         },
         {
           "years": "2021–2022",
@@ -139123,7 +139420,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 16,
-          "goals": 0
+          "goals": 25,
+          "gc": 1
         },
         {
           "years": "2022–2024",
@@ -139132,7 +139430,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 63,
-          "goals": 0
+          "goals": 71,
+          "gc": 1
         },
         {
           "years": "2025",
@@ -139228,7 +139527,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 14,
-          "goals": 0
+          "goals": 14,
+          "gc": 1
         },
         {
           "years": "2013–2014",
@@ -139237,7 +139537,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -139246,7 +139547,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 29,
-          "goals": 13
+          "goals": 18,
+          "gc": 1
         },
         {
           "years": "2015–2020",
@@ -139255,7 +139557,8 @@
           "leagueRaw": "Premier League",
           "country": "Russia",
           "apps": 49,
-          "goals": 35
+          "goals": 35,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -139264,7 +139567,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 27,
-          "goals": 27
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2021–2021",
@@ -139273,7 +139577,8 @@
           "leagueRaw": "Premier League",
           "country": "Russia",
           "apps": 7,
-          "goals": 8
+          "goals": 9,
+          "gc": 1
         },
         {
           "years": "2021–2023",
@@ -139282,7 +139587,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 15,
-          "goals": 18
+          "goals": 18,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -139291,8 +139597,9 @@
           "leagueRaw": "First League",
           "country": "Russia",
           "apps": 3,
-          "goals": 0,
-          "current": true
+          "goals": 6,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -143087,7 +143394,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 0
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2014",
@@ -143096,7 +143404,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 5,
-          "goals": 0
+          "goals": 8,
+          "gc": 1
         },
         {
           "years": "2015",
@@ -143105,7 +143414,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 18,
-          "goals": 0
+          "goals": 14,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -143114,7 +143424,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 6,
-          "goals": 3
+          "goals": 7,
+          "gc": 1
         },
         {
           "years": "2016–2018",
@@ -143150,7 +143461,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 31,
-          "goals": 0
+          "goals": 45,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -143159,7 +143471,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 12,
-          "goals": 0
+          "goals": 10,
+          "gc": 1
         },
         {
           "years": "2024–2027",
@@ -152561,7 +152874,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2008–2009",
@@ -152570,7 +152884,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 11,
-          "goals": 0
+          "goals": 8,
+          "gc": 1
         },
         {
           "years": "2009–2011",
@@ -152579,7 +152894,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 39,
-          "goals": 0
+          "goals": 45,
+          "gc": 1
         },
         {
           "years": "2011–2013",
@@ -152588,7 +152904,8 @@
           "leagueRaw": "1. Division",
           "country": null,
           "apps": 59,
-          "goals": 0
+          "goals": 37,
+          "gc": 1
         },
         {
           "years": "2013–2014",
@@ -152597,7 +152914,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 21,
-          "goals": 0
+          "goals": 41,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -152606,7 +152924,8 @@
           "leagueRaw": "Divizia Națională",
           "country": null,
           "apps": 4,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -152615,7 +152934,8 @@
           "leagueRaw": "1. Division",
           "country": null,
           "apps": 23,
-          "goals": 0
+          "goals": 29,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -152624,7 +152944,8 @@
           "leagueRaw": "Primera B",
           "country": null,
           "apps": 34,
-          "goals": 0
+          "goals": 26,
+          "gc": 1
         },
         {
           "years": "2018–2020",
@@ -156741,7 +157062,8 @@
           "leagueRaw": "Serie B",
           "country": "Brazil",
           "apps": 61,
-          "goals": 0
+          "goals": 73,
+          "gc": 1
         },
         {
           "years": "2014–2024",
@@ -156750,7 +157072,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 243,
-          "goals": 243
+          "goals": 267,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -156759,7 +157082,8 @@
           "leagueRaw": "Eredivisie",
           "country": "Netherlands",
           "apps": 9,
-          "goals": 9
+          "goals": 9,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -160387,7 +160711,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 78,
-          "goals": 74
+          "goals": 113,
+          "gc": 1
         },
         {
           "years": "2018–2020",
@@ -160396,7 +160721,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 51,
-          "goals": 33
+          "goals": 62,
+          "gc": 1
         },
         {
           "years": "2020–2023",
@@ -160405,7 +160731,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 53,
-          "goals": 25
+          "goals": 67,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -163417,7 +163744,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 12,
-          "goals": 0
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2014",
@@ -163426,7 +163754,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 12,
-          "goals": 0
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2014",
@@ -163435,7 +163764,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 22,
-          "goals": 0
+          "goals": 42,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -163444,7 +163774,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 4,
-          "goals": 0
+          "goals": 5,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -163453,7 +163784,8 @@
           "leagueRaw": "Allsvenskan",
           "country": "Sweden",
           "apps": 17,
-          "goals": 27
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -163462,7 +163794,8 @@
           "leagueRaw": "Persian Gulf Pro League",
           "country": "Iran",
           "apps": 21,
-          "goals": 0
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -163471,7 +163804,8 @@
           "leagueRaw": "Persian Gulf Pro League",
           "country": "Iran",
           "apps": 18,
-          "goals": 0
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2021–2023",
@@ -163480,7 +163814,8 @@
           "leagueRaw": "Persian Gulf Pro League",
           "country": "Iran",
           "apps": 57,
-          "goals": 0
+          "goals": 72,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -163489,7 +163824,8 @@
           "leagueRaw": "Persian Gulf Pro League",
           "country": "Iran",
           "apps": 27,
-          "goals": 0
+          "goals": 37,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -163498,7 +163834,8 @@
           "leagueRaw": "Persian Gulf Pro League",
           "country": "Iran",
           "apps": 2,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2025",
@@ -166743,7 +167080,8 @@
           "leagueRaw": "1. Division",
           "country": "Cyprus",
           "apps": 21,
-          "goals": 0
+          "goals": 26,
+          "gc": 1
         },
         {
           "years": "2021–2022",
@@ -166752,7 +167090,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 12,
-          "goals": 27
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2022–2026",
@@ -168604,7 +168943,8 @@
           "leagueRaw": "Segunda Liga",
           "country": null,
           "apps": 235,
-          "goals": 205
+          "goals": 317,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -173075,7 +173415,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 50,
-          "goals": 0
+          "goals": 87,
+          "gc": 1
         },
         {
           "years": "2022–2024",
@@ -173102,7 +173443,8 @@
           "leagueRaw": "Pro League",
           "country": "Saudi-Arabia",
           "apps": 30,
-          "goals": 65
+          "goals": 70,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -173155,7 +173497,8 @@
           "leagueRaw": "Paranaense 1",
           "country": null,
           "apps": 21,
-          "goals": 3
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2016",
@@ -173164,7 +173507,8 @@
           "leagueRaw": "Potiguar 1",
           "country": null,
           "apps": 26,
-          "goals": 0
+          "goals": 21,
+          "gc": 1
         },
         {
           "years": "2017",
@@ -173173,7 +173517,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 25,
-          "goals": 0
+          "goals": 31,
+          "gc": 1
         },
         {
           "years": "2017–2019",
@@ -173182,7 +173527,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 4,
-          "goals": 1
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2019–2021",
@@ -173191,7 +173537,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 22,
-          "goals": 27
+          "goals": 27,
+          "gc": 1
         },
         {
           "years": "2021–2026",
@@ -173554,7 +173901,8 @@
           "leagueRaw": "USL Championship",
           "country": null,
           "apps": 14,
-          "goals": 0
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -173563,7 +173911,8 @@
           "leagueRaw": "Persian Gulf Pro League",
           "country": null,
           "apps": 9,
-          "goals": 0
+          "goals": 13,
+          "gc": 1
         },
         {
           "years": "2016–2017",
@@ -173581,7 +173930,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 74,
-          "goals": 84
+          "goals": 85,
+          "gc": 1
         },
         {
           "years": "2021–2023",
@@ -173590,7 +173940,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 64,
-          "goals": 79
+          "goals": 81,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -173599,7 +173950,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 17,
-          "goals": 0
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2024–2026",
@@ -173608,7 +173960,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 7,
-          "goals": 12
+          "goals": 12,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -180792,7 +181145,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 30,
-          "goals": 0
+          "goals": 43,
+          "gc": 1
         },
         {
           "years": "2019–2024",
@@ -180801,7 +181155,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 115,
-          "goals": 92
+          "goals": 138,
+          "gc": 1
         },
         {
           "years": "2024–2024",
@@ -181826,7 +182181,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 17,
-          "goals": 26
+          "goals": 26,
+          "gc": 1
         },
         {
           "years": "2018–2020",
@@ -181835,7 +182191,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 38,
-          "goals": 41
+          "goals": 38,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -181844,7 +182201,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 27,
-          "goals": 0
+          "goals": 32,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -181853,7 +182211,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 33,
-          "goals": 0
+          "goals": 54,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -183568,7 +183927,8 @@
           "leagueRaw": "Catarinense 1",
           "country": null,
           "apps": 4,
-          "goals": 0
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -183586,7 +183946,8 @@
           "leagueRaw": "Catarinense 1",
           "country": null,
           "apps": 40,
-          "goals": 0
+          "goals": 43,
+          "gc": 1
         },
         {
           "years": "2017–2019",
@@ -183595,7 +183956,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 59,
-          "goals": 80
+          "goals": 80,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -183622,7 +183984,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 100,
-          "goals": 82
+          "goals": 113,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -183631,7 +183994,8 @@
           "leagueRaw": "Super League",
           "country": "Uzbekistan",
           "apps": 9,
-          "goals": 0
+          "goals": 12,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -184800,7 +185164,8 @@
           "leagueRaw": "Serie B",
           "country": null,
           "apps": 16,
-          "goals": 0
+          "goals": 15,
+          "gc": 1
         },
         {
           "years": "2010–2016",
@@ -184818,7 +185183,8 @@
           "leagueRaw": "Serie B",
           "country": "Brazil",
           "apps": 22,
-          "goals": 0
+          "goals": 18,
+          "gc": 1
         },
         {
           "years": "2017–2019",
@@ -184854,7 +185220,8 @@
           "leagueRaw": "Serie A",
           "country": "Brazil",
           "apps": 6,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2025–2027",
@@ -188056,7 +188423,8 @@
           "leagueRaw": "Serie B",
           "country": "Brazil",
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2013–2013",
@@ -188074,7 +188442,8 @@
           "leagueRaw": "Serie B",
           "country": null,
           "apps": 17,
-          "goals": 0
+          "goals": 18,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -188083,7 +188452,8 @@
           "leagueRaw": "Serie C",
           "country": null,
           "apps": 16,
-          "goals": 0
+          "goals": 23,
+          "gc": 1
         },
         {
           "years": "2015–2016",
@@ -188092,7 +188462,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 20,
-          "goals": 0
+          "goals": 37,
+          "gc": 1
         },
         {
           "years": "2017–2020",
@@ -188101,7 +188472,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 81,
-          "goals": 0
+          "goals": 107,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -188110,7 +188482,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 4
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2021–2023",
@@ -188119,7 +188492,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 57,
-          "goals": 0
+          "goals": 66,
+          "gc": 1
         },
         {
           "years": "2023–2026",
@@ -188128,7 +188502,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 20,
-          "goals": 20
+          "goals": 21,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -189382,8 +189757,9 @@
           "leagueRaw": null,
           "country": null,
           "apps": 184,
-          "goals": 115,
-          "current": true
+          "goals": 129,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -189941,7 +190317,8 @@
           "country": null,
           "apps": 23,
           "goals": 36,
-          "current": true
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -191198,7 +191575,8 @@
           "leagueRaw": "Serie D",
           "country": "Brazil",
           "apps": 3,
-          "goals": 0
+          "goals": 7,
+          "gc": 1
         },
         {
           "years": "2014–2015",
@@ -191207,7 +191585,8 @@
           "leagueRaw": "Carioca Série A",
           "country": null,
           "apps": 5,
-          "goals": 0
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2015–2015",
@@ -191216,7 +191595,8 @@
           "leagueRaw": "Serie D",
           "country": "Brazil",
           "apps": 8,
-          "goals": 0
+          "goals": 8,
+          "gc": 1
         },
         {
           "years": "2015–2018",
@@ -191234,7 +191614,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 1
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2020–2023",
@@ -191252,7 +191633,8 @@
           "leagueRaw": "Pro League",
           "country": "Saudi-Arabia",
           "apps": 63,
-          "goals": 95
+          "goals": 95,
+          "gc": 1
         },
         {
           "years": "2025–2027",
@@ -193813,7 +194195,8 @@
           "leagueRaw": "Serie B",
           "country": "Brazil",
           "apps": 23,
-          "goals": 0
+          "goals": 36,
+          "gc": 1
         },
         {
           "years": "2013–2014",
@@ -193822,7 +194205,8 @@
           "leagueRaw": "Serie A",
           "country": "Brazil",
           "apps": 11,
-          "goals": 0
+          "goals": 18,
+          "gc": 1
         },
         {
           "years": "2014–2018",
@@ -193831,7 +194215,8 @@
           "leagueRaw": "Carioca Série A",
           "country": null,
           "apps": 25,
-          "goals": 9
+          "goals": 29,
+          "gc": 1
         },
         {
           "years": "2018–2018",
@@ -193849,7 +194234,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 42,
-          "goals": 52
+          "goals": 53,
+          "gc": 1
         },
         {
           "years": "2020–2022",
@@ -193858,7 +194244,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 17,
-          "goals": 10
+          "goals": 10,
+          "gc": 1
         },
         {
           "years": "2022–2024",
@@ -193867,7 +194254,8 @@
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
           "apps": 51,
-          "goals": 70
+          "goals": 71,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -193876,7 +194264,8 @@
           "leagueRaw": "Segunda División",
           "country": "Spain",
           "apps": 36,
-          "goals": 43
+          "goals": 43,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -193894,8 +194283,9 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 39,
-          "goals": 0,
-          "current": true
+          "goals": 40,
+          "current": true,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -196251,7 +196641,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 3,
-          "goals": 8
+          "goals": 8,
+          "gc": 1
         },
         {
           "years": "2023–2024",
@@ -196260,7 +196651,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 27,
-          "goals": 0
+          "goals": 34,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -196878,7 +197270,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 7,
-          "goals": 13
+          "goals": 12,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -196887,7 +197280,8 @@
           "leagueRaw": "Serie A",
           "country": "Brazil",
           "apps": 1,
-          "goals": 1
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2020–2022",
@@ -196905,7 +197299,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 79,
-          "goals": 56
+          "goals": 98,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -197578,7 +197973,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 78,
-          "goals": 76
+          "goals": 109,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -199571,7 +199967,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 2,
-          "goals": 2
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2021–2023",
@@ -199580,7 +199977,8 @@
           "leagueRaw": "Serie B",
           "country": "Brazil",
           "apps": 44,
-          "goals": 32
+          "goals": 45,
+          "gc": 1
         },
         {
           "years": "2023–2023",
@@ -199598,7 +199996,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 32,
-          "goals": 42
+          "goals": 47,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -199780,7 +200179,8 @@
           "leagueRaw": "Paulista A2",
           "country": null,
           "apps": 29,
-          "goals": 0
+          "goals": 31,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -199798,7 +200198,8 @@
           "leagueRaw": "Serie B",
           "country": "Brazil",
           "apps": 1,
-          "goals": 1
+          "goals": 1,
+          "gc": 1
         },
         {
           "years": "2019–2023",
@@ -199807,7 +200208,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 82,
-          "goals": 116
+          "goals": 116,
+          "gc": 1
         },
         {
           "years": "2023–2023",
@@ -205845,7 +206247,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 66,
-          "goals": 81
+          "goals": 82,
+          "gc": 1
         },
         {
           "years": "2021–2022",
@@ -205854,7 +206257,8 @@
           "leagueRaw": "Super League 1",
           "country": "Greece",
           "apps": 4,
-          "goals": 0
+          "goals": 2,
+          "gc": 1
         },
         {
           "years": "2022–2024",
@@ -206079,7 +206483,8 @@
           "leagueRaw": "Catarinense 1",
           "country": null,
           "apps": 12,
-          "goals": 0
+          "goals": 20,
+          "gc": 1
         },
         {
           "years": "2018–2019",
@@ -206088,7 +206493,8 @@
           "leagueRaw": "Goiano 1",
           "country": null,
           "apps": 12,
-          "goals": 0
+          "goals": 13,
+          "gc": 1
         },
         {
           "years": "2020–2023",
@@ -207121,7 +207527,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 6,
-          "goals": 17
+          "goals": 17,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -208339,7 +208746,8 @@
           "leagueRaw": "J2 League",
           "country": "Japan",
           "apps": 22,
-          "goals": 0
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2016–2021",
@@ -208357,7 +208765,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 56,
-          "goals": 88
+          "goals": 94,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -209464,7 +209873,8 @@
           "leagueRaw": "Carioca Série A",
           "country": null,
           "apps": 33,
-          "goals": 12
+          "goals": 37,
+          "gc": 1
         },
         {
           "years": "2017–2018",
@@ -209473,7 +209883,8 @@
           "leagueRaw": "Persian Gulf Pro League",
           "country": "Iran",
           "apps": 11,
-          "goals": 0
+          "goals": 11,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -209482,7 +209893,8 @@
           "leagueRaw": "Serie A",
           "country": "Brazil",
           "apps": 29,
-          "goals": 37
+          "goals": 41,
+          "gc": 1
         },
         {
           "years": "2020",
@@ -209500,7 +209912,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 38,
-          "goals": 51
+          "goals": 51,
+          "gc": 1
         },
         {
           "years": "2023–2027",
@@ -211273,7 +211686,8 @@
           "leagueRaw": "Campeonato de Portugal Prio - Group D",
           "country": "Portugal",
           "apps": 11,
-          "goals": 0
+          "goals": 13,
+          "gc": 1
         },
         {
           "years": "2021–2025",
@@ -211282,7 +211696,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 95,
-          "goals": 87
+          "goals": 124,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -214323,7 +214738,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 52,
-          "goals": 47
+          "goals": 47,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -216016,7 +216432,8 @@
           "leagueRaw": "Carioca Série A",
           "country": null,
           "apps": 137,
-          "goals": 25
+          "goals": 124,
+          "gc": 1
         },
         {
           "years": "2016–2017",
@@ -216025,7 +216442,8 @@
           "leagueRaw": "Süper Lig",
           "country": "Turkey",
           "apps": 14,
-          "goals": 26
+          "goals": 26,
+          "gc": 1
         },
         {
           "years": "2017–2021",
@@ -216043,7 +216461,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 30,
-          "goals": 40
+          "goals": 39,
+          "gc": 1
         },
         {
           "years": "2022–2024",
@@ -216052,7 +216471,8 @@
           "leagueRaw": "Pro League",
           "country": "Saudi-Arabia",
           "apps": 64,
-          "goals": 68
+          "goals": 70,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -218114,7 +218534,8 @@
           "leagueRaw": "Premier League",
           "country": "Ukraine",
           "apps": 12,
-          "goals": 0
+          "goals": 15,
+          "gc": 1
         },
         {
           "years": "2020–2021",
@@ -218132,7 +218553,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 32,
-          "goals": 44
+          "goals": 44,
+          "gc": 1
         },
         {
           "years": "2022",
@@ -218159,7 +218581,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 1,
-          "goals": 1
+          "goals": 1,
+          "gc": 1
         }
       ],
       "careerComplete": true,
@@ -218387,7 +218810,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 114,
-          "goals": 142
+          "goals": 144,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -224046,7 +224470,8 @@
           "leagueRaw": "Segunda División",
           "country": "Uruguay",
           "apps": 13,
-          "goals": 0
+          "goals": 13,
+          "gc": 1
         },
         {
           "years": "2018–2022",
@@ -224064,7 +224489,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 61,
-          "goals": 77
+          "goals": 77,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -224210,7 +224636,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 22,
-          "goals": 29
+          "goals": 28,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -229251,7 +229678,8 @@
           "leagueRaw": "Segunda Liga",
           "country": "Portugal",
           "apps": 60,
-          "goals": 0
+          "goals": 84,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -229260,7 +229688,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 25,
-          "goals": 41
+          "goals": 41,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -229718,7 +230147,8 @@
           "leagueRaw": "Premier League",
           "country": "Ukraine",
           "apps": 69,
-          "goals": 0
+          "goals": 47,
+          "gc": 1
         },
         {
           "years": "2023–2027",
@@ -230142,7 +230572,8 @@
           "leagueRaw": "3. Liga",
           "country": "Germany",
           "apps": 57,
-          "goals": 0
+          "goals": 82,
+          "gc": 1
         },
         {
           "years": "2020–2020",
@@ -230151,7 +230582,8 @@
           "leagueRaw": "2. Liga",
           "country": "Austria",
           "apps": 1,
-          "goals": 0
+          "goals": 0,
+          "gc": 1
         },
         {
           "years": "2020–2022",
@@ -230160,7 +230592,8 @@
           "leagueRaw": "Bundesliga",
           "country": "Austria",
           "apps": 5,
-          "goals": 4
+          "goals": 4,
+          "gc": 1
         },
         {
           "years": "2022–2023",
@@ -230169,7 +230602,8 @@
           "leagueRaw": "Superliga",
           "country": "Denmark",
           "apps": 8,
-          "goals": 9
+          "goals": 9,
+          "gc": 1
         },
         {
           "years": "2023",
@@ -230196,7 +230630,8 @@
           "leagueRaw": "Superliga",
           "country": "Denmark",
           "apps": 15,
-          "goals": 22
+          "goals": 19,
+          "gc": 1
         },
         {
           "years": "2024–2025",
@@ -230205,7 +230640,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 37,
-          "goals": 61
+          "goals": 61,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -230214,7 +230650,8 @@
           "leagueRaw": "Bundesliga",
           "country": "Austria",
           "apps": 15,
-          "goals": 20
+          "goals": 20,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -230223,7 +230660,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 15,
-          "goals": 0
+          "goals": 20,
+          "gc": 1
         },
         {
           "years": "2026",
@@ -230679,7 +231117,8 @@
           "leagueRaw": "Storico",
           "country": null,
           "apps": 36,
-          "goals": 0
+          "goals": 38,
+          "gc": 1
         },
         {
           "years": "2019–2020",
@@ -230688,7 +231127,8 @@
           "leagueRaw": "I Liga",
           "country": "Poland",
           "apps": 13,
-          "goals": 0
+          "goals": 15,
+          "gc": 1
         },
         {
           "years": "2020–2022",
@@ -231534,7 +231974,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 26,
-          "goals": 53
+          "goals": 53,
+          "gc": 1
         },
         {
           "years": "2024–2027",
@@ -234199,7 +234640,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 6,
-          "goals": 6
+          "goals": 6,
+          "gc": 1
         },
         {
           "years": "2025–2026",
@@ -234208,7 +234650,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 28,
-          "goals": 35
+          "goals": 35,
+          "gc": 1
         },
         {
           "years": "2026–2027",
@@ -235338,7 +235781,8 @@
           "leagueRaw": "Primera División",
           "country": "Costa-Rica",
           "apps": 27,
-          "goals": 0
+          "goals": 46,
+          "gc": 1
         },
         {
           "years": "2019–2021",
@@ -235347,7 +235791,8 @@
           "leagueRaw": "Primera División",
           "country": "Costa-Rica",
           "apps": 33,
-          "goals": 0
+          "goals": 35,
+          "gc": 1
         },
         {
           "years": "2021–2024",
@@ -235356,7 +235801,8 @@
           "leagueRaw": "Primera División",
           "country": "Costa-Rica",
           "apps": 95,
-          "goals": 0
+          "goals": 68,
+          "gc": 1
         },
         {
           "years": "2024–2024",
@@ -235365,7 +235811,8 @@
           "leagueRaw": null,
           "country": null,
           "apps": 4,
-          "goals": 3
+          "goals": 3,
+          "gc": 1
         },
         {
           "years": "2024–2027",

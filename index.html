@@ -2052,10 +2052,12 @@
   // Gol subiti di un portiere: le fonti scrivono 0 anche quando il dato manca,
   // e nelle tappe lunghe a volte contano solo una parte delle stagioni (160
   // presenze, 2 gol subiti). Se il numero manca o non è credibile si scrive
-  // "- gol subiti": nemmeno i migliori scendono sotto mezzo gol a partita.
+  // "- gol subiti": sotto 0,8 a partita, nel confronto con Wikipedia, il numero
+  // era quasi sempre incompleto. Con gc il numero è verificato, anche se è 0.
   function concededKnown(c){
+    if (c.gc) return true;
     if (!(c.goals > 0)) return false;
-    return c.apps < 10 || c.goals / c.apps >= 0.5;
+    return c.apps < 10 || c.goals / c.apps >= 0.8;
   }
 
   // Nomi che la fonte dei dati scrive in modo diverso da quello vero.
