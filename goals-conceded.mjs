@@ -69,10 +69,16 @@ function tooLow(stint, spells) {
 }
 
 /** Mette i gol subiti verificati nelle tappe di un portiere: gc = 1 vuol dire "numero sicuro, anche se è 0". */
-export function applyConceded(career, spells) {
+export function applyConceded(career, spells, namesOf = (club) => [club]) {
   if (!spells || !spells.length) return career;
   return career.map((c) => {
-    const conceded = concededIn(c, career, spells);
+    // Il nostro nome del club, poi gli altri modi di scriverlo (Athletic Bilbao B, Athletic Club II).
+    let conceded = null;
+    for (const club of namesOf(c.club)) {
+      if (conceded != null) break;
+      const as = { ...c, club };
+      conceded = concededIn(as, career.map((x) => (x === c ? as : x)), spells);
+    }
     if (conceded != null) return { ...c, goals: conceded, gc: 1 };
     return tooLow(c, spells) ? { ...c, goals: 0 } : c; // 0 senza gc = "- gol subiti"
   });
