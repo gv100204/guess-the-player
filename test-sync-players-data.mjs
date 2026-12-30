@@ -1085,6 +1085,8 @@ async function main() {
     // Nome italiano della squadra: presenze identiche; presenze diverse: niente numero
     assert.deepEqual(show([c("2012–2012", "Sevilla", 8, 0), c("2000–2003", "Real Madrid C", 62, 0)],
       [w(2012, 2013, "Siviglia", 8, 11), w(2002, 2003, "Real Madrid C", 31, 30)]), [11, "-"]);
+    // Remiro: il nostro totale è più basso di quello già contato da Wikipedia
+    assert.deepEqual(applyConceded([c("2019–2027", "Real Sociedad", 263, 276)], [w(2019, 9999, "Real Sociedad", 248, 292)]).map((x) => x.goals), [0]);
     // Squadra B e prima squadra non si confondono
     assert.deepEqual(show([c("2003–2005", "Real Madrid B", 41, 0)], [w(2003, 2005, "Real Madrid", 41, 29)]), ["-"]);
   });

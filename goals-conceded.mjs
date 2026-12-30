@@ -59,11 +59,21 @@ export function concededIn(stint, career, spells) {
   return values.size === 1 ? [...values][0] : null;
 }
 
+// Il nostro totale è di sicuro incompleto se Wikipedia ne conta già di più in
+// quella squadra con meno presenze (Remiro: 263 presenze e 276 gol subiti,
+// quando dopo 248 presenze erano già 292).
+function tooLow(stint, spells) {
+  const [from, to = from] = (String(stint.years).match(/\d{4}/g) || []).map(Number);
+  return stint.goals > 0 && spells.some((s) => similarClub(s.team, stint.club) && s.from >= from - 1 && s.from <= to
+    && s.apps <= stint.apps && s.conceded > stint.goals);
+}
+
 /** Mette i gol subiti verificati nelle tappe di un portiere: gc = 1 vuol dire "numero sicuro, anche se è 0". */
 export function applyConceded(career, spells) {
   if (!spells || !spells.length) return career;
   return career.map((c) => {
     const conceded = concededIn(c, career, spells);
-    return conceded == null ? c : { ...c, goals: conceded, gc: 1 };
+    if (conceded != null) return { ...c, goals: conceded, gc: 1 };
+    return tooLow(c, spells) ? { ...c, goals: 0 } : c; // 0 senza gc = "- gol subiti"
   });
 }
